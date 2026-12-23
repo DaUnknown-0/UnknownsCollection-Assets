@@ -1,5 +1,5 @@
 {
- "tag": "v1",
+ "tag": "v2",
  "files": [
   {
    "name": "anim.collector_collect_f00.png",
@@ -2498,10 +2498,16 @@
    "sha256": "101c838f8e33d9bc81086131aa89f534898900075ab664b70d1132094ad9e332"
   },
   {
+   "name": "bellringer_bell.ogg",
+   "res": "UnknownsCollection.Resources.bellringer_bell.ogg",
+   "size": 31890,
+   "sha256": "cbb66bbc782e86c9071ccc73e79ade9700a82ec6f44f6b64de84cbb18c441c4b"
+  },
+  {
    "name": "collector_win.ogg",
    "res": "UnknownsCollection.Resources.collector_win.ogg",
-   "size": 26957,
-   "sha256": "a81374ee84e380c0246ef0375e57152bdf047a189ea356405d40aa5dba2e793b"
+   "size": 48026,
+   "sha256": "e39633ecc22ff0e99dc8db6bc31ccbcb941bc10adc40c84150aea0f4e6693659"
   },
   {
    "name": "hats.hunter_1.png",
@@ -3208,14 +3214,14 @@
   {
    "name": "maniac_explosion.ogg",
    "res": "UnknownsCollection.Resources.maniac_explosion.ogg",
-   "size": 24876,
-   "sha256": "ed3e03595956c5e4a7b2f3e2597828d98973ba92bd77c2cec88a41aeed1f8451"
+   "size": 36940,
+   "sha256": "db457882ddc32969d400a865202cfd11ba7441e1563bda33f16d13d7e08b2c9e"
   },
   {
    "name": "maniac_fuse.ogg",
    "res": "UnknownsCollection.Resources.maniac_fuse.ogg",
-   "size": 44422,
-   "sha256": "93632f6175d11957c96dd936a2e1be2d83c3c1448c04e9bff2af5f328c325b43"
+   "size": 24214,
+   "sha256": "7bdb7153bab225c7e7c2ac094680a1e09237b9904fadfa4552e395876a76958f"
   },
   {
    "name": "pelican_hunt_end.ogg",
@@ -3268,26 +3274,26 @@
   {
    "name": "poltergeist_manifest.ogg",
    "res": "UnknownsCollection.Resources.poltergeist_manifest.ogg",
-   "size": 35465,
-   "sha256": "249c7670544259b67b6a431936c875d21271708f34b768492b9b25ede41fd402"
+   "size": 30945,
+   "sha256": "4fa44736d9062147e0d3fa36cbf13a3414d367bb7486d62ed7ad32710bfb2770"
   },
   {
    "name": "poltergeist_poof.ogg",
    "res": "UnknownsCollection.Resources.poltergeist_poof.ogg",
-   "size": 32643,
-   "sha256": "696aad69b4b26325b069479dd2740e4563fa48d0a6e1d186a0d93d97747e25ae"
+   "size": 23416,
+   "sha256": "4a691219132b029869ed3955a1c0d1f9dcad3aa14ed70fb6188ed4677e9277d4"
   },
   {
    "name": "poltergeist_reveal.ogg",
    "res": "UnknownsCollection.Resources.poltergeist_reveal.ogg",
-   "size": 31749,
-   "sha256": "924f6e507c1086fe6450190cb8576573328120f66aa434663aa01d6b50d22f8c"
+   "size": 30375,
+   "sha256": "5fc097b5e3bb8c72083566b988cac41916760e78ae51dc2db468393df7fa3058"
   },
   {
    "name": "reactor_boom.ogg",
    "res": "UnknownsCollection.Resources.reactor_boom.ogg",
-   "size": 93271,
-   "sha256": "43edd296b3ea3d6f4a67296b4930d81844e8208e9dd671a6dffa55d528f21830"
+   "size": 127618,
+   "sha256": "1e2ad36be823bb403534261fe2ace3acc4e0935e888a110e72f4109f4ca71efb"
   },
   {
    "name": "reactor_fixed.ogg",
@@ -3340,8 +3346,8 @@
   {
    "name": "silencer_silence.ogg",
    "res": "UnknownsCollection.Resources.silencer_silence.ogg",
-   "size": 24280,
-   "sha256": "1c33aa94320e163899ad1c6f2e0a93a40c3ce0043382ebaf77e683b22c6de20a"
+   "size": 21843,
+   "sha256": "a25638c00585aa76cb9e08dfca44578fd35a16f58c7095e7ca20a3c17714d9da"
   },
   {
    "name": "task_eject_glow.png",
@@ -3400,20 +3406,20 @@
   {
    "name": "tesla_discharge.ogg",
    "res": "UnknownsCollection.Resources.tesla_discharge.ogg",
-   "size": 31674,
-   "sha256": "4b1541418348ba406507cf00d94308f23a2db69ff769e2c003520b329a0e9096"
+   "size": 19329,
+   "sha256": "c3b04713cefe12014103bfb35131adfa6eb8bb026815329c3bfb3ea5b74e8fb0"
   },
   {
    "name": "tesla_promote.ogg",
    "res": "UnknownsCollection.Resources.tesla_promote.ogg",
-   "size": 49160,
-   "sha256": "3b2e24660dcd94b69ce16bff98886d7eedcd7e050b12e7e1f3f5a7cdb4d0d48e"
+   "size": 18557,
+   "sha256": "4179181ee1a51002458d95283eb4e6ef066cd5b9f2b983df221f406c41e65d95"
   },
   {
    "name": "tesla_warning.ogg",
    "res": "UnknownsCollection.Resources.tesla_warning.ogg",
-   "size": 41291,
-   "sha256": "1e76c40ab22f26743215803b29adc5a980e3c7790ff4baf43e6c88f67779c3f8"
+   "size": 68650,
+   "sha256": "37106ebce3355409fff071b34ce75dd1007cea077cd638ed1803cafb05cc830e"
   },
   {
    "name": "werewolf_form_music.ogg",
@@ -3460,14 +3466,14 @@
   {
    "name": "werewolf_howl.ogg",
    "res": "UnknownsCollection.Resources.werewolf_howl.ogg",
-   "size": 23458,
-   "sha256": "b8640cf18075e092eb061f6cb767b39cf8bfae4c552cdf4329054f6587c7eb45"
+   "size": 74212,
+   "sha256": "1b776b486c34f7cdf0f58a419b740bab8cde35d5b8347ab9d8dac2ab2fda91e4"
   },
   {
    "name": "werewolf_transform.ogg",
    "res": "UnknownsCollection.Resources.werewolf_transform.ogg",
-   "size": 21172,
-   "sha256": "60019873b9780d27700d8212d9108cf6b278af7a42daa1b89f4f13da6702ec5e"
+   "size": 33841,
+   "sha256": "1e57a40754fd6441c57a9c46a8c7af530ce37994d2de2f22aa74813ea2edd185"
   }
  ]
 }
