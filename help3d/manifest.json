@@ -3,2070 +3,2070 @@
  "roles": {
   "Anti tp": {
    "anim": {
-    "file": "antitp_anim_b2336c0c.json",
-    "size": 13966,
-    "sha256": "b2336c0c46051171835f0a0baffe4072516da2dd9d105d580d3e8a5a6dfd17f5"
+    "file": "antitp_anim_e7ba0b3c.json",
+    "size": 14512,
+    "sha256": "e7ba0b3ce4b9b900526374afc34ab3488705e38a9b32ee36b24f1727b8a1e6a4"
    },
    "plate": {
-    "file": "antitp_plate_9d951ba0.jpg",
-    "size": 15172,
-    "sha256": "9d951ba05225f20062dc453d566c5946cf4c280dcda46371b1c1088fece4b30c"
+    "file": "antitp_plate_658b0465.jpg",
+    "size": 18199,
+    "sha256": "658b0465890a7c2359904e88adf729c51832b1dfbc236872b28f419a24ca5a03"
    },
    "atlas": {
-    "file": "antitp_atlas_7da04fa3.jpg",
-    "size": 98985,
-    "sha256": "7da04fa34d254cafc6af5cecff3b5a50165c0f84e8c1e7077cea058930cc48c6"
+    "file": "antitp_atlas_8483daff.jpg",
+    "size": 116049,
+    "sha256": "8483dafff78ebdb4b17f0fbe2e9eed1ad7d3aa622fd5bf56a9374e1387d8510f"
    },
    "alpha": {
-    "file": "antitp_alpha_bdd1319a.png",
-    "size": 14068,
-    "sha256": "bdd1319ac42200a48e2585bf43deef4bc876d4b376a57cb2c1b28a9f916721d0"
+    "file": "antitp_alpha_f1aea6e6.png",
+    "size": 2196,
+    "sha256": "f1aea6e681ce53b38632712236f89fc32ace71fd45b69c289aab6f5b0171d08f"
    }
   },
   "Armored": {
    "anim": {
-    "file": "armored_anim_8685c73e.json",
-    "size": 9066,
-    "sha256": "8685c73e761b3ce6c9a416843be2f5d8973ef8830a0cada60c7f576076a57103"
+    "file": "armored_anim_02c97971.json",
+    "size": 15924,
+    "sha256": "02c979713ad60c844694e8eaa259e172385e3f2e3ccc896bbd8302e88f9aad49"
    },
    "plate": {
-    "file": "armored_plate_a0dc1682.jpg",
-    "size": 13188,
-    "sha256": "a0dc16827f3838ed7d7ccfcad82727efe36892ae25ecc694218c68a9485cf74f"
+    "file": "armored_plate_8205a6dd.jpg",
+    "size": 20747,
+    "sha256": "8205a6dd3c133b347d573f33cb75883316d4ad6cb5929dc5287608c0158a67aa"
    },
    "atlas": {
-    "file": "armored_atlas_6acd03da.jpg",
-    "size": 113101,
-    "sha256": "6acd03da7d88a1181dcac75d54b514e38d29e2dacd98de268293dfeb73798f7a"
+    "file": "armored_atlas_1b5d682e.jpg",
+    "size": 141381,
+    "sha256": "1b5d682e2c06b69b8971497fe015671d5939b679dc34a5901bbc14b172e89fa9"
    },
    "alpha": {
-    "file": "armored_alpha_9f8bbc2a.png",
-    "size": 19503,
-    "sha256": "9f8bbc2a17d793244265d5b7e029a4eeff93168713ba0e43c3880e55036184a4"
+    "file": "armored_alpha_37938d39.png",
+    "size": 2759,
+    "sha256": "37938d39b30b9700978b983161dc7d6ad36977da8b7b6867bd877fc850e1ff79"
    }
   },
   "Arsonist": {
    "anim": {
-    "file": "arsonist_anim_ca11d29c.json",
-    "size": 13362,
-    "sha256": "ca11d29c71b44f3e8594e85fd09c412bc5f7a34ea444a58a2ab7c226a5a3af30"
+    "file": "arsonist_anim_d0e2a8fd.json",
+    "size": 18141,
+    "sha256": "d0e2a8fda6d11fc2f8517e8805eeadabb971b90ec628cbb6b76dd058e1f0a443"
    },
    "plate": {
-    "file": "arsonist_plate_a0dc1682.jpg",
-    "size": 13188,
-    "sha256": "a0dc16827f3838ed7d7ccfcad82727efe36892ae25ecc694218c68a9485cf74f"
+    "file": "arsonist_plate_d9cf14a5.jpg",
+    "size": 19335,
+    "sha256": "d9cf14a5dfe29831c03f6ff2078afee491d1b1e7c4d92ebb9b8a895676f953b7"
    },
    "atlas": {
-    "file": "arsonist_atlas_a2ce3f85.jpg",
-    "size": 213044,
-    "sha256": "a2ce3f852bd991b01e02dce6af27417a5be0b0cdaa98cf9a00d45e11b58756b0"
+    "file": "arsonist_atlas_66136f34.jpg",
+    "size": 289249,
+    "sha256": "66136f34faf80f6fdf47079b94ace5aac3dc3aa314b092f7ba3dc618b08a7a96"
    },
    "alpha": {
-    "file": "arsonist_alpha_1d58b9b3.png",
-    "size": 30408,
-    "sha256": "1d58b9b3eecbef77181d34e0eb7f0fc7146af74671596886a41537aef07ea71c"
+    "file": "arsonist_alpha_0582a403.png",
+    "size": 4981,
+    "sha256": "0582a4035855b53baff1c58c4047c9311678be6c38f0b42c767739ea42f1a23a"
    }
   },
   "Auditor": {
    "anim": {
-    "file": "auditor_anim_c8d91451.json",
-    "size": 11062,
-    "sha256": "c8d914517bbeb2a3a6ae4184fdac28cb497b723aaa069c405190ee3631cc905e"
+    "file": "auditor_anim_1b1abddd.json",
+    "size": 13056,
+    "sha256": "1b1abddd5cc314c9d3cad2f079f8aab8d060c79a83b7327fe470a37a0b37f5ca"
    },
    "plate": {
-    "file": "auditor_plate_8fd32e94.jpg",
-    "size": 13865,
-    "sha256": "8fd32e94697cadc099559f4f7b87d1bd2057e4e2ad9730846fd419aecbcbc2d5"
+    "file": "auditor_plate_ad957c6f.jpg",
+    "size": 22973,
+    "sha256": "ad957c6f4b0f50c94740fd35b25347107d6efbccdcefdc304baac06eb780774e"
    },
    "atlas": {
-    "file": "auditor_atlas_0b356f7c.jpg",
-    "size": 116142,
-    "sha256": "0b356f7c0389c583396703f9056b00a2acdf1a573a4197283dcc9db3102e7c96"
+    "file": "auditor_atlas_ec67e15f.jpg",
+    "size": 160381,
+    "sha256": "ec67e15f2e1454058bbfef8c6ed72beffb3a2d3db9857d915f96575795ac5fdb"
    },
    "alpha": {
-    "file": "auditor_alpha_0da73d8b.png",
-    "size": 20618,
-    "sha256": "0da73d8b1fcd03cb8bd3ae5298d0606ade7b5f6bc72534bee866555d5753bae9"
+    "file": "auditor_alpha_bb2ef772.png",
+    "size": 3070,
+    "sha256": "bb2ef772ae5bbf233a308e0b72a51e26333b2ddd08fe8accc2745af352bb43fa"
    }
   },
   "Bait": {
    "anim": {
-    "file": "bait_anim_1e1ca22a.json",
-    "size": 14394,
-    "sha256": "1e1ca22ae6f211f672a8771a7c5aa3f85cda8e1d7b3388642790a7db162a2f0a"
+    "file": "bait_anim_40faf88e.json",
+    "size": 8784,
+    "sha256": "40faf88efe4f94a89417049545ea13808e71cd2ca4a4fd31b572506a7f89bd6e"
    },
    "plate": {
-    "file": "bait_plate_a0dc1682.jpg",
-    "size": 13188,
-    "sha256": "a0dc16827f3838ed7d7ccfcad82727efe36892ae25ecc694218c68a9485cf74f"
+    "file": "bait_plate_7cc26c00.jpg",
+    "size": 16948,
+    "sha256": "7cc26c006a35767233e8d4fd0143f32de2cd83fafbab9e84450cd1b85fe6f9ce"
    },
    "atlas": {
-    "file": "bait_atlas_0ad291ac.jpg",
-    "size": 173135,
-    "sha256": "0ad291ac388b745aa7ac947ed258be3899ae0ed2c3e3857787172a160e25a67f"
+    "file": "bait_atlas_ab9d8bc4.jpg",
+    "size": 112644,
+    "sha256": "ab9d8bc497ae5ef6534965e0787bed6acce70b82fedf56ce2a7da194d6ab2fb0"
    },
    "alpha": {
-    "file": "bait_alpha_05486d03.png",
-    "size": 23185,
-    "sha256": "05486d03fa229e0137b7bf5dd0a6b0c7e09b62a761d361967fbd28e372527bdd"
+    "file": "bait_alpha_c979361b.png",
+    "size": 2229,
+    "sha256": "c979361b56024f5cdc8b94d39ac4eeaa841b61fabcf07943f359064e541aca42"
    }
   },
   "Beacon": {
    "anim": {
-    "file": "beacon_anim_83f0552c.json",
-    "size": 49291,
-    "sha256": "83f0552c28e0f25b21e208eb540f5fc8e8802db945ac24c3225a93104aa0b9b3"
+    "file": "beacon_anim_c3c60c7b.json",
+    "size": 15644,
+    "sha256": "c3c60c7bf2712312a1fc8336a6441eb51dbea5f2381b19506c46ba90607891d5"
    },
    "plate": {
-    "file": "beacon_plate_a0dc1682.jpg",
-    "size": 13188,
-    "sha256": "a0dc16827f3838ed7d7ccfcad82727efe36892ae25ecc694218c68a9485cf74f"
+    "file": "beacon_plate_a960abdb.jpg",
+    "size": 15546,
+    "sha256": "a960abdb6571d057584bfbba1f6cb912d26bd68571cf5433e7950c34d1ab4cbf"
    },
    "atlas": {
-    "file": "beacon_atlas_441ed89b.jpg",
-    "size": 185961,
-    "sha256": "441ed89b59d076b169e6d9743a31eeeeae5c21dff798b5f469ae33b93d4f6568"
+    "file": "beacon_atlas_3e95da51.jpg",
+    "size": 180687,
+    "sha256": "3e95da512561884540431d0516c663fa2fa5ce0eee6f30b82cbdbfc9634ca980"
    },
    "alpha": {
-    "file": "beacon_alpha_efc4928b.png",
-    "size": 24416,
-    "sha256": "efc4928b1100e9221bdcc0f088f1a1ff7a64b318fac5e07ac938e16514b021ed"
+    "file": "beacon_alpha_ed1be5ef.png",
+    "size": 3866,
+    "sha256": "ed1be5efd3fc556846c02cfca9a68c8633a7fc187c248322da3078f0a492af9d"
    }
   },
   "Bloody": {
    "anim": {
-    "file": "bloody_anim_e0067ea5.json",
-    "size": 13414,
-    "sha256": "e0067ea576ea8f011f3ea7058a009b01d3b8b72e1234a10e578175cef51ee82b"
+    "file": "bloody_anim_cde1a1d9.json",
+    "size": 14860,
+    "sha256": "cde1a1d96512404c64c8d4b6cbdca47023424780203b76a5699bb8d478ce2060"
    },
    "plate": {
-    "file": "bloody_plate_a0dc1682.jpg",
-    "size": 13188,
-    "sha256": "a0dc16827f3838ed7d7ccfcad82727efe36892ae25ecc694218c68a9485cf74f"
+    "file": "bloody_plate_66e7a4fe.jpg",
+    "size": 24116,
+    "sha256": "66e7a4fe426249ae97902975007757e7bb82d0493569d888ec2092f2355db8f0"
    },
    "atlas": {
-    "file": "bloody_atlas_ce50fef1.jpg",
-    "size": 182360,
-    "sha256": "ce50fef13fde8020838fb54a5830e4115957ff05a8c513c550fb81be90071a93"
+    "file": "bloody_atlas_960d3797.jpg",
+    "size": 196831,
+    "sha256": "960d3797666d7a3dda4606872a8f2758b9de23610d7e05672891be878d242351"
    },
    "alpha": {
-    "file": "bloody_alpha_bb18211a.png",
-    "size": 33670,
-    "sha256": "bb18211a79a6031233d1477526c1198e7b24404157856d7843caf1643ab7dee2"
+    "file": "bloody_alpha_d896b1d4.png",
+    "size": 3838,
+    "sha256": "d896b1d4b0c2b8b4e113bce23060ce8f42ad15eda769dca6207ab602b40dc05e"
    }
   },
   "Bomber": {
    "anim": {
-    "file": "bomber_anim_a2713dad.json",
-    "size": 15795,
-    "sha256": "a2713dadd88ed35d35ed844fa0c568c04f3f9752508446120da5c3d0dd510d1d"
+    "file": "bomber_anim_ab8bbf96.json",
+    "size": 20657,
+    "sha256": "ab8bbf965f63db971e4f446fb2c3796b019d641e638f52a248e56217fc597291"
    },
    "plate": {
-    "file": "bomber_plate_a0dc1682.jpg",
-    "size": 13188,
-    "sha256": "a0dc16827f3838ed7d7ccfcad82727efe36892ae25ecc694218c68a9485cf74f"
+    "file": "bomber_plate_d287ad61.jpg",
+    "size": 17760,
+    "sha256": "d287ad610faad38b720cbf2b923167451e94fa2c4ce377aa73e8bd68ad045eb7"
    },
    "atlas": {
-    "file": "bomber_atlas_61a7d4ea.jpg",
-    "size": 261235,
-    "sha256": "61a7d4ea0b72d7328d1bb4cd767c2e5872e9068bbe48256e167fb19d35329a81"
+    "file": "bomber_atlas_0f2ef4a2.jpg",
+    "size": 255090,
+    "sha256": "0f2ef4a2461cc903d9b532baea6be34ff693c17bce3aafcc79780cd7368fe8de"
    },
    "alpha": {
-    "file": "bomber_alpha_e553dd90.png",
-    "size": 50789,
-    "sha256": "e553dd908d600a41145ab3c37db232f235aacb07c7663703ab29df2e04a0135d"
+    "file": "bomber_alpha_96e20320.png",
+    "size": 5571,
+    "sha256": "96e20320d35c66185a4cdb13f4e0680e022f10635b06bb2fd5cbc2a99fa71a86"
    }
   },
   "Bounty Hunter": {
    "anim": {
-    "file": "bountyhunter_anim_389b41e0.json",
-    "size": 13510,
-    "sha256": "389b41e0a54d69bfc30d8599d34f818ef4dc65b48fecb717a9386b8300d6543c"
+    "file": "bountyhunter_anim_cc1ba327.json",
+    "size": 15388,
+    "sha256": "cc1ba3273ad46e8011bd64bec03d1d9453fbd2ae2c0748baa25a34ef38b2c142"
    },
    "plate": {
-    "file": "bountyhunter_plate_a0dc1682.jpg",
-    "size": 13188,
-    "sha256": "a0dc16827f3838ed7d7ccfcad82727efe36892ae25ecc694218c68a9485cf74f"
+    "file": "bountyhunter_plate_8bb1b7ce.jpg",
+    "size": 16556,
+    "sha256": "8bb1b7ce3c638bfaaa6c7808ffcbaf57316fed4c4bb98116eb29ad178b0f9cac"
    },
    "atlas": {
-    "file": "bountyhunter_atlas_470e78a4.jpg",
-    "size": 141525,
-    "sha256": "470e78a4ebcd7d91863348ebab39ea99c06b53d97079fb89f5c4279639dba92d"
+    "file": "bountyhunter_atlas_cf774f99.jpg",
+    "size": 163029,
+    "sha256": "cf774f994c181f7b7c29cfabf2e7484737f3a1fe4de541bee73631f59345c5c7"
    },
    "alpha": {
-    "file": "bountyhunter_alpha_ecdd3a09.png",
-    "size": 27985,
-    "sha256": "ecdd3a09694dbffa27ec39e18a828787f030608869cabd688eaf97f0e4ab67cf"
+    "file": "bountyhunter_alpha_fe6f11b9.png",
+    "size": 3375,
+    "sha256": "fe6f11b96184968137bc095b9c29ad5577065a19e10a65465ccde19ebaf3eeca"
    }
   },
   "Bug": {
    "anim": {
-    "file": "bug_anim_947abaeb.json",
-    "size": 16682,
-    "sha256": "947abaeb1e165a8a32da737d02c31ea01d9be4eae1c2f9800bc55aedcd4ef233"
+    "file": "bug_anim_bfb6782f.json",
+    "size": 14245,
+    "sha256": "bfb6782ff1cbbd2856ef77ada0fa33cdcfadf73b03b1f2ee2b7a5691fd6cf383"
    },
    "plate": {
-    "file": "bug_plate_a0dc1682.jpg",
-    "size": 13188,
-    "sha256": "a0dc16827f3838ed7d7ccfcad82727efe36892ae25ecc694218c68a9485cf74f"
+    "file": "bug_plate_da6bf2a1.jpg",
+    "size": 22131,
+    "sha256": "da6bf2a126da04d8900efe52ba06f0faea5bf6459c49caa91cbbe6769b8b112d"
    },
    "atlas": {
-    "file": "bug_atlas_4a7dadb1.jpg",
-    "size": 219054,
-    "sha256": "4a7dadb168d1c15f490456b5cafacb2cfe7c61cc443ec73ee5ff90079d6f2907"
+    "file": "bug_atlas_a9d02c89.jpg",
+    "size": 178457,
+    "sha256": "a9d02c89da26c30754c8322ae7bd3244fd9de37ef616fd1eddc9812dac2f34c8"
    },
    "alpha": {
-    "file": "bug_alpha_07fb209d.png",
-    "size": 29450,
-    "sha256": "07fb209de8a2ea32030e073d535e7f9df7ed47f82ead0fb3af14c9a7dcb23815"
+    "file": "bug_alpha_288617b2.png",
+    "size": 3363,
+    "sha256": "288617b21ce5199896357589212222b7ae7e15a23ae93f7c37f22aa89688fd23"
    }
   },
   "Camouflager": {
    "anim": {
-    "file": "camouflager_anim_b89fdcb1.json",
-    "size": 21182,
-    "sha256": "b89fdcb1bb27c3349078b2bc3ec35113df4f7e798f80f63157df595cad19806c"
+    "file": "camouflager_anim_746e7f17.json",
+    "size": 16508,
+    "sha256": "746e7f17be702c0a493447989f8e8a45a5f3c074b047c4b8eaa3d82f3916b3a8"
    },
    "plate": {
-    "file": "camouflager_plate_a0dc1682.jpg",
-    "size": 13188,
-    "sha256": "a0dc16827f3838ed7d7ccfcad82727efe36892ae25ecc694218c68a9485cf74f"
+    "file": "camouflager_plate_2d5fdc6c.jpg",
+    "size": 21299,
+    "sha256": "2d5fdc6c95f4b5a3d3603e937a11a940e26e3ff24341f01a083da3f75d16267c"
    },
    "atlas": {
-    "file": "camouflager_atlas_eaf16d7e.jpg",
-    "size": 181649,
-    "sha256": "eaf16d7e39c880cf04da24d3a3189406364c207341c29252dd9d456b6941b9e9"
+    "file": "camouflager_atlas_c1b2487c.jpg",
+    "size": 189984,
+    "sha256": "c1b2487cf524d9b7725b3f2fc613e44c76cd4facfae2ddd1ea3585af8646de8b"
    },
    "alpha": {
-    "file": "camouflager_alpha_b357cd02.png",
-    "size": 29379,
-    "sha256": "b357cd0251fb15929ae11778c5efffe8efd7a30f593c2087862eadacb246af77"
+    "file": "camouflager_alpha_6f10a4c5.png",
+    "size": 4235,
+    "sha256": "6f10a4c599926d99a82798af2d6126f35d69cae77b814462af3616fa1774ad4f"
    }
   },
   "Chameleon": {
    "anim": {
-    "file": "chameleon_anim_f74f1c3b.json",
-    "size": 8946,
-    "sha256": "f74f1c3b4376d8f6b9ded189ecd8e2a09badf4df89cef2fac5c405ab7b79416c"
+    "file": "chameleon_anim_d1b3603a.json",
+    "size": 15980,
+    "sha256": "d1b3603adbf7e16eb92d6543a1665b696551a6e7135f8cfe01fd52e57c99d9c2"
    },
    "plate": {
-    "file": "chameleon_plate_1026ec7b.jpg",
-    "size": 13209,
-    "sha256": "1026ec7b9096f7204cc898a23cf5149d8bcf61da0b224e4de20ed6a44b36151d"
+    "file": "chameleon_plate_6e166f67.jpg",
+    "size": 24389,
+    "sha256": "6e166f6748512abc2f8170cb093fd4e3f9850463fe6d6655a92d1db44d8629a2"
    },
    "atlas": {
-    "file": "chameleon_atlas_0eee20ba.jpg",
-    "size": 134225,
-    "sha256": "0eee20badecab5c24a4ade5082db66acd26fdc086294ad2740b047a0d2801f06"
+    "file": "chameleon_atlas_561f40b2.jpg",
+    "size": 167421,
+    "sha256": "561f40b23ab0808a7e8d97d45d0bbc91c48a28525a1ed1239f66bb27f2ab9f3c"
    },
    "alpha": {
-    "file": "chameleon_alpha_2143004a.png",
-    "size": 24440,
-    "sha256": "2143004aa15fa81614a033f5b780dd13344a8ebf142e0197039a9796f9ec22bd"
+    "file": "chameleon_alpha_bece580e.png",
+    "size": 3675,
+    "sha256": "bece580ee5eaa88b84ffde8845a685a4a76f9e38b9d82a0555ab92d2baf2d88c"
    }
   },
   "Cleaner": {
    "anim": {
-    "file": "cleaner_anim_6f4fc62e.json",
-    "size": 7446,
-    "sha256": "6f4fc62e344eef0669487669c035fd14d0a68cab126af6a4460cdf479765c18e"
+    "file": "cleaner_anim_f4628c9c.json",
+    "size": 14788,
+    "sha256": "f4628c9c92d185a8aa4a754f3c8cccefbe780f14efdafed84030806346b63070"
    },
    "plate": {
-    "file": "cleaner_plate_1026ec7b.jpg",
-    "size": 13209,
-    "sha256": "1026ec7b9096f7204cc898a23cf5149d8bcf61da0b224e4de20ed6a44b36151d"
+    "file": "cleaner_plate_967487f3.jpg",
+    "size": 26064,
+    "sha256": "967487f3aabf00a99384a08be79a65bc31bfcc2dc65f74105166e755bebbb1b8"
    },
    "atlas": {
-    "file": "cleaner_atlas_bc8c1609.jpg",
-    "size": 145750,
-    "sha256": "bc8c1609e2bd66ed503e5a089df22c746d713669dfab0157eb7e81f7b59454d7"
+    "file": "cleaner_atlas_eb77aa28.jpg",
+    "size": 171960,
+    "sha256": "eb77aa281b66d4a409326b150eeceabdf2d434436f5b66e158d32cbdbd1c31f8"
    },
    "alpha": {
-    "file": "cleaner_alpha_1f8c2f08.png",
-    "size": 30810,
-    "sha256": "1f8c2f08087a1c49007881a4c4bf14542fa9849e4468f37ed5434f40b3599a2b"
+    "file": "cleaner_alpha_c4687f1a.png",
+    "size": 3070,
+    "sha256": "c4687f1a2f591c12e042133710cbaf8bd2450e0a7e3f41872b863096aeeb3048"
    }
   },
   "Collector": {
    "anim": {
-    "file": "collector_anim_007bd405.json",
-    "size": 7246,
-    "sha256": "007bd405c2a669cdc929b47ffa17e52e0607f7a06cf9e79519aa09fcef423e09"
+    "file": "collector_anim_668a9a35.json",
+    "size": 20280,
+    "sha256": "668a9a35e456d7c1b113335015e928c50a4c9f124d7e27717588e023b9e7123e"
    },
    "plate": {
-    "file": "collector_plate_a0dc1682.jpg",
-    "size": 13188,
-    "sha256": "a0dc16827f3838ed7d7ccfcad82727efe36892ae25ecc694218c68a9485cf74f"
+    "file": "collector_plate_01580fbd.jpg",
+    "size": 21748,
+    "sha256": "01580fbde1637413662c7f91460da230497a518298f9d58fc85b93bdb657b013"
    },
    "atlas": {
-    "file": "collector_atlas_2723539b.jpg",
-    "size": 152736,
-    "sha256": "2723539b1347db9b7a1dad56746c5da16df5a28b1bfa70b707cb32098c60f040"
+    "file": "collector_atlas_80c2b7e2.jpg",
+    "size": 193301,
+    "sha256": "80c2b7e238fe3ea8f5c57bb5fdf454184c75c8b291371edf1d028f2ffa9ceb66"
    },
    "alpha": {
-    "file": "collector_alpha_2cafcc4e.png",
-    "size": 28512,
-    "sha256": "2cafcc4e468bce17e35fc90c4bd41c7a08c137912e68f616b98d8de6d68c78f2"
+    "file": "collector_alpha_fa7ec0ca.png",
+    "size": 2861,
+    "sha256": "fa7ec0ca881c6812545beeaf664721b2c0fcf78b4397277904f7c45d0734b7f7"
    }
   },
   "Colorblind": {
    "anim": {
-    "file": "colorblind_anim_3b8a8ef0.json",
-    "size": 17674,
-    "sha256": "3b8a8ef001debc3de9ae350e869f340770f5e055bf33213147193b9e7e598f09"
+    "file": "colorblind_anim_10a3f44a.json",
+    "size": 25996,
+    "sha256": "10a3f44ae5bd161ceb40adc899991d395f1d9bcee40c77eeac5f5a923a1ae609"
    },
    "plate": {
-    "file": "colorblind_plate_eb72c99b.jpg",
-    "size": 14146,
-    "sha256": "eb72c99bf8273fe4417ffa880093114cf61f0816f610722705063bd5d2d1e506"
+    "file": "colorblind_plate_e20bb78f.jpg",
+    "size": 21879,
+    "sha256": "e20bb78fe5506373996266b5bd4a8efb0f2dd4e624a313f08e5dcfd3bdfc09e8"
    },
    "atlas": {
-    "file": "colorblind_atlas_75365e95.jpg",
-    "size": 135726,
-    "sha256": "75365e95a2562483d07007a21a3a2a18ca3a6fbfccc6cbea9126d804d624b881"
+    "file": "colorblind_atlas_baa1a48d.jpg",
+    "size": 153822,
+    "sha256": "baa1a48d15b45f095d4d53874e651f9b1e3473094c5f15a2058c72d3a2c2c3a3"
    },
    "alpha": {
-    "file": "colorblind_alpha_18c9e362.png",
-    "size": 18785,
-    "sha256": "18c9e362722cc9f41c12ce7d7184764a959cb25c213af2dc86ab97bd804ee308"
+    "file": "colorblind_alpha_5873dabf.png",
+    "size": 1929,
+    "sha256": "5873dabf7066e39618e29c80bd7b6931c5c2989fc8e280a632f9aaff8d7462f6"
    }
   },
   "Copycat": {
    "anim": {
-    "file": "copycat_anim_b91c1b1e.json",
-    "size": 17066,
-    "sha256": "b91c1b1e5546e5f96ba0a7e2f34600972c7c9e22163c47e7068b2dd72bfba4aa"
+    "file": "copycat_anim_648b5f70.json",
+    "size": 8400,
+    "sha256": "648b5f7087619a752cd813ee005f9c9ce7e7d62fddd765f5bb9f88eda201b92b"
    },
    "plate": {
-    "file": "copycat_plate_ba65cf18.jpg",
-    "size": 13659,
-    "sha256": "ba65cf184cd09af6776dfb02ea87eacef473421eb785e08e144bbd330ac7243a"
+    "file": "copycat_plate_60349ead.jpg",
+    "size": 20145,
+    "sha256": "60349eade2d55d999f288a65e0d967b4e5529c05f2de7e22461364fa1d02920f"
    },
    "atlas": {
-    "file": "copycat_atlas_9510bcca.jpg",
-    "size": 125105,
-    "sha256": "9510bccad8c2b257b0c8ff66fde8ae4378bab06dc271f8f295f36ff4ed6acad8"
+    "file": "copycat_atlas_502e1f3c.jpg",
+    "size": 141487,
+    "sha256": "502e1f3c7cb8cc5622da57bc421991a4cbfdbb17d8cbd21f4dc27a937b24977a"
    },
    "alpha": {
-    "file": "copycat_alpha_c3b4a880.png",
-    "size": 20628,
-    "sha256": "c3b4a880e17081b1ba65f6ea6a843db35f5d19aec90dca740d307ec3e39a5b7f"
+    "file": "copycat_alpha_d53165d9.png",
+    "size": 2595,
+    "sha256": "d53165d95413e35fc4afd1c5559a01f02434a4d1444b874937b0e9c00779c283"
    }
   },
   "Cursed Pirate": {
    "anim": {
-    "file": "cursedpirate_anim_cb976656.json",
-    "size": 14250,
-    "sha256": "cb976656248eeceabe4b4a2c4f3cc7d0ec96a37cffc966013fe3c0ccaa35b15a"
+    "file": "cursedpirate_anim_2c641dcd.json",
+    "size": 15408,
+    "sha256": "2c641dcd741e8944c98e79972857e5d1e3eb443d622fa7b5c39f27e6eaf6f085"
    },
    "plate": {
-    "file": "cursedpirate_plate_1026ec7b.jpg",
-    "size": 13209,
-    "sha256": "1026ec7b9096f7204cc898a23cf5149d8bcf61da0b224e4de20ed6a44b36151d"
+    "file": "cursedpirate_plate_edfc4c37.jpg",
+    "size": 18699,
+    "sha256": "edfc4c3721a1bb60e79b122a87164fc9cffc909dd2e59f7ca4224d4b33e95bb8"
    },
    "atlas": {
-    "file": "cursedpirate_atlas_507a1c89.jpg",
-    "size": 186588,
-    "sha256": "507a1c8965b136c2faf98a9cea6ad9f3cb335cb3436136d00c08463cca482a00"
+    "file": "cursedpirate_atlas_53b8ea64.jpg",
+    "size": 196804,
+    "sha256": "53b8ea646c33da97f73484e6b9251068462d7d911bfaaa968e1e916204f1c944"
    },
    "alpha": {
-    "file": "cursedpirate_alpha_a7363d27.png",
-    "size": 28378,
-    "sha256": "a7363d27032e6b5959074abb160d5a6cfd3bf2213c1b87c63335a03702cdcc78"
+    "file": "cursedpirate_alpha_a221e507.png",
+    "size": 3458,
+    "sha256": "a221e5073140e522872ef47ebc38b75bfd5ce4caade1b8681c166b51b9dacb0d"
    }
   },
   "Deputy": {
    "anim": {
-    "file": "deputy_anim_41351c4f.json",
-    "size": 13366,
-    "sha256": "41351c4fde47b17843bf03083800bee40f48a145a139cd4937814967a917d424"
+    "file": "deputy_anim_db08b70a.json",
+    "size": 17740,
+    "sha256": "db08b70a6c17c4528cb5522393a8a2621ac39c092c10c6e5aa8e8c974e015bdf"
    },
    "plate": {
-    "file": "deputy_plate_a0dc1682.jpg",
-    "size": 13188,
-    "sha256": "a0dc16827f3838ed7d7ccfcad82727efe36892ae25ecc694218c68a9485cf74f"
+    "file": "deputy_plate_5005cf2e.jpg",
+    "size": 18982,
+    "sha256": "5005cf2e50fe8ff42c38c6d0895a405d26e1f240c3916a816098dc4455d8c06b"
    },
    "atlas": {
-    "file": "deputy_atlas_ef228c96.jpg",
-    "size": 161345,
-    "sha256": "ef228c96ffd75cd21b7e9ccb9b16a80c222c262ccc060928df018bf2666d6a54"
+    "file": "deputy_atlas_9b6a3e0f.jpg",
+    "size": 158129,
+    "sha256": "9b6a3e0f35a851ef4509e69843110a4acfe9142366e8d1ac10e33c34610bd2d5"
    },
    "alpha": {
-    "file": "deputy_alpha_6198a0f3.png",
-    "size": 25185,
-    "sha256": "6198a0f33cb39233f98f99b6712c01abf2c159a525001b3157d2de28b285be45"
+    "file": "deputy_alpha_5c2a4f71.png",
+    "size": 2861,
+    "sha256": "5c2a4f71a164474be993d87c732c057065298cbe709b4cddb18c4cceb37e281d"
    }
   },
   "Detective": {
    "anim": {
-    "file": "detective_anim_c489bbca.json",
-    "size": 14178,
-    "sha256": "c489bbca391f50b009c15479ae29bb5cffc9c3bbdf41b1d253440b8ee6bd869d"
+    "file": "detective_anim_4cfb7502.json",
+    "size": 13620,
+    "sha256": "4cfb7502102954780050a2cd21d073efd3e3abb33afce9f5e8044279b5328ac8"
    },
    "plate": {
-    "file": "detective_plate_a0dc1682.jpg",
-    "size": 13188,
-    "sha256": "a0dc16827f3838ed7d7ccfcad82727efe36892ae25ecc694218c68a9485cf74f"
+    "file": "detective_plate_dada2749.jpg",
+    "size": 22935,
+    "sha256": "dada2749853091a0e47e57f9a382351e6f2a90650793724dcdc1ab52ff413315"
    },
    "atlas": {
-    "file": "detective_atlas_b6e05b97.jpg",
-    "size": 138830,
-    "sha256": "b6e05b97965764c88ffb3c798d671285037bedbb7126827bd7b45ffd35c6df31"
+    "file": "detective_atlas_9d6c303c.jpg",
+    "size": 110869,
+    "sha256": "9d6c303cff33fdca4231e71981013c6ff26ed08886af89d569924111bd9a2b34"
    },
    "alpha": {
-    "file": "detective_alpha_9aa77e19.png",
-    "size": 26236,
-    "sha256": "9aa77e1958845655e773d0025bbcc35f18bf43eb921b0804d2dcd002c48b3890"
+    "file": "detective_alpha_b3408046.png",
+    "size": 2204,
+    "sha256": "b3408046da3309145d6bb4eefe92fa271ea6bee84ae706c5032d1a53c1994f84"
    }
   },
   "Engineer": {
    "anim": {
-    "file": "engineer_anim_76276a62.json",
-    "size": 11835,
-    "sha256": "76276a6261651c30fd6e112ca11dc7624aa7550b9f40661818710ad9c3748260"
+    "file": "engineer_anim_a8636c1d.json",
+    "size": 9484,
+    "sha256": "a8636c1d8f8206b1dc3ba5ecd51e28fef29534fcb91900806d784edd2d06f67b"
    },
    "plate": {
-    "file": "engineer_plate_312d4d48.jpg",
-    "size": 14053,
-    "sha256": "312d4d481e7bab6f96087d5bdcf6062cfd8e371598bee1051010e95a80267fd7"
+    "file": "engineer_plate_430fb04d.jpg",
+    "size": 17962,
+    "sha256": "430fb04df6adcaab2d4c89db8c7e70ad0ab36469b5e67a2fced5a6bec6ac27d0"
    },
    "atlas": {
-    "file": "engineer_atlas_0648d900.jpg",
-    "size": 172336,
-    "sha256": "0648d900a77e9e3897a55c5fcbdc3a2f47b5accd7dc8bf2bf7ba2c97d5b60eec"
+    "file": "engineer_atlas_a8348920.jpg",
+    "size": 156995,
+    "sha256": "a8348920a2e72bec77050173ca98b7790b8fc0e55818086652cd651f17b68a22"
    },
    "alpha": {
-    "file": "engineer_alpha_91e13bd6.png",
-    "size": 26371,
-    "sha256": "91e13bd68a77abefd81bd9a8f82833c0707cde739e986bf858d2c7bd73a69969"
+    "file": "engineer_alpha_323e0d6b.png",
+    "size": 2745,
+    "sha256": "323e0d6ba18cf73990d7a61c5ee00d8691436efc431d60c3c8f95a422b6f560f"
    }
   },
   "Eraser": {
    "anim": {
-    "file": "eraser_anim_9f694c27.json",
-    "size": 16954,
-    "sha256": "9f694c27712a80e35eda0610b03b751f6212aa77af285969b82709b0e63fbf50"
+    "file": "eraser_anim_fbd307d6.json",
+    "size": 10620,
+    "sha256": "fbd307d6a516fc2bdb1946a48ee90704572b4cf317cbcfbc00c0c70d0e31f153"
    },
    "plate": {
-    "file": "eraser_plate_06c43c5d.jpg",
-    "size": 15127,
-    "sha256": "06c43c5d1bbc1988ad4f7379e4d5ed2dc4ba9ed802d41b46e83a8fa1d01fc3c6"
+    "file": "eraser_plate_45a342af.jpg",
+    "size": 17578,
+    "sha256": "45a342af51d9f1be1ea5f99fdcebcaf6634065c4e93637215037fe584c8a9e9a"
    },
    "atlas": {
-    "file": "eraser_atlas_4ff41875.jpg",
-    "size": 108691,
-    "sha256": "4ff41875a7dbe77721f80b6cf1998fa4b8b4eb52dea8e51f0178bd8536a7ff4b"
+    "file": "eraser_atlas_3e55c874.jpg",
+    "size": 158958,
+    "sha256": "3e55c874c020016cf1ec09c3f30d4a6bfd2bbf8a372b6c11a9d1763c34e26c7c"
    },
    "alpha": {
-    "file": "eraser_alpha_9c09b596.png",
-    "size": 15697,
-    "sha256": "9c09b59637a12f4860ae72e1b92952d1652b1b6933f409f6ed76b06304fc75ff"
+    "file": "eraser_alpha_f23c4d58.png",
+    "size": 2771,
+    "sha256": "f23c4d58c95fe0a29ef24d2fe18e2f227f4a270ff18790ab7b7f77f2b7c96051"
    }
   },
   "Evil Guesser": {
    "anim": {
-    "file": "evilguesser_anim_d0217e1f.json",
-    "size": 18290,
-    "sha256": "d0217e1fe22cabd81111c99789fbebabfc03a5519ef1f68ba2f1375a74a2f483"
+    "file": "evilguesser_anim_93ebc42f.json",
+    "size": 8888,
+    "sha256": "93ebc42f1f7389760fb451965b93b4477a1e2c258ff48bbd0de3a04b1d5bc94c"
    },
    "plate": {
-    "file": "evilguesser_plate_f5aab5d5.jpg",
-    "size": 15142,
-    "sha256": "f5aab5d5feb89bef38f9a2335bc09f3488bf89239a9409e3fdee4bfc94cc4f90"
+    "file": "evilguesser_plate_ed2b3b35.jpg",
+    "size": 20097,
+    "sha256": "ed2b3b354bea68555a692eca4ae6e9b51244b5e4ae7c466aff97a8f881afdf8a"
    },
    "atlas": {
-    "file": "evilguesser_atlas_0a7348b2.jpg",
-    "size": 94303,
-    "sha256": "0a7348b23bb9139a15e5f9885b2c57f22d18c42cb971c2e2465bcb30faf80e08"
+    "file": "evilguesser_atlas_0765e47b.jpg",
+    "size": 134957,
+    "sha256": "0765e47b99b2ee37b9ca683a5dd51f420ee68c66674c2920feb6dd55150fb71b"
    },
    "alpha": {
-    "file": "evilguesser_alpha_12841b5c.png",
-    "size": 16815,
-    "sha256": "12841b5c8df7674ff40c82873e7f1ddecdc941e6ae820c39c6695fa441b6dc03"
+    "file": "evilguesser_alpha_536ebeb4.png",
+    "size": 2649,
+    "sha256": "536ebeb41fdebf0155a42ef4b01ee1e8e153f2b7dc2c2f387f5b0a53fbda2d57"
    }
   },
   "Faker": {
    "anim": {
-    "file": "faker_anim_bb8d37c9.json",
-    "size": 15342,
-    "sha256": "bb8d37c9311b8d122838678ec663fb9053a3550821d8fc6bcb0fe2ebc9e7f303"
+    "file": "faker_anim_a4728c26.json",
+    "size": 14392,
+    "sha256": "a4728c264b6a766e110918778a67a7773d749618794af1dbc714c999fe49113b"
    },
    "plate": {
-    "file": "faker_plate_1026ec7b.jpg",
-    "size": 13209,
-    "sha256": "1026ec7b9096f7204cc898a23cf5149d8bcf61da0b224e4de20ed6a44b36151d"
+    "file": "faker_plate_b153e82a.jpg",
+    "size": 17610,
+    "sha256": "b153e82a0178b41b5b5464f2cf4fe6d979542d7b5202ef3978a5138aa8488629"
    },
    "atlas": {
-    "file": "faker_atlas_e3b4567d.jpg",
-    "size": 173917,
-    "sha256": "e3b4567d3f42e7634caf80e9524d0e7ca009cbd1eb2106a9cae0f5ce3c9f5d5f"
+    "file": "faker_atlas_5bbd199f.jpg",
+    "size": 192952,
+    "sha256": "5bbd199f5eed173a7a11c8d254649f79abd73216c2bf141525bb2028f2325b0d"
    },
    "alpha": {
-    "file": "faker_alpha_a8415814.png",
-    "size": 30631,
-    "sha256": "a841581405093453e898b1c6b8caaef8f95d6ebeaec061b0b5f3058425c97d23"
+    "file": "faker_alpha_fe62e6e5.png",
+    "size": 3876,
+    "sha256": "fe62e6e5bc5c05ccc7db34b8ba58ce03f28fe9b9c05d72bff1c730764fdc03c5"
    }
   },
   "Follower": {
    "anim": {
-    "file": "follower_anim_33a15a64.json",
-    "size": 13450,
-    "sha256": "33a15a64206c052cfd2b2207b3cdebc89230cafc10f8f69df39420cc90e5711c"
+    "file": "follower_anim_6b974519.json",
+    "size": 9304,
+    "sha256": "6b9745195c6d1adfa3ca923c730769b28817f5263704a0a5e980cd3931af684e"
    },
    "plate": {
-    "file": "follower_plate_a0dc1682.jpg",
-    "size": 13188,
-    "sha256": "a0dc16827f3838ed7d7ccfcad82727efe36892ae25ecc694218c68a9485cf74f"
+    "file": "follower_plate_3467002a.jpg",
+    "size": 19530,
+    "sha256": "3467002a08a7b802620450b124b69618ca9588adbdfe70a2b33c0ff50f43c2bc"
    },
    "atlas": {
-    "file": "follower_atlas_cfabc4a5.jpg",
-    "size": 74552,
-    "sha256": "cfabc4a59304a5ecb24cf938765c5b6698072b050f684a7155f4c4dd0f6e24e9"
+    "file": "follower_atlas_acdf3c01.jpg",
+    "size": 145354,
+    "sha256": "acdf3c0165174fcbfb5b9251661cc3c505d7a90b9802a25ca8306b9fe7b9ced3"
    },
    "alpha": {
-    "file": "follower_alpha_1da1da77.png",
-    "size": 13737,
-    "sha256": "1da1da7768005a641ed4ac88268d791ebd75d7f089bb48eaf9918dfc3f883320"
+    "file": "follower_alpha_9674cc90.png",
+    "size": 2800,
+    "sha256": "9674cc90cf4195bd2c5a202254371ef3a5381f04011987baf2a5062a632eadc6"
    }
   },
   "Gambler": {
    "anim": {
-    "file": "gambler_anim_fb839dc6.json",
-    "size": 17482,
-    "sha256": "fb839dc662a862fc2f50485d79a154891a25f448f26e2be07036980635a08f68"
+    "file": "gambler_anim_84a9106b.json",
+    "size": 20965,
+    "sha256": "84a9106b3b748e61f058179d8329f3aa26563ae6511f4733547fb8867c5f49bd"
    },
    "plate": {
-    "file": "gambler_plate_492420ef.jpg",
-    "size": 15140,
-    "sha256": "492420efa2141f4ca59e0224ee2cc236752a849a4f907e09a8c6facace179dc3"
+    "file": "gambler_plate_9b51af32.jpg",
+    "size": 21959,
+    "sha256": "9b51af32fd7fb8da47d021a793f3f92153c5cd450938703beb9f72453581870d"
    },
    "atlas": {
-    "file": "gambler_atlas_fba7c2a3.jpg",
-    "size": 183362,
-    "sha256": "fba7c2a36792bc5a43052556de167054768cf2068d5c98c6153ad40eed512d45"
+    "file": "gambler_atlas_c8957a83.jpg",
+    "size": 196269,
+    "sha256": "c8957a8311ebaed33dec54afa83085761312ec016a12181d6065d11b193926ae"
    },
    "alpha": {
-    "file": "gambler_alpha_f790ead1.png",
-    "size": 31598,
-    "sha256": "f790ead13c65e7f7478cbf60c5858276a71bf0153bf38996cf4501a46b4375cb"
+    "file": "gambler_alpha_6944e931.png",
+    "size": 3288,
+    "sha256": "6944e931574cf8c32d40c475cbcb00f79aeedcd5c2fae56ece11ac6e74480f72"
    }
   },
   "Giant": {
    "anim": {
-    "file": "giant_anim_cb91b303.json",
-    "size": 17307,
-    "sha256": "cb91b30393eac6276b9aac3e6b767846deb8c868ba3bc68caa0afb16d39d520f"
+    "file": "giant_anim_c470762c.json",
+    "size": 17748,
+    "sha256": "c470762c3b191fae3c8b3f5a49ba92d4e02c3c64e2b790fedfeb62738153cb3b"
    },
    "plate": {
-    "file": "giant_plate_a0dc1682.jpg",
-    "size": 13188,
-    "sha256": "a0dc16827f3838ed7d7ccfcad82727efe36892ae25ecc694218c68a9485cf74f"
+    "file": "giant_plate_9d8aa652.jpg",
+    "size": 22780,
+    "sha256": "9d8aa6524841aae81338b8e0db8eb65f2582df57ff3389e7b0c059f6f5028d60"
    },
    "atlas": {
-    "file": "giant_atlas_d70df114.jpg",
-    "size": 265220,
-    "sha256": "d70df1147f47b3715beb21da07098eb849ce0d6e9252413898c8bc78a27ca690"
+    "file": "giant_atlas_fff4056f.jpg",
+    "size": 208333,
+    "sha256": "fff4056fbb81cd1142577cbf3481807d87fc85d310de0740c081a2e1089c98f2"
    },
    "alpha": {
-    "file": "giant_alpha_43540011.png",
-    "size": 58003,
-    "sha256": "4354001146a51f07bc8105eb9ac25539168254691b7d4e0ef3260556093f93cd"
+    "file": "giant_alpha_187d9bf2.png",
+    "size": 3870,
+    "sha256": "187d9bf2fb64ce887b85e87d20801d93fae4ced98f92bbc288a5180e246b06fa"
    }
   },
   "Godfather": {
    "anim": {
-    "file": "godfather_anim_05335966.json",
-    "size": 17398,
-    "sha256": "053359662207180c596f5ebc7d1bc6446a062f5ef36f084bc612ed9e015c90dc"
+    "file": "godfather_anim_cffb3f5e.json",
+    "size": 14228,
+    "sha256": "cffb3f5e69a1aa90143275cad0558df2a2942036afc52da2a57f12be1f2b0821"
    },
    "plate": {
-    "file": "godfather_plate_a0dc1682.jpg",
-    "size": 13188,
-    "sha256": "a0dc16827f3838ed7d7ccfcad82727efe36892ae25ecc694218c68a9485cf74f"
+    "file": "godfather_plate_c27fc734.jpg",
+    "size": 22448,
+    "sha256": "c27fc734e1c14888d4133312f7028273a63d40c37952f41bb73fe0583716a2f4"
    },
    "atlas": {
-    "file": "godfather_atlas_d00b98d4.jpg",
-    "size": 128156,
-    "sha256": "d00b98d4e59824446e6f0f8aef6ba0798f652135f7c3c347b68351197ea2299d"
+    "file": "godfather_atlas_a31d9777.jpg",
+    "size": 157160,
+    "sha256": "a31d97775eb0bcaa3980a6d30382824c43451d755c4b8bab8b570face6bcd668"
    },
    "alpha": {
-    "file": "godfather_alpha_6f02a801.png",
-    "size": 21499,
-    "sha256": "6f02a801392d1ac3c61a30831fb4ced66de9ee7805b0fac93091f87ae55d0fe1"
+    "file": "godfather_alpha_edb7c508.png",
+    "size": 2737,
+    "sha256": "edb7c508c141cd702e15e58bead47920c18a197343d0a5d2a9c1f56e6a2058e5"
    }
   },
   "Hacker": {
    "anim": {
-    "file": "hacker_anim_4b668691.json",
-    "size": 10390,
-    "sha256": "4b668691137a61baac977a7bf5d09f5a6c0cc8120119e78a5b47989934d0cd23"
+    "file": "hacker_anim_490a2a08.json",
+    "size": 7676,
+    "sha256": "490a2a0818308f61c7335d7cc78d580b6bde9af8aab74f9cbf4dd88651cf9710"
    },
    "plate": {
-    "file": "hacker_plate_a0dc1682.jpg",
-    "size": 13188,
-    "sha256": "a0dc16827f3838ed7d7ccfcad82727efe36892ae25ecc694218c68a9485cf74f"
+    "file": "hacker_plate_2b6b0de5.jpg",
+    "size": 19091,
+    "sha256": "2b6b0de5548a7fcaf2ea4316f1b66d7529962bb84a9f86d6dbb67282717ff5b0"
    },
    "atlas": {
-    "file": "hacker_atlas_7e576260.jpg",
-    "size": 49853,
-    "sha256": "7e57626087eade2215dff5291ca87184e573f17bc37346b8a6bed6e507721436"
+    "file": "hacker_atlas_ab105508.jpg",
+    "size": 59210,
+    "sha256": "ab1055081f233868fe68b2f5e65de791e8051311ec440743080ed7ebb1bbd5c2"
    },
    "alpha": {
-    "file": "hacker_alpha_49ad5088.png",
-    "size": 6533,
-    "sha256": "49ad50888820a8e5d9635cce2151180105d641f7d4f0a694d0222ec961099f5d"
+    "file": "hacker_alpha_b1794c86.png",
+    "size": 1195,
+    "sha256": "b1794c8629fdabb8372f0d270acf6e8aec9535a340c049b5b8ad96223a583aad"
    }
   },
   "Hunter": {
    "anim": {
-    "file": "hunter_anim_a0448718.json",
-    "size": 10314,
-    "sha256": "a0448718558d07b26123b4ff7be504a7be2e485442ed6a5180208d67d5405cb4"
+    "file": "hunter_anim_bc3dc1db.json",
+    "size": 15876,
+    "sha256": "bc3dc1dbbe1ac35f2c9d01960ca50b91806981c5ddfdce62c3d508eaf1c0bf0a"
    },
    "plate": {
-    "file": "hunter_plate_a0dc1682.jpg",
-    "size": 13188,
-    "sha256": "a0dc16827f3838ed7d7ccfcad82727efe36892ae25ecc694218c68a9485cf74f"
+    "file": "hunter_plate_e42708de.jpg",
+    "size": 13714,
+    "sha256": "e42708dedc2e2436c1bcf3f914879db07a597063e177e04301501793c0fb1b2f"
    },
    "atlas": {
-    "file": "hunter_atlas_24877279.jpg",
-    "size": 149376,
-    "sha256": "248772791a061247f1972288e075e88abd75a86665e8f5ffe2aa215d92097f70"
+    "file": "hunter_atlas_8118b321.jpg",
+    "size": 172217,
+    "sha256": "8118b321f6b6fd60259389ea32ae2e66522eefe82d187a8a097080acf7d977f4"
    },
    "alpha": {
-    "file": "hunter_alpha_8a0f7ec3.png",
-    "size": 29281,
-    "sha256": "8a0f7ec33cfc422e671b7db1a64dd2796389cf216ae7f221f4f4cf11372adb17"
+    "file": "hunter_alpha_8adef528.png",
+    "size": 3488,
+    "sha256": "8adef5281fde1a21da901b599d3684f33c0f70952293c83a7def7948c9e933df"
    }
   },
   "Hypnotist": {
    "anim": {
-    "file": "hypnotist_anim_12256ce3.json",
-    "size": 15394,
-    "sha256": "12256ce3b73688d97f35bebe318de0c5519e4f3e107b278e2c0aa45d9dfad290"
+    "file": "hypnotist_anim_f7ff751c.json",
+    "size": 11616,
+    "sha256": "f7ff751c8d976f703d89b0744c8e12512cbf0f1920306c266a3c93168430a5ee"
    },
    "plate": {
-    "file": "hypnotist_plate_492420ef.jpg",
-    "size": 15140,
-    "sha256": "492420efa2141f4ca59e0224ee2cc236752a849a4f907e09a8c6facace179dc3"
+    "file": "hypnotist_plate_4c8920f1.jpg",
+    "size": 25066,
+    "sha256": "4c8920f1eaf80cee56889addc116dce1b8e5d146f4125b8f0152770c00b08b20"
    },
    "atlas": {
-    "file": "hypnotist_atlas_ce276199.jpg",
-    "size": 186665,
-    "sha256": "ce276199184cdc7f141147f10ea81041a145a9ade8f32a59dcff64cf3e0d16e0"
+    "file": "hypnotist_atlas_5b947014.jpg",
+    "size": 143101,
+    "sha256": "5b9470146ef5150987a7aa75f3d21fc9a59b0a05f64c3570f7b036fca46c18a8"
    },
    "alpha": {
-    "file": "hypnotist_alpha_73099955.png",
-    "size": 28966,
-    "sha256": "73099955b7ed55138e13556ab052c2e8708159585c7985ce990ffff41902b52b"
+    "file": "hypnotist_alpha_542a6786.png",
+    "size": 2618,
+    "sha256": "542a67868c3503353b66b73be6165ba79244f0706ae53978f7e6e360077f6fc4"
    }
   },
   "Illusionist": {
    "anim": {
-    "file": "illusionist_anim_963f79a4.json",
-    "size": 12946,
-    "sha256": "963f79a457ee96932fa57019ca3f9b948d2bc3b86b33aac542eca27661d5595d"
+    "file": "illusionist_anim_1cfd750a.json",
+    "size": 16001,
+    "sha256": "1cfd750ae6436a0238537fe00ad6d2d0234f5d4940b636c430fc21f5e30cb985"
    },
    "plate": {
-    "file": "illusionist_plate_1026ec7b.jpg",
-    "size": 13209,
-    "sha256": "1026ec7b9096f7204cc898a23cf5149d8bcf61da0b224e4de20ed6a44b36151d"
+    "file": "illusionist_plate_e90b23af.jpg",
+    "size": 19559,
+    "sha256": "e90b23afc11dff82099c3ae93ca905a2ec9a282f8a9bc3a87d018e53db83317f"
    },
    "atlas": {
-    "file": "illusionist_atlas_614eac72.jpg",
-    "size": 186790,
-    "sha256": "614eac72b26d1b089190831a4f6835ac7e386d36562c15fc7599f261c5103874"
+    "file": "illusionist_atlas_4f5ce298.jpg",
+    "size": 254925,
+    "sha256": "4f5ce2986eca541b6990361176a39d6e1002ce50d7e10ad7dfa60976e9be4576"
    },
    "alpha": {
-    "file": "illusionist_alpha_cea7c12f.png",
-    "size": 34568,
-    "sha256": "cea7c12fc4104525774d0b41daaca77c05e64d67fcb6882028db15f79785bb8f"
+    "file": "illusionist_alpha_2c060bfd.png",
+    "size": 4653,
+    "sha256": "2c060bfd86a96c8f6e57d287bf934624ebdb00f9a785ccb3669362e5c440c5a3"
    }
   },
   "Invert": {
    "anim": {
-    "file": "invert_anim_95077b38.json",
-    "size": 5418,
-    "sha256": "95077b38c084a1e9ce7c97d83c0bd27841d6fdfdcb563e3f27308859901348ff"
+    "file": "invert_anim_5b1a9439.json",
+    "size": 12556,
+    "sha256": "5b1a94390d7d34e989f50f14293d67173da139ba8ffe865f2614253ea4d5530a"
    },
    "plate": {
-    "file": "invert_plate_a0dc1682.jpg",
-    "size": 13188,
-    "sha256": "a0dc16827f3838ed7d7ccfcad82727efe36892ae25ecc694218c68a9485cf74f"
+    "file": "invert_plate_b0046ad8.jpg",
+    "size": 27200,
+    "sha256": "b0046ad8c66b5fef60145cd1b12cf524cdc6b9ecbff296fb4e9886d5c9b573b0"
    },
    "atlas": {
-    "file": "invert_atlas_e31c9af2.jpg",
-    "size": 127092,
-    "sha256": "e31c9af222fb9ee1fa80af99ec3dd6ef00026ef72728dee987d07e466ee864b0"
+    "file": "invert_atlas_4339b184.jpg",
+    "size": 152358,
+    "sha256": "4339b1840a2e6df40257de1c237f906d1309ef7a639a6fe3319b5a0d519f6c46"
    },
    "alpha": {
-    "file": "invert_alpha_41277c66.png",
-    "size": 25055,
-    "sha256": "41277c6664f5ca7be7c50828d6c1923bc33cf5bf2dee3083af8f63350f6e12de"
+    "file": "invert_alpha_38d8ebf8.png",
+    "size": 3116,
+    "sha256": "38d8ebf88dbc62d4c03df6d231b48e33f1f7799c64d3ba5ad1269d205c635f2f"
    }
   },
   "Jackal": {
    "anim": {
-    "file": "jackal_anim_c36e589a.json",
-    "size": 11978,
-    "sha256": "c36e589ab885833fcc3a0bd1341e72d37bb7c1bf04d35370f15a3fabcdf53479"
+    "file": "jackal_anim_3c0d2836.json",
+    "size": 13108,
+    "sha256": "3c0d28360519ae6f88d8073a81508809bdd116e484e76089df4a325076c448f0"
    },
    "plate": {
-    "file": "jackal_plate_a0dc1682.jpg",
-    "size": 13188,
-    "sha256": "a0dc16827f3838ed7d7ccfcad82727efe36892ae25ecc694218c68a9485cf74f"
+    "file": "jackal_plate_94579b5c.jpg",
+    "size": 19719,
+    "sha256": "94579b5c4415e82176de7b6734cd2ff31b910e30b5abf9609d697bf630df4fee"
    },
    "atlas": {
-    "file": "jackal_atlas_da02c49a.jpg",
-    "size": 166182,
-    "sha256": "da02c49a31fa0c22254a4f013bae5f34042a713f55c60d6df2f253a981403944"
+    "file": "jackal_atlas_05d05ede.jpg",
+    "size": 182572,
+    "sha256": "05d05edeec30d651844f6d41ccaf1646b5d3f05109dd5e114d5ea699ca3aa4fc"
    },
    "alpha": {
-    "file": "jackal_alpha_886c537d.png",
-    "size": 29472,
-    "sha256": "886c537d73bb435d60a345440c0371d7b0dea1c65875fe3dfadee790899de3ad"
+    "file": "jackal_alpha_f561d8c6.png",
+    "size": 3502,
+    "sha256": "f561d8c6a0d49ee1f6a961411ca37c60e156c0d5def4af861f3ebf81904af1a9"
    }
   },
   "Janitor": {
    "anim": {
-    "file": "janitor_anim_46254738.json",
-    "size": 10754,
-    "sha256": "4625473829fd79d5db6ae8b7ab47e0bdef768c10310c475640e06871465f3109"
+    "file": "janitor_anim_bb2d81ae.json",
+    "size": 10628,
+    "sha256": "bb2d81aee4d3853c9c418c4944962997a8486db5fa6eab718b10271e564118f8"
    },
    "plate": {
-    "file": "janitor_plate_1026ec7b.jpg",
-    "size": 13209,
-    "sha256": "1026ec7b9096f7204cc898a23cf5149d8bcf61da0b224e4de20ed6a44b36151d"
+    "file": "janitor_plate_868526c1.jpg",
+    "size": 21130,
+    "sha256": "868526c12da7823c22f91645eae2e250e2c9f61d865b7a9394633c4efc9780bf"
    },
    "atlas": {
-    "file": "janitor_atlas_84a2e931.jpg",
-    "size": 137396,
-    "sha256": "84a2e931ef83bdd10d7e4843b4096b18e24242abf8be001de798073e0a15ea05"
+    "file": "janitor_atlas_b3201d1e.jpg",
+    "size": 181640,
+    "sha256": "b3201d1e1b71159a2a2229663aa6845ca24c0c5f4821ed7b910231aa5360532c"
    },
    "alpha": {
-    "file": "janitor_alpha_fb1cfb20.png",
-    "size": 27452,
-    "sha256": "fb1cfb209274451592454bf6b00777d8f724b60859185f503668782729a1f823"
+    "file": "janitor_alpha_ffbb6f42.png",
+    "size": 3649,
+    "sha256": "ffbb6f42b69cc25f3089136897102797f751733cf5e46bb079f84f1c20282412"
    }
   },
   "Jester": {
    "anim": {
-    "file": "jester_anim_93b4cb41.json",
-    "size": 21866,
-    "sha256": "93b4cb41686c48f929ec16277883ecda0d51d25f62de5d9f3535fcb4e4bb13c0"
+    "file": "jester_anim_a2ffd69c.json",
+    "size": 11640,
+    "sha256": "a2ffd69cb5d5a95a7b48cec70663bf861af15c2c11d00a5f3b9ffe672d1ee070"
    },
    "plate": {
-    "file": "jester_plate_0f644d06.jpg",
-    "size": 15127,
-    "sha256": "0f644d06e5110631c48fc284ecd62611571e6e9874321d4675887dbbca64b487"
+    "file": "jester_plate_8809b80e.jpg",
+    "size": 23652,
+    "sha256": "8809b80ed57f15077f47a372d1211365303025d6eb90a4fb2703a0e575f4b6d7"
    },
    "atlas": {
-    "file": "jester_atlas_c1ebce99.jpg",
-    "size": 165725,
-    "sha256": "c1ebce9966c6ace481bc829e8218000aacd5b7426fafedf1c408df0a841e6ee2"
+    "file": "jester_atlas_72f7d730.jpg",
+    "size": 186559,
+    "sha256": "72f7d7300295c4ab5ca7a96392b574e3a793851fda5dbccbbd241b6fc8383a6d"
    },
    "alpha": {
-    "file": "jester_alpha_302ad006.png",
-    "size": 29204,
-    "sha256": "302ad00631a82bba9ecf05fb6eaa7f22cdb941e0772d214bb5c7644165cd7ce4"
+    "file": "jester_alpha_7937ce22.png",
+    "size": 3370,
+    "sha256": "7937ce2210e1eee60a46555371fdb155ec206c38856909164db7c9bb699670a8"
    }
   },
   "King": {
    "anim": {
-    "file": "king_anim_1a019a0b.json",
-    "size": 16778,
-    "sha256": "1a019a0b6ad080a576f964bb359968ff59edc719e220c2d1f89937109dc7bcdb"
+    "file": "king_anim_227119a7.json",
+    "size": 17344,
+    "sha256": "227119a73de234cc21fdc8a7265499b6d180c60cc2ee80eea83493bbcb7bc373"
    },
    "plate": {
-    "file": "king_plate_a0dc1682.jpg",
-    "size": 13188,
-    "sha256": "a0dc16827f3838ed7d7ccfcad82727efe36892ae25ecc694218c68a9485cf74f"
+    "file": "king_plate_937195fd.jpg",
+    "size": 23139,
+    "sha256": "937195fdbab487899129e43143e93a99741fda8a6f30b52e0abfe440445edf81"
    },
    "atlas": {
-    "file": "king_atlas_ee6d91ac.jpg",
-    "size": 172093,
-    "sha256": "ee6d91accb8eee1c91792ee4b7153ca5357855db51b1021d84068c59872aa5a2"
+    "file": "king_atlas_36a07e7e.jpg",
+    "size": 203550,
+    "sha256": "36a07e7ef119d39bc62b4912223292fb93a12fa8417eb0b5d113ee9cc8c81e10"
    },
    "alpha": {
-    "file": "king_alpha_e476ee4d.png",
-    "size": 21827,
-    "sha256": "e476ee4d9537b6550aa8ef89c177cd38ac078b3b0d886292fcd79824d55839f8"
+    "file": "king_alpha_d6a62b92.png",
+    "size": 3637,
+    "sha256": "d6a62b927e1eef0c4ca55240cd71a56799fd51e06dbe64075efcad8dc69fc295"
    }
   },
   "Last Words": {
    "anim": {
-    "file": "lastwords_anim_f7b72645.json",
-    "size": 17698,
-    "sha256": "f7b726451ca848e26e9aa3214a1f0587ca2bea6372fa1d3d928c92e97b3977cf"
+    "file": "lastwords_anim_661b1c31.json",
+    "size": 13460,
+    "sha256": "661b1c3122a593fcf4dca5c85eed5534f24d80eefc142d1c79c2e7a0a3b6ac32"
    },
    "plate": {
-    "file": "lastwords_plate_04478ae5.jpg",
-    "size": 15162,
-    "sha256": "04478ae54e5f2775d197fa72464bda3ee9573d02585799b0329e9c6a9f91bdbb"
+    "file": "lastwords_plate_e24a39fa.jpg",
+    "size": 21043,
+    "sha256": "e24a39fa8217cdf84f881d7494f4698cdd271849ba12a25918dd9e72fa04f919"
    },
    "atlas": {
-    "file": "lastwords_atlas_06eb9f76.jpg",
-    "size": 169140,
-    "sha256": "06eb9f766d9328f38d18f735dcacdf87f48681397a4a1e18ea108ce172aa83ae"
+    "file": "lastwords_atlas_870fe21e.jpg",
+    "size": 163322,
+    "sha256": "870fe21e5b62cec27e0b1853863b9a2b6d51c4f44cdd616b5654afc210cd61b2"
    },
    "alpha": {
-    "file": "lastwords_alpha_064eb9f1.png",
-    "size": 29149,
-    "sha256": "064eb9f18020116e2cb2b22b9670877f580567e54b0b01e0ae514895ae30a27e"
+    "file": "lastwords_alpha_6c5d1e50.png",
+    "size": 2904,
+    "sha256": "6c5d1e502707939eedfb91fff7832eccd75e8ff7c65ae6e90c471ae069199fb5"
    }
   },
   "Lawyer": {
    "anim": {
-    "file": "lawyer_anim_bac7f037.json",
-    "size": 16450,
-    "sha256": "bac7f0372f3e18b4398af33e7738aaf2c881a8fe76aeda033e318caf6f6320c6"
+    "file": "lawyer_anim_db9c1503.json",
+    "size": 21532,
+    "sha256": "db9c150397cc45f62238aa29ceaaee8dedb1453968fcd452bc32a35386cbe34b"
    },
    "plate": {
-    "file": "lawyer_plate_0f644d06.jpg",
-    "size": 15127,
-    "sha256": "0f644d06e5110631c48fc284ecd62611571e6e9874321d4675887dbbca64b487"
+    "file": "lawyer_plate_9f41582b.jpg",
+    "size": 21094,
+    "sha256": "9f41582b04e08d6a8acdc68435ad8d1678d9e1297c144f536ff6e43bf5596fae"
    },
    "atlas": {
-    "file": "lawyer_atlas_9765ba3f.jpg",
-    "size": 117951,
-    "sha256": "9765ba3f16086179ee00a04825621ab9b6d8f95a7be85a06679e3af6a42dd3e5"
+    "file": "lawyer_atlas_50c994fd.jpg",
+    "size": 157745,
+    "sha256": "50c994fd2dbc5d8aa1d042c1af450ba03ceae441996d815edda3f36db57a0dd7"
    },
    "alpha": {
-    "file": "lawyer_alpha_01f5d27a.png",
-    "size": 21611,
-    "sha256": "01f5d27ab1990439eba417da3199bf197b9f55ab3d1c8d2897ad3aaf820be8c8"
+    "file": "lawyer_alpha_9c6ca6da.png",
+    "size": 2581,
+    "sha256": "9c6ca6da6d394c85a8f36b5ed85abdc5027ec327146e21bce2b7dea9ff328759"
    }
   },
   "Lighter": {
    "anim": {
-    "file": "lighter_anim_f56dfb4c.json",
-    "size": 53135,
-    "sha256": "f56dfb4c61f94d98eb781b3bb262641fd1c1173dc3b32c79f3446d700b66105f"
+    "file": "lighter_anim_b4101da1.json",
+    "size": 15316,
+    "sha256": "b4101da1b289b4d768494b4ea19c6b6d58c9446f7beb96687117ed895e738afe"
    },
    "plate": {
-    "file": "lighter_plate_a0dc1682.jpg",
-    "size": 13188,
-    "sha256": "a0dc16827f3838ed7d7ccfcad82727efe36892ae25ecc694218c68a9485cf74f"
+    "file": "lighter_plate_349f3692.jpg",
+    "size": 17406,
+    "sha256": "349f36929bcbc7cd0b4c890b01b314402791fbe01160aa446f556d47528c32ae"
    },
    "atlas": {
-    "file": "lighter_atlas_7b88710d.jpg",
-    "size": 231455,
-    "sha256": "7b88710ddc096ac525e87242a0b62e16ae7b47ccb7a34f99c4a8ffe45c060e63"
+    "file": "lighter_atlas_a08f6221.jpg",
+    "size": 140524,
+    "sha256": "a08f62211db38610ac880e791b5746ce250db0db41b8fee1f00f085b6c5d0e84"
    },
    "alpha": {
-    "file": "lighter_alpha_70618f80.png",
-    "size": 35091,
-    "sha256": "70618f8065b638ede4e8f4b8e12df41d6f5a4b261605b82e4760b0371501ae55"
+    "file": "lighter_alpha_a74ea16f.png",
+    "size": 3209,
+    "sha256": "a74ea16fecbb56ae1a0b98bac7da5ebd403b5ff072c8e98fd5cbfa86e5153036"
    }
   },
   "Lover": {
    "anim": {
-    "file": "lover_anim_3ec5066f.json",
-    "size": 11598,
-    "sha256": "3ec5066f6edea75344003b0ebdeb0ad90246735be3d335c4edfdac849b75d1b6"
+    "file": "lover_anim_6e39bee0.json",
+    "size": 15780,
+    "sha256": "6e39bee0dc4725527a2621e7a357febbb093ac3c521cfb9ee849e5ebb13017cd"
    },
    "plate": {
-    "file": "lover_plate_a0dc1682.jpg",
-    "size": 13188,
-    "sha256": "a0dc16827f3838ed7d7ccfcad82727efe36892ae25ecc694218c68a9485cf74f"
+    "file": "lover_plate_bc9afbb9.jpg",
+    "size": 18503,
+    "sha256": "bc9afbb9979eb0391b7525f303bb0244b7507090ec2f382eff66e887e8462b9a"
    },
    "atlas": {
-    "file": "lover_atlas_75b674c0.jpg",
-    "size": 117925,
-    "sha256": "75b674c07b8f206e8a34eb91aa6a4e262e90634f91987f3b2b8883e08dfca0df"
+    "file": "lover_atlas_7ebebe0b.jpg",
+    "size": 137463,
+    "sha256": "7ebebe0b5cd10e9e51966f8a3ff3e3cb4071919f8cd04d67ed8dd8c29f69fabe"
    },
    "alpha": {
-    "file": "lover_alpha_a16428a4.png",
-    "size": 21789,
-    "sha256": "a16428a4b47281770bee43fcb3efa5313aa2c1368c97e162c85ac433f00b4f15"
+    "file": "lover_alpha_82683218.png",
+    "size": 2576,
+    "sha256": "8268321813fb52ae5291bae8d4f248660b2f32c0edffcd6af66bab4b2dcb55aa"
    }
   },
   "Mafioso": {
    "anim": {
-    "file": "mafioso_anim_49af2b8e.json",
-    "size": 17366,
-    "sha256": "49af2b8e848db422d94cd04abe0a644a312e6504733dec4abb2dbadfb655c973"
+    "file": "mafioso_anim_e98fc928.json",
+    "size": 12852,
+    "sha256": "e98fc92849ca03337e1f589319c2e7b858b81c4816e83dc0afa22510dc21021f"
    },
    "plate": {
-    "file": "mafioso_plate_a0dc1682.jpg",
-    "size": 13188,
-    "sha256": "a0dc16827f3838ed7d7ccfcad82727efe36892ae25ecc694218c68a9485cf74f"
+    "file": "mafioso_plate_6560e133.jpg",
+    "size": 15949,
+    "sha256": "6560e133b8750e28db384984b63d650ca02f13da05cd74a206116c36e34991d8"
    },
    "atlas": {
-    "file": "mafioso_atlas_198df187.jpg",
-    "size": 119946,
-    "sha256": "198df187409fb39bcbe31c9bb9f4b23531e9d9e412536275508e521a17c0d0e7"
+    "file": "mafioso_atlas_85dcc9a3.jpg",
+    "size": 184382,
+    "sha256": "85dcc9a34f64b5512ee801558bd9e38f01a26f46343db5cda7fc5ebc10ded7bf"
    },
    "alpha": {
-    "file": "mafioso_alpha_b38e7d6d.png",
-    "size": 23556,
-    "sha256": "b38e7d6d02e13686339b4d114e016a234187908275762cfb93f1edcdb8330f09"
+    "file": "mafioso_alpha_588fe5a6.png",
+    "size": 3205,
+    "sha256": "588fe5a6bb5e7107f2b70d9c501181253d57b581199c7320beee5eb6ac36e87f"
    }
   },
   "Maniac": {
    "anim": {
-    "file": "maniac_anim_be1660a2.json",
-    "size": 13734,
-    "sha256": "be1660a2c5ccc9698c714c52013ce32f3a24846ad1fe70526a37c64ea1afda54"
+    "file": "maniac_anim_09aa3c74.json",
+    "size": 14633,
+    "sha256": "09aa3c749ebb3840ccf99411bcfd5f63bfaf559858c95e975ddbaff943d24d24"
    },
    "plate": {
-    "file": "maniac_plate_a0dc1682.jpg",
-    "size": 13188,
-    "sha256": "a0dc16827f3838ed7d7ccfcad82727efe36892ae25ecc694218c68a9485cf74f"
+    "file": "maniac_plate_692da6d1.jpg",
+    "size": 20552,
+    "sha256": "692da6d15797ad41dc172b6c592e3d61a54bbb3af7bcaab3af5f02b40acfd4ce"
    },
    "atlas": {
-    "file": "maniac_atlas_c00dd4ca.jpg",
-    "size": 246593,
-    "sha256": "c00dd4ca0b5f0e66da50b48ee4f2f33baa066686f47bfb6311f92181924da94f"
+    "file": "maniac_atlas_b617241a.jpg",
+    "size": 246395,
+    "sha256": "b617241ac43de0ac0c04bba3101260265998078e76c7eb86118f6e3868a5c9b6"
    },
    "alpha": {
-    "file": "maniac_alpha_485d6ee4.png",
-    "size": 43878,
-    "sha256": "485d6ee4b36162546262557dacd7d6096162af6195fca5707c8a6c5df54f3b2e"
+    "file": "maniac_alpha_20009d54.png",
+    "size": 4498,
+    "sha256": "20009d54fcc3b7cb2a95d0a0054e173a20bd0e1bf4801fac1ca86c06ab21ae30"
    }
   },
   "Manipulator": {
    "anim": {
-    "file": "manipulator_anim_847ce1ea.json",
-    "size": 12546,
-    "sha256": "847ce1ea56716ff013e5141340532f2e278a09268727e9891bb0a4987c5b4209"
+    "file": "manipulator_anim_a0934f8a.json",
+    "size": 8424,
+    "sha256": "a0934f8abd1354b6f0982aec5eaef07f6538f87e62c294b54ca150f6cb038337"
    },
    "plate": {
-    "file": "manipulator_plate_413f8acd.jpg",
-    "size": 15706,
-    "sha256": "413f8acd4686a22f239cee608ad30f9da1c31da9c0ca75fe879c5bd01a052cad"
+    "file": "manipulator_plate_bb3fe0f1.jpg",
+    "size": 23671,
+    "sha256": "bb3fe0f10aaed7848ede2bc4a5fa59d144592359d3c00f3707ce79a046db318a"
    },
    "atlas": {
-    "file": "manipulator_atlas_7bb8c480.jpg",
-    "size": 95906,
-    "sha256": "7bb8c480c5ef986569d44a8d657775a764ffd6bb4c88fc01d18340f6689cd3de"
+    "file": "manipulator_atlas_a8df0f3d.jpg",
+    "size": 99196,
+    "sha256": "a8df0f3d87c943b810e093152fa654ac04abcab908198ef82219a349156c2e20"
    },
    "alpha": {
-    "file": "manipulator_alpha_29ddcd59.png",
-    "size": 18671,
-    "sha256": "29ddcd59da3db064e4724fdf53d228a961c4d7b8d850b68366677404b74c41ad"
+    "file": "manipulator_alpha_8c697392.png",
+    "size": 1901,
+    "sha256": "8c697392fa601d667da7ca1d79e6393974d9db563ee303d91577d7b8fe67b876"
    }
   },
   "Mayor": {
    "anim": {
-    "file": "mayor_anim_f6c4934e.json",
-    "size": 19714,
-    "sha256": "f6c4934e66636804d4cb79d300eb0a7b1755d04a23d68a92468a583faffd0c85"
+    "file": "mayor_anim_3375f8ba.json",
+    "size": 11028,
+    "sha256": "3375f8ba3f73af043613b175b70a480e681e3c7d8b4fce13d9d20c159e0c825f"
    },
    "plate": {
-    "file": "mayor_plate_0f644d06.jpg",
-    "size": 15127,
-    "sha256": "0f644d06e5110631c48fc284ecd62611571e6e9874321d4675887dbbca64b487"
+    "file": "mayor_plate_63594e67.jpg",
+    "size": 18589,
+    "sha256": "63594e6740da42e711e185286db930d04ad0d0c960e4bb2937336530a45423ec"
    },
    "atlas": {
-    "file": "mayor_atlas_25e641bf.jpg",
-    "size": 87395,
-    "sha256": "25e641bf8de7405401df8a01006f164dc4309836a6ab42972f6add6ad32495e1"
+    "file": "mayor_atlas_33e2c53c.jpg",
+    "size": 154461,
+    "sha256": "33e2c53cd4dba62bd07e22bc544ccfe851e6a2e5c2258b0046581ebdac7f30a3"
    },
    "alpha": {
-    "file": "mayor_alpha_8e1f6fcd.png",
-    "size": 15822,
-    "sha256": "8e1f6fcd72ce1a4003b1f41b16a18cc6f3d9c4d781ea4b68fa703a204117e79a"
+    "file": "mayor_alpha_e40b9bae.png",
+    "size": 3147,
+    "sha256": "e40b9baed1f3ff4a8599999e7d881616fc02e0c873ee31c7821fe1dee52fcad4"
    }
   },
   "Medic": {
    "anim": {
-    "file": "medic_anim_f110c3f0.json",
-    "size": 13182,
-    "sha256": "f110c3f0e288420f9aa669659574c68f47b58c8a27bac3307cff3fe799be9de3"
+    "file": "medic_anim_a259491f.json",
+    "size": 20216,
+    "sha256": "a259491ffe2f84e33c478a198f52e387c006860af4f5f2addd910b76fa3eec4a"
    },
    "plate": {
-    "file": "medic_plate_a0dc1682.jpg",
-    "size": 13188,
-    "sha256": "a0dc16827f3838ed7d7ccfcad82727efe36892ae25ecc694218c68a9485cf74f"
+    "file": "medic_plate_ec10767b.jpg",
+    "size": 21504,
+    "sha256": "ec10767bd421d90cb77a7fc1dab9a72f0ae5f9d81371f0b5615e3fca3c8b7425"
    },
    "atlas": {
-    "file": "medic_atlas_a7a2c0a4.jpg",
-    "size": 175417,
-    "sha256": "a7a2c0a469fc9fe74e4bda33bb8e5c929af9b60817694690bc59188daf7ff31b"
+    "file": "medic_atlas_b610fadc.jpg",
+    "size": 175392,
+    "sha256": "b610fadc9c2f608f28e3adb244ad10c3e42d3d97617bc12b774e9d44a0d8e147"
    },
    "alpha": {
-    "file": "medic_alpha_b526f058.png",
-    "size": 27638,
-    "sha256": "b526f0586b2aa391b129799d001641fd629a7976ca8458d56b3b759870409edf"
+    "file": "medic_alpha_20d9f26a.png",
+    "size": 3185,
+    "sha256": "20d9f26af4bef263117b47161b28181f42d2911cbe9fa8a0c7f57f4bd41144fb"
    }
   },
   "Medium": {
    "anim": {
-    "file": "medium_anim_fd77fbd4.json",
-    "size": 6978,
-    "sha256": "fd77fbd42ddba471eacb658bd77639398aa2fe979a9980ef0051a175dcf27ffc"
+    "file": "medium_anim_a4fffbf0.json",
+    "size": 14284,
+    "sha256": "a4fffbf0c8b2f429d4c5a2cccdd0e398df0d673a5821a2bb788b91bb0a6710d4"
    },
    "plate": {
-    "file": "medium_plate_1026ec7b.jpg",
-    "size": 13209,
-    "sha256": "1026ec7b9096f7204cc898a23cf5149d8bcf61da0b224e4de20ed6a44b36151d"
+    "file": "medium_plate_32911ed2.jpg",
+    "size": 17275,
+    "sha256": "32911ed2ef6f93141af5bdf4b599a6efaa86e304162b6cc5438e3c4a4bc80ddf"
    },
    "atlas": {
-    "file": "medium_atlas_fda82b84.jpg",
-    "size": 103736,
-    "sha256": "fda82b843796e6e03ade00f5f72061d1f01fea0fa7c56371966a6282753fac97"
+    "file": "medium_atlas_813fe8af.jpg",
+    "size": 105407,
+    "sha256": "813fe8afa6b9995993817c409e7efdf434a40b759a7d7a40c327c2723f5f4864"
    },
    "alpha": {
-    "file": "medium_alpha_d9baa3f7.png",
-    "size": 18334,
-    "sha256": "d9baa3f798ea2b7adbff6e46beba280c0b00202b59bef40948d319652d87e777"
+    "file": "medium_alpha_c3aba204.png",
+    "size": 2319,
+    "sha256": "c3aba2044403f54385ae68b82be72f36df0d015afd219145dc3867f47d9315c0"
    }
   },
   "Mini": {
    "anim": {
-    "file": "mini_anim_91ccefb5.json",
-    "size": 7918,
-    "sha256": "91ccefb5e3381832bd9ac5ca3bb43e86b04157556e423683e8d398dfb97731be"
+    "file": "mini_anim_b93e474b.json",
+    "size": 21152,
+    "sha256": "b93e474badb6c43591846cf198f6de4c48e5869c7d7105fbf997b33849a9e505"
    },
    "plate": {
-    "file": "mini_plate_a0dc1682.jpg",
-    "size": 13188,
-    "sha256": "a0dc16827f3838ed7d7ccfcad82727efe36892ae25ecc694218c68a9485cf74f"
+    "file": "mini_plate_3daedfea.jpg",
+    "size": 21725,
+    "sha256": "3daedfea2b7b43d545f62f90acb32b37feb2c5480d84e34bfa34d14b0c335758"
    },
    "atlas": {
-    "file": "mini_atlas_d097e0fe.jpg",
-    "size": 167559,
-    "sha256": "d097e0fe0ebc1071fb01eae66bdf976b4407c517b11f69db842c489e2fe8dfff"
+    "file": "mini_atlas_87865d1d.jpg",
+    "size": 192029,
+    "sha256": "87865d1d5608af7f92d36605fe057fc98bb64ce65922bc5e3e090a7e62a23b53"
    },
    "alpha": {
-    "file": "mini_alpha_3706d43b.png",
-    "size": 26122,
-    "sha256": "3706d43b751f1176352273b5d0d4a4e3660675e2c85a85827e129f862fc2edd5"
+    "file": "mini_alpha_a63aabe5.png",
+    "size": 3182,
+    "sha256": "a63aabe5d7a769c6db14a4e0a612c54213f88abff407032b42a9933609de3473"
    }
   },
   "Mixer": {
    "anim": {
-    "file": "mixer_anim_c206644c.json",
-    "size": 13626,
-    "sha256": "c206644c35cab2ee895c52702ac74fd433d52cea456e45bb41a6d5ee516b6bfe"
+    "file": "mixer_anim_28e76a4c.json",
+    "size": 6208,
+    "sha256": "28e76a4c63301e3ce66befb60bcea35bede81a019f03675168c7fc1b28181b8b"
    },
    "plate": {
-    "file": "mixer_plate_2cc53f50.jpg",
-    "size": 15089,
-    "sha256": "2cc53f50b6a71984c6a5b0bbb55646b6d635c024461d3f2e33f52232488d3369"
+    "file": "mixer_plate_58aa032a.jpg",
+    "size": 19987,
+    "sha256": "58aa032aea83f5bdbfdcc39fadd4d90312a078549d166a65316544d55a0fcb55"
    },
    "atlas": {
-    "file": "mixer_atlas_e8610b81.jpg",
-    "size": 143968,
-    "sha256": "e8610b81726c19cb78289b3b2857d3180c72b0bb6d3ecee5bfc21ee8ef78649a"
+    "file": "mixer_atlas_e9a4c299.jpg",
+    "size": 121350,
+    "sha256": "e9a4c2992097ffeee11696642d886fc087c58ae73f678ab9cc271d9f9264b694"
    },
    "alpha": {
-    "file": "mixer_alpha_e62bf114.png",
-    "size": 23992,
-    "sha256": "e62bf114e7a47cba41c48f57c1847b3a02e1caf98fd2577aa842ce8523cfe0d0"
+    "file": "mixer_alpha_ed77547d.png",
+    "size": 2254,
+    "sha256": "ed77547d271bbb5141eb3dae836cace653d8dc55a665fd1468a6f84916433040"
    }
   },
   "Morphling": {
    "anim": {
-    "file": "morphling_anim_afc8dc36.json",
-    "size": 14074,
-    "sha256": "afc8dc3642401d635618fdc83da70546d587f9b77532e3d1baf875fb151daf38"
+    "file": "morphling_anim_951dbb67.json",
+    "size": 12113,
+    "sha256": "951dbb673ec13eb9f1a777a9bc4c760ce7299ec81f443191bab0002658321df9"
    },
    "plate": {
-    "file": "morphling_plate_a0dc1682.jpg",
-    "size": 13188,
-    "sha256": "a0dc16827f3838ed7d7ccfcad82727efe36892ae25ecc694218c68a9485cf74f"
+    "file": "morphling_plate_1d200240.jpg",
+    "size": 15884,
+    "sha256": "1d200240526081d7a68a151c2c8a8ab86e1410a59ed811a587345fbbae9d3327"
    },
    "atlas": {
-    "file": "morphling_atlas_53c4806e.jpg",
-    "size": 122390,
-    "sha256": "53c4806e7b863b570019e4641478fcc53db1af456d8222e4e1d638ef80104c6c"
+    "file": "morphling_atlas_5f7e30ff.jpg",
+    "size": 177754,
+    "sha256": "5f7e30ff6af302d02687ac2cc9898556463b5a4ba5d8841a310df89944086b99"
    },
    "alpha": {
-    "file": "morphling_alpha_11b78cbc.png",
-    "size": 23089,
-    "sha256": "11b78cbcec0d8f70b98d8c280e5f0538a2d5e31de6e38e880014285be00bce1c"
+    "file": "morphling_alpha_277575d8.png",
+    "size": 3447,
+    "sha256": "277575d87f0d7ad52bf7b176d58a055a6e4ebe7185631d5fe9189ac2a00d351e"
    }
   },
   "Necromancer": {
    "anim": {
-    "file": "necromancer_anim_a50b102e.json",
-    "size": 8458,
-    "sha256": "a50b102e21fcb0d8518247cb31b9157ed324d0bd327c2f0cb023f192537a9cf4"
+    "file": "necromancer_anim_9e181054.json",
+    "size": 13332,
+    "sha256": "9e18105452811fac34d443e74398d2c560e473902a5e65c0d1deed81580006fe"
    },
    "plate": {
-    "file": "necromancer_plate_a0dc1682.jpg",
-    "size": 13188,
-    "sha256": "a0dc16827f3838ed7d7ccfcad82727efe36892ae25ecc694218c68a9485cf74f"
+    "file": "necromancer_plate_d3bfb4e1.jpg",
+    "size": 14829,
+    "sha256": "d3bfb4e1123e30f2347a2186e748f2ca37a0d7402f57e2353e6a5eb6bc7deef7"
    },
    "atlas": {
-    "file": "necromancer_atlas_36734bc2.jpg",
-    "size": 179550,
-    "sha256": "36734bc2c217355f43f1f124852ae184cdaf50a73f19ecd7ebf778a82b7ee199"
+    "file": "necromancer_atlas_4b703444.jpg",
+    "size": 170184,
+    "sha256": "4b7034442d244b8af58fd9228da651a3b331e4545888e114496a3d09d23ceede"
    },
    "alpha": {
-    "file": "necromancer_alpha_eb2eb0e5.png",
-    "size": 29681,
-    "sha256": "eb2eb0e5c3c3fcdb0fca6e0c7dad1d7a2971e10422bced423e62a2c3a7ec5e50"
+    "file": "necromancer_alpha_fda37658.png",
+    "size": 3371,
+    "sha256": "fda37658f918c095d0595c98b9494a23fb9152b87cc881cd7aed349ed05eba0f"
    }
   },
   "Nice Guesser": {
    "anim": {
-    "file": "niceguesser_anim_67636ca2.json",
-    "size": 16538,
-    "sha256": "67636ca28463612f22ceeb9a2aa74ad2493f19b248bf442c3422beb43ef706f2"
+    "file": "niceguesser_anim_4e4d8095.json",
+    "size": 13575,
+    "sha256": "4e4d8095495c9c893667c5bf59e40231d8d052e6fd4020a4cf86b0b1e3a742a0"
    },
    "plate": {
-    "file": "niceguesser_plate_b53278cd.jpg",
-    "size": 15151,
-    "sha256": "b53278cd6397b05f2197c1d2c735bf2bb9e258cd91bfcb86f7df6cd7e2951ed8"
+    "file": "niceguesser_plate_40a7eb70.jpg",
+    "size": 22877,
+    "sha256": "40a7eb70d40b6e04887b7ef2ecdff2df69bde3b476d9d82655dc8f3e430a2191"
    },
    "atlas": {
-    "file": "niceguesser_atlas_deb070cb.jpg",
-    "size": 81897,
-    "sha256": "deb070cb483447f365b30e907db0b41839e4a52f290321b1519b4135121eb030"
+    "file": "niceguesser_atlas_836b8944.jpg",
+    "size": 127785,
+    "sha256": "836b894490cf7778df978c7ad50c6f7a68dbce9b5888910a3e71d5deaece4d5b"
    },
    "alpha": {
-    "file": "niceguesser_alpha_e53cdb39.png",
-    "size": 13702,
-    "sha256": "e53cdb399a24364d605f95b62f8c34c4ea88ae9e3202c8ab1cca1403cfebbd60"
+    "file": "niceguesser_alpha_ad65a85e.png",
+    "size": 2312,
+    "sha256": "ad65a85e1b82c2b51973691a8447b0fd51ad98abfce4609d55d424078d2c3a49"
    }
   },
   "Ninja": {
    "anim": {
-    "file": "ninja_anim_16ce5d46.json",
-    "size": 8962,
-    "sha256": "16ce5d463f9955048008a6f36510c548610629eeb1b107cb4c768323c833cd81"
+    "file": "ninja_anim_08f2d798.json",
+    "size": 11400,
+    "sha256": "08f2d798929b42c9643af6549697f6476efc7bb422d82e42bd4c86add93c6b74"
    },
    "plate": {
-    "file": "ninja_plate_1026ec7b.jpg",
-    "size": 13209,
-    "sha256": "1026ec7b9096f7204cc898a23cf5149d8bcf61da0b224e4de20ed6a44b36151d"
+    "file": "ninja_plate_26993831.jpg",
+    "size": 21416,
+    "sha256": "269938312b861309d3b78489b0c36d5535a7479c27ef54be194b914cb03ec2a7"
    },
    "atlas": {
-    "file": "ninja_atlas_d5230d68.jpg",
-    "size": 170608,
-    "sha256": "d5230d68de423f454caf5050ef55353497c90ea7337e8e81a5006bd60b467c57"
+    "file": "ninja_atlas_c5dad5aa.jpg",
+    "size": 175065,
+    "sha256": "c5dad5aa16aa9c6df94d177c6303566933746a1fbb5ee3dbbfb00d7b2951f527"
    },
    "alpha": {
-    "file": "ninja_alpha_f3ed93cd.png",
-    "size": 32551,
-    "sha256": "f3ed93cda20e737ccf0cf6f92c41d3056d3de095e43f98f89b3686c8fae306cd"
+    "file": "ninja_alpha_97c01b4d.png",
+    "size": 3584,
+    "sha256": "97c01b4d8d4c0fef995ee08c89e3081b225205979ff1e657a5a6836a217bb19f"
    }
   },
   "Paramedic": {
    "anim": {
-    "file": "paramedic_anim_c9776458.json",
-    "size": 13470,
-    "sha256": "c9776458faefa1e409e471fb5bd52a76fb89651d9a20ce3da0e3ec27b34097f0"
+    "file": "paramedic_anim_5bf8d0c5.json",
+    "size": 22701,
+    "sha256": "5bf8d0c5a56c4d6f8ad5f7db1dd99e67f9c4bcf5fe3eabdbf532b21a0a634f04"
    },
    "plate": {
-    "file": "paramedic_plate_a0dc1682.jpg",
-    "size": 13188,
-    "sha256": "a0dc16827f3838ed7d7ccfcad82727efe36892ae25ecc694218c68a9485cf74f"
+    "file": "paramedic_plate_e3f155bf.jpg",
+    "size": 20150,
+    "sha256": "e3f155bfb0385fee970266f71496d820c36e975a65e7d19783a2f92ba1d8ffe8"
    },
    "atlas": {
-    "file": "paramedic_atlas_73c9e076.jpg",
-    "size": 178629,
-    "sha256": "73c9e076f041c4cb6abd3dda84df8c0dbb6420ccc08d7e722a763fba3e781a7c"
+    "file": "paramedic_atlas_9321653a.jpg",
+    "size": 224896,
+    "sha256": "9321653ad8fb9b816436ea194ce93a6a7fd3762e3911ea35c9c40e4a62382e71"
    },
    "alpha": {
-    "file": "paramedic_alpha_d8844e2e.png",
-    "size": 31826,
-    "sha256": "d8844e2ebb9153230075a1e3b8e4abf998c194db0cc016bca9fa8036573479de"
+    "file": "paramedic_alpha_4d8090ae.png",
+    "size": 4012,
+    "sha256": "4d8090ae11b45eb85f2afd9550e29aacb4e96ce8db19cf0fb3b391a5e8d77b42"
    }
   },
   "Pelican": {
    "anim": {
-    "file": "pelican_anim_6fd164aa.json",
-    "size": 11622,
-    "sha256": "6fd164aaa064a8f76757dfbc4a9db5feb4de31548beedbc73c2c1b5a0d721e8c"
+    "file": "pelican_anim_5042ff56.json",
+    "size": 22645,
+    "sha256": "5042ff5669cd390f8db77aa7ce629bcfaaf214a800a7b6acb34ccc25ea6aa58d"
    },
    "plate": {
-    "file": "pelican_plate_a0dc1682.jpg",
-    "size": 13188,
-    "sha256": "a0dc16827f3838ed7d7ccfcad82727efe36892ae25ecc694218c68a9485cf74f"
+    "file": "pelican_plate_ef023444.jpg",
+    "size": 18245,
+    "sha256": "ef023444a17c758bd0c8ccfa63422a3e33d6f90beeb74214432ba50286132225"
    },
    "atlas": {
-    "file": "pelican_atlas_860380c1.jpg",
-    "size": 193560,
-    "sha256": "860380c16160ded196286848b5ecb24f7e2455ab0755821aedef45ccb487edb3"
+    "file": "pelican_atlas_0b052e1d.jpg",
+    "size": 193833,
+    "sha256": "0b052e1d4f9765c9b958a83d716e8848535665df9e5f70f943abcea28d90e719"
    },
    "alpha": {
-    "file": "pelican_alpha_002ddcd3.png",
-    "size": 33974,
-    "sha256": "002ddcd385bf3abe1ef26191aff4f062a780aae81032303bb22bfab2ec7e88b8"
+    "file": "pelican_alpha_cdc09f88.png",
+    "size": 3033,
+    "sha256": "cdc09f8843412890d7ebab6eff31c0d10dbe7d7bebd91f1af7f442515a1c748b"
    }
   },
   "Poisoner": {
    "anim": {
-    "file": "poisoner_anim_71d77427.json",
-    "size": 12770,
-    "sha256": "71d774276402698552ea648f35b91c63c23902a418c1a7fdff9b43dfb85bb937"
+    "file": "poisoner_anim_ef4118c3.json",
+    "size": 11176,
+    "sha256": "ef4118c3b0dc235ad1e0af210d0a5f37ad4c244749cee001bcd44de9eb521ba8"
    },
    "plate": {
-    "file": "poisoner_plate_a0dc1682.jpg",
-    "size": 13188,
-    "sha256": "a0dc16827f3838ed7d7ccfcad82727efe36892ae25ecc694218c68a9485cf74f"
+    "file": "poisoner_plate_318f8543.jpg",
+    "size": 19046,
+    "sha256": "318f8543cc1472953a71ee07dc1c13f13a3679973f9b56f7d55d198c44765fec"
    },
    "atlas": {
-    "file": "poisoner_atlas_c7b0328f.jpg",
-    "size": 205678,
-    "sha256": "c7b0328fd99afe3b228e7bf42c2f5c92486f8dad7df4e197808e60dd78513c7b"
+    "file": "poisoner_atlas_07d5ce63.jpg",
+    "size": 130814,
+    "sha256": "07d5ce63f81aca4d300db7b72688c6c621a8f69b5a49a92464cc83f23d182759"
    },
    "alpha": {
-    "file": "poisoner_alpha_0338a475.png",
-    "size": 37582,
-    "sha256": "0338a475aac82ed27d59620a09c2b491cc73d6b883467985bf29587b0858bfe3"
+    "file": "poisoner_alpha_7fc9531a.png",
+    "size": 2440,
+    "sha256": "7fc9531abaa30248fd6a3d5f21661a60175c83a5750ee8f44373ac7641ab0e2c"
    }
   },
   "Poltergeist": {
    "anim": {
-    "file": "poltergeist_anim_cbded009.json",
-    "size": 15799,
-    "sha256": "cbded009cf3d05d78e6a233f0a3d995477321dc5e4fdfea11fe2ea802deff8a7"
+    "file": "poltergeist_anim_1652c94b.json",
+    "size": 13040,
+    "sha256": "1652c94bf6e0a01e3a920707b0d690498194f3d7172e0effffb319b9f565c9dd"
    },
    "plate": {
-    "file": "poltergeist_plate_58017c20.jpg",
-    "size": 13967,
-    "sha256": "58017c20390e738a1535c283d11edd9094d1ec867d86d04fc9f036b814fad104"
+    "file": "poltergeist_plate_d0c03acf.jpg",
+    "size": 17817,
+    "sha256": "d0c03acf5715a701322d3999dc6e771fb2e441166683893077dfc5f7ded750ed"
    },
    "atlas": {
-    "file": "poltergeist_atlas_efc5f3ce.jpg",
-    "size": 283700,
-    "sha256": "efc5f3ce5f61d14e3afaf9fc8ac20afe60ea2d71cb454b7bfaaf8dd18b2e4cc4"
+    "file": "poltergeist_atlas_403693ce.jpg",
+    "size": 162496,
+    "sha256": "403693cebfaf5e2181552ceb9807629a35ecaab264d0e72029edf9ec77b13e98"
    },
    "alpha": {
-    "file": "poltergeist_alpha_3b47205a.png",
-    "size": 44831,
-    "sha256": "3b47205a9a51425dacb194dabba39355881bda661924b6fcb143399ee491e543"
+    "file": "poltergeist_alpha_afdb1372.png",
+    "size": 3414,
+    "sha256": "afdb1372d3f10a434313acefbe00fea4a206830059a8666715630509e3e6adf7"
    }
   },
   "Portalmaker": {
    "anim": {
-    "file": "portalmaker_anim_1ea313a1.json",
-    "size": 13838,
-    "sha256": "1ea313a1bc0fb996c3d675526147ec1fdc2a47318eae756783979d993073afa4"
+    "file": "portalmaker_anim_f5e19040.json",
+    "size": 27868,
+    "sha256": "f5e19040147a0e378642aaab36cb275c7da90c868262026eb42d8fb89bf0570f"
    },
    "plate": {
-    "file": "portalmaker_plate_a0dc1682.jpg",
-    "size": 13188,
-    "sha256": "a0dc16827f3838ed7d7ccfcad82727efe36892ae25ecc694218c68a9485cf74f"
+    "file": "portalmaker_plate_c03f6778.jpg",
+    "size": 21093,
+    "sha256": "c03f6778b5bdb28682a9a5b4feab8cbfe20549e41ef37b1cedc77506eb389efe"
    },
    "atlas": {
-    "file": "portalmaker_atlas_ea8fb466.jpg",
-    "size": 129583,
-    "sha256": "ea8fb4665a41ba59959d81432ed421342488008685c75da7f53326ecc3d1f40f"
+    "file": "portalmaker_atlas_030537d2.jpg",
+    "size": 148757,
+    "sha256": "030537d2da901a41eaee2a6f3e347054028d2c4f4307b7b99bc4f3ebc67b518f"
    },
    "alpha": {
-    "file": "portalmaker_alpha_ded1a31f.png",
-    "size": 22928,
-    "sha256": "ded1a31f47bb04e8a51e27f92e117b4ac94258f52ce7012eb5b441e1351e6193"
+    "file": "portalmaker_alpha_a09ca59e.png",
+    "size": 2976,
+    "sha256": "a09ca59eac881667f70802f4ab2154995d1605f6ff29ebe08352c2ff011022c3"
    }
   },
   "Prosecutor": {
    "anim": {
-    "file": "prosecutor_anim_5fdc3061.json",
-    "size": 16738,
-    "sha256": "5fdc3061969f96b250526d3fc78d33cc009f895230a0b2274ef313de9484d6e1"
+    "file": "prosecutor_anim_d1e9b368.json",
+    "size": 9092,
+    "sha256": "d1e9b3681bc24af4786d6c58495ba2cc25fec14b6eb623d7953675c1776da51b"
    },
    "plate": {
-    "file": "prosecutor_plate_0f644d06.jpg",
-    "size": 15127,
-    "sha256": "0f644d06e5110631c48fc284ecd62611571e6e9874321d4675887dbbca64b487"
+    "file": "prosecutor_plate_247ccbbb.jpg",
+    "size": 19533,
+    "sha256": "247ccbbb84cef0d0b1b7b4f9433a3bb5015534ad19d936b7dd8bd0a51eeea0ef"
    },
    "atlas": {
-    "file": "prosecutor_atlas_640637c1.jpg",
-    "size": 125077,
-    "sha256": "640637c13641e73a853f866473002ad67f6b66e16b77947429ee5a5826da90cc"
+    "file": "prosecutor_atlas_61298af4.jpg",
+    "size": 132221,
+    "sha256": "61298af4fbdf033505e881ba40abda96e97aa10c55dc94625eff6091509c36bd"
    },
    "alpha": {
-    "file": "prosecutor_alpha_1d482bda.png",
-    "size": 22116,
-    "sha256": "1d482bda1b95ff97ab50a42c9661612defe35bcbe3e77936d91a3631d08e6086"
+    "file": "prosecutor_alpha_51b73354.png",
+    "size": 2765,
+    "sha256": "51b73354da4024d39439795380d83567f95585c172f089fe2231148cbf26d95a"
    }
   },
   "Pursuer": {
    "anim": {
-    "file": "pursuer_anim_5f44a084.json",
-    "size": 9194,
-    "sha256": "5f44a0841a46ee2c7babd19fe2467bf10c2ac2613319e3b8e9494861a2154ce8"
+    "file": "pursuer_anim_f8c9b40a.json",
+    "size": 10760,
+    "sha256": "f8c9b40ae5b89cec3dcefcbd905841c07cf62c561dd9f7a03152ecb8e75532e8"
    },
    "plate": {
-    "file": "pursuer_plate_a0dc1682.jpg",
-    "size": 13188,
-    "sha256": "a0dc16827f3838ed7d7ccfcad82727efe36892ae25ecc694218c68a9485cf74f"
+    "file": "pursuer_plate_3dc97fa5.jpg",
+    "size": 25705,
+    "sha256": "3dc97fa529a1d433122f9d5545336cfcd4224923efd43bc1384fbccef8f34fc0"
    },
    "atlas": {
-    "file": "pursuer_atlas_c92537fc.jpg",
-    "size": 124833,
-    "sha256": "c92537fc4e65729d2a7fa5cc5418e844220ef1d18c268e109b78587033564c67"
+    "file": "pursuer_atlas_6c147e07.jpg",
+    "size": 157831,
+    "sha256": "6c147e071f8b1aa4813a95572bb5ac2b7e89a4938eb988cb1c39eea82bd6d390"
    },
    "alpha": {
-    "file": "pursuer_alpha_4ff799a6.png",
-    "size": 21420,
-    "sha256": "4ff799a62e1e4d5778c3a3242c1c6e9db4a98c005914869a0a7dee43cd90027b"
+    "file": "pursuer_alpha_7fedd52d.png",
+    "size": 2772,
+    "sha256": "7fedd52d94861b81176211875105edb96fef2baf13f9720d9320920ebf9ab0ca"
    }
   },
   "Saboteur": {
    "anim": {
-    "file": "saboteur_anim_06db3c51.json",
-    "size": 10914,
-    "sha256": "06db3c51037bc5b2d17b4f98f8682cc4d0d20633c14c61c665dec87fa2428605"
+    "file": "saboteur_anim_dfd2c531.json",
+    "size": 11964,
+    "sha256": "dfd2c5313abb06388de3031f376785d6f1b54a218d2e65d1a90c235243d705ff"
    },
    "plate": {
-    "file": "saboteur_plate_1222e55d.jpg",
-    "size": 13961,
-    "sha256": "1222e55d780c43658d0d4df71fbf05c2a2da6152a7e6951494ac1d9cc2eb9bd3"
+    "file": "saboteur_plate_285ddbba.jpg",
+    "size": 19689,
+    "sha256": "285ddbba00fbe9a4563350e90c563eace2e052e90048fb027c3a89e56993afb5"
    },
    "atlas": {
-    "file": "saboteur_atlas_c1f4ab8d.jpg",
-    "size": 130812,
-    "sha256": "c1f4ab8d1ee4a9627d8621adb5e8085f5191b4cb91ff5d894482584621a95995"
+    "file": "saboteur_atlas_16e96ba5.jpg",
+    "size": 151253,
+    "sha256": "16e96ba5ec494995db0274c090ac742d6297f88063fd86bab5c90031ef1cc308"
    },
    "alpha": {
-    "file": "saboteur_alpha_f07ce7ce.png",
-    "size": 24828,
-    "sha256": "f07ce7ce2a945acebacc9014d3f37b0330eac7a05b8083e35b76531362efd6bb"
+    "file": "saboteur_alpha_0e0dd072.png",
+    "size": 2993,
+    "sha256": "0e0dd0725017052f49a3f145bb353004fe4c84c40cc1a1c6524eca95c6ab8e80"
    }
   },
   "Scout": {
    "anim": {
-    "file": "scout_anim_be402bf9.json",
-    "size": 50603,
-    "sha256": "be402bf98707dd3fbc49255e74781d6abcc0e55f37ff69de6b78d8d6e0a44db8"
+    "file": "scout_anim_af9f8cce.json",
+    "size": 32061,
+    "sha256": "af9f8cce5e56b0e91e0ab7d0caaa5eeaa85d8cb2c37778f0025ca5bc28be3aca"
    },
    "plate": {
-    "file": "scout_plate_1026ec7b.jpg",
-    "size": 13209,
-    "sha256": "1026ec7b9096f7204cc898a23cf5149d8bcf61da0b224e4de20ed6a44b36151d"
+    "file": "scout_plate_0d68f7c9.jpg",
+    "size": 11339,
+    "sha256": "0d68f7c96a2ae3b3913b0096185e9a482b741f756871120c437d8e9393d71701"
    },
    "atlas": {
-    "file": "scout_atlas_abfa9289.jpg",
-    "size": 196306,
-    "sha256": "abfa9289c4c9fc8fa932692b248642afdc78026453a49f8e9fe8086a6b8fd1c3"
+    "file": "scout_atlas_26b7332c.jpg",
+    "size": 221911,
+    "sha256": "26b7332c5af10de15dfedf4f297915b51806c6e35f9d8a53d5411a50391a2e82"
    },
    "alpha": {
-    "file": "scout_alpha_94abd592.png",
-    "size": 37229,
-    "sha256": "94abd592cc89eaf798870393935f8d4a4f0f01d6e19a01fd060a69f16c6617ce"
+    "file": "scout_alpha_a010342b.png",
+    "size": 2728,
+    "sha256": "a010342be227e78474e91e4569a92bb0e976d26e6fc3c6648882c9b465bf1f16"
    }
   },
   "Security Guard": {
    "anim": {
-    "file": "securityguard_anim_04106a03.json",
-    "size": 10902,
-    "sha256": "04106a03d79cb490207611eb731fe41a71809600c506aa7405fc9f9b8b8d225d"
+    "file": "securityguard_anim_1fb380e3.json",
+    "size": 24088,
+    "sha256": "1fb380e3dfbe0baa44c6c1e6dbe9b9345a0e040de188a492347672a578307f70"
    },
    "plate": {
-    "file": "securityguard_plate_19a8fd9d.jpg",
-    "size": 13624,
-    "sha256": "19a8fd9db83ad0c0405b1715784ad797a40304b2ae7192b91dc674224149ddf1"
+    "file": "securityguard_plate_d1866a77.jpg",
+    "size": 18539,
+    "sha256": "d1866a7787a3457d4ac6bfad14f01e00cb4759ba1b983440c2006c019dcb05d3"
    },
    "atlas": {
-    "file": "securityguard_atlas_c8a04f4d.jpg",
-    "size": 113185,
-    "sha256": "c8a04f4dc48077b543fce4ee78f93466a9285f47cc0641c59be4fc60abb33aec"
+    "file": "securityguard_atlas_ea67fd03.jpg",
+    "size": 134430,
+    "sha256": "ea67fd03b33c51c66b19dc0a5c8387baa6b774bc095ff2c4e23fb3a139235799"
    },
    "alpha": {
-    "file": "securityguard_alpha_1ed98053.png",
-    "size": 19945,
-    "sha256": "1ed98053fc790288906f35286f6dc72a28031b393519bee6838ac2c85ddbfcc8"
+    "file": "securityguard_alpha_612a0798.png",
+    "size": 2788,
+    "sha256": "612a0798becb1b581bbf5f8e8a5e5171c2280c925e35b6f4eb53dfb88f517ffb"
    }
   },
   "Seer": {
    "anim": {
-    "file": "seer_anim_3c62cecc.json",
-    "size": 11838,
-    "sha256": "3c62cecc2bb7ffe6f06ec967281f7bdd69f4b2f0a5d6e210b56c3a34216ece25"
+    "file": "seer_anim_45c2358e.json",
+    "size": 15012,
+    "sha256": "45c2358e4a6100be9c4bbb7caaa9c70606a19ee36c56a89ec76a5c39cfd40cb4"
    },
    "plate": {
-    "file": "seer_plate_1026ec7b.jpg",
-    "size": 13209,
-    "sha256": "1026ec7b9096f7204cc898a23cf5149d8bcf61da0b224e4de20ed6a44b36151d"
+    "file": "seer_plate_7918e510.jpg",
+    "size": 17135,
+    "sha256": "7918e510fac019d4a32f0723ed7b4dc47bf7cbcf212bdad5f6c23cde0d93c3c5"
    },
    "atlas": {
-    "file": "seer_atlas_63701a89.jpg",
-    "size": 191638,
-    "sha256": "63701a8940221fd1201696a16d13db2116291b471e6dff1af63f9eed896c854e"
+    "file": "seer_atlas_496dcc25.jpg",
+    "size": 185162,
+    "sha256": "496dcc25d70aa810bb6df6d0d17a01434b3253e0aa6cf5170847fb50b4b58576"
    },
    "alpha": {
-    "file": "seer_alpha_00036632.png",
-    "size": 27218,
-    "sha256": "00036632adf41830862a8bbfc409cf058672d8883652d78eddf2547163072f83"
+    "file": "seer_alpha_4e123297.png",
+    "size": 3032,
+    "sha256": "4e123297a783dc230af0d127dbf75d2c812bad39e2d2eaa66f2855cfb3d79190"
    }
   },
   "Shade": {
    "anim": {
-    "file": "shade_anim_e8e022d8.json",
-    "size": 11658,
-    "sha256": "e8e022d8e2d534606055994819f99227af3148a582bdae526d54f5a2fe42ae54"
+    "file": "shade_anim_c02eb982.json",
+    "size": 15913,
+    "sha256": "c02eb9821a3d92dab18f40aa4194515716854535c491b893d2f57e76039a0eb0"
    },
    "plate": {
-    "file": "shade_plate_1026ec7b.jpg",
-    "size": 13209,
-    "sha256": "1026ec7b9096f7204cc898a23cf5149d8bcf61da0b224e4de20ed6a44b36151d"
+    "file": "shade_plate_4c21fcd1.jpg",
+    "size": 14453,
+    "sha256": "4c21fcd1e0cd436cc4a9d792b9c032623e9fe3c6747106f5672b1d1d2f2a99f2"
    },
    "atlas": {
-    "file": "shade_atlas_03cb9329.jpg",
-    "size": 165281,
-    "sha256": "03cb932928a76eafdd3b549df60e528bc7802d0c1d0b454e3ca3932f56517275"
+    "file": "shade_atlas_6dcc85bc.jpg",
+    "size": 191047,
+    "sha256": "6dcc85bcd3f085eb2561908cd648c708e9e03c11d9c7f104fb612ab6f22641a8"
    },
    "alpha": {
-    "file": "shade_alpha_37ab105a.png",
-    "size": 30965,
-    "sha256": "37ab105aaeeebd1d7d8a366d309e30241fa6825733145057f2e99d924ef346e3"
+    "file": "shade_alpha_9135e9ad.png",
+    "size": 4172,
+    "sha256": "9135e9ad87b37e7feb84b28f4954570b578aaa3679a0426baa0651560a2f1b27"
    }
   },
   "Sheriff": {
    "anim": {
-    "file": "sheriff_anim_5a79a717.json",
-    "size": 13834,
-    "sha256": "5a79a71724dca3c336c98547a5786e2b54e6fd562604329389ab29ac31f99c65"
+    "file": "sheriff_anim_4b97b097.json",
+    "size": 19100,
+    "sha256": "4b97b0973ab305ddf669f738343f5cea28c3409ca45e044ec318d0e8277fb2e8"
    },
    "plate": {
-    "file": "sheriff_plate_a0dc1682.jpg",
-    "size": 13188,
-    "sha256": "a0dc16827f3838ed7d7ccfcad82727efe36892ae25ecc694218c68a9485cf74f"
+    "file": "sheriff_plate_5973c9ed.jpg",
+    "size": 16149,
+    "sha256": "5973c9ed1d38f9980f0e1506260916cf5f2729d0b5880ff0e01bd58d03beed27"
    },
    "atlas": {
-    "file": "sheriff_atlas_389cab2b.jpg",
-    "size": 142148,
-    "sha256": "389cab2b3171b2bda70be5149ae46f080f7984c4540eb21949387833f724eac8"
+    "file": "sheriff_atlas_f7dbdc17.jpg",
+    "size": 149090,
+    "sha256": "f7dbdc17d0ca5b83166a3d684111094dfd0cac73aae9fa3b33e8360aba9397e8"
    },
    "alpha": {
-    "file": "sheriff_alpha_055bd875.png",
-    "size": 23393,
-    "sha256": "055bd8753ab869d9f9608a9ebbfc3e7691a3d13390b3c4ed2b00402f2891f613"
+    "file": "sheriff_alpha_f37f80cc.png",
+    "size": 2728,
+    "sha256": "f37f80cc5b7ead14550e98fe5d62cb5c381a4667ce1121612502100fbd8673f2"
    }
   },
   "Shifter": {
    "anim": {
-    "file": "shifter_anim_024b4d68.json",
-    "size": 16674,
-    "sha256": "024b4d68a93aea3bab2b87479c6609088b2d2c0630b8ba4389b9b30f7d9c2e8d"
+    "file": "shifter_anim_d979a432.json",
+    "size": 13712,
+    "sha256": "d979a432d338a4abe8db9c5379337e7e8f373f3059f3918bca0ba3025c0396f0"
    },
    "plate": {
-    "file": "shifter_plate_f5aab5d5.jpg",
-    "size": 15142,
-    "sha256": "f5aab5d5feb89bef38f9a2335bc09f3488bf89239a9409e3fdee4bfc94cc4f90"
+    "file": "shifter_plate_80e9d595.jpg",
+    "size": 21180,
+    "sha256": "80e9d595e8cde67c04639cfd9e761a3546cf2a49c296eb20a6a254576fcbf05b"
    },
    "atlas": {
-    "file": "shifter_atlas_6299b844.jpg",
-    "size": 98495,
-    "sha256": "6299b844955fa9a4e90533040001560657696a4b4a08e9cc429e7b65dd1f135b"
+    "file": "shifter_atlas_18c8d5a3.jpg",
+    "size": 136173,
+    "sha256": "18c8d5a3ab1d797c38401248edc45ae599861845a9ef9baf357faf45d3b977a1"
    },
    "alpha": {
-    "file": "shifter_alpha_93f1bcf9.png",
-    "size": 15979,
-    "sha256": "93f1bcf99bac97a0008c6df07eae490e241b4d608b08ca2b82af575d2df0b3d1"
+    "file": "shifter_alpha_b6e0c4ce.png",
+    "size": 2866,
+    "sha256": "b6e0c4ce200f4ab227380ee93183556333229c25a5d5bd5afb6d05b87a7bfeb7"
    }
   },
   "Sidekick": {
    "anim": {
-    "file": "sidekick_anim_f969112b.json",
-    "size": 12706,
-    "sha256": "f969112bffdde1bab43d37068da9fc09a6df82f9b138fb8d9f7e2a3130e4fa17"
+    "file": "sidekick_anim_753a01e1.json",
+    "size": 13141,
+    "sha256": "753a01e1aa7e46125ac97e727e4dc213dff203e726d06c27e1a0bdc56649df7c"
    },
    "plate": {
-    "file": "sidekick_plate_a0dc1682.jpg",
-    "size": 13188,
-    "sha256": "a0dc16827f3838ed7d7ccfcad82727efe36892ae25ecc694218c68a9485cf74f"
+    "file": "sidekick_plate_f2517146.jpg",
+    "size": 18814,
+    "sha256": "f2517146f71076666e7d5b57cf2305cb6ad8345be3ca5a3e27d7cd4decbe9a11"
    },
    "atlas": {
-    "file": "sidekick_atlas_3b6220fd.jpg",
-    "size": 106021,
-    "sha256": "3b6220fde2bc5113fb765eac155ac1f3755f3f5c328c0e998de1ddbf631b9623"
+    "file": "sidekick_atlas_70d186bf.jpg",
+    "size": 188367,
+    "sha256": "70d186bfec6b4e0837fa243d47dc0138dbef005a8ea9ffe86a201e3d5ade40ec"
    },
    "alpha": {
-    "file": "sidekick_alpha_f83a1485.png",
-    "size": 18466,
-    "sha256": "f83a14852012e47e47ebe5b027b69c6f05b02a8100d9de5b137f99c86674a57e"
+    "file": "sidekick_alpha_0b5ece61.png",
+    "size": 3864,
+    "sha256": "0b5ece61f2a27cdbce2b9f65726771c4ab064c1977a6ec8af28b0fd5980b1b57"
    }
   },
   "Silencer": {
    "anim": {
-    "file": "silencer_anim_bb305cab.json",
-    "size": 17762,
-    "sha256": "bb305cabe327db9e063657bfee911b13fac7a7b36879b1d3dd7a2891d7e82e5e"
+    "file": "silencer_anim_5b32f561.json",
+    "size": 14796,
+    "sha256": "5b32f561d8c51b45d46573c37ca768748bf1452735322234002acfc87ad7072d"
    },
    "plate": {
-    "file": "silencer_plate_784e3874.jpg",
-    "size": 15145,
-    "sha256": "784e387453d80d29ac457594fa570358471eb11b9b55955f88045f2290f40f23"
+    "file": "silencer_plate_a216a22e.jpg",
+    "size": 25299,
+    "sha256": "a216a22e92f29ae859281c40958b9c05124053bcd9067411e0f0a95ad13c993d"
    },
    "atlas": {
-    "file": "silencer_atlas_cafa2f2a.jpg",
-    "size": 162961,
-    "sha256": "cafa2f2ac53b76598b215105c11be6efcb71d4109fef3220f473432989082f88"
+    "file": "silencer_atlas_42442ab3.jpg",
+    "size": 163408,
+    "sha256": "42442ab30f2e5d6c3ec88f15afbd32950ea07a103ae53ba999ff919c4b34d743"
    },
    "alpha": {
-    "file": "silencer_alpha_0991b810.png",
-    "size": 22889,
-    "sha256": "0991b81074555812b7738aba23146dad4c7dc63090f46c576650b9b7d60e530c"
+    "file": "silencer_alpha_01c521d3.png",
+    "size": 2993,
+    "sha256": "01c521d35851e22312854f2f32228f11997ad1bb6cde699b930aa88b9ba936da"
    }
   },
   "Siphoner": {
    "anim": {
-    "file": "siphoner_anim_7be2c1c1.json",
-    "size": 10206,
-    "sha256": "7be2c1c1b0bd14a9220c7179f29bff9300047db0ee6f6a6ae7bcaa4cc3028643"
+    "file": "siphoner_anim_ebe5956d.json",
+    "size": 15119,
+    "sha256": "ebe5956d0932e917b9d8cc35c841b1b39cdf5bdc09b9cf7cef86d6447fd8db5a"
    },
    "plate": {
-    "file": "siphoner_plate_a0dc1682.jpg",
-    "size": 13188,
-    "sha256": "a0dc16827f3838ed7d7ccfcad82727efe36892ae25ecc694218c68a9485cf74f"
+    "file": "siphoner_plate_404ccfc2.jpg",
+    "size": 21035,
+    "sha256": "404ccfc271de2832e68eb94454c5a1e453a1c4b4f407722997a8a6c1da8d3ec9"
    },
    "atlas": {
-    "file": "siphoner_atlas_0dcc8bf7.jpg",
-    "size": 159609,
-    "sha256": "0dcc8bf7be825bad7909421b135378ef8add4a9f49c687073942058b5d815e51"
+    "file": "siphoner_atlas_7c5f3bb3.jpg",
+    "size": 117819,
+    "sha256": "7c5f3bb3be094a933603efee644ae17b4263fb127cf3196575f297550f275c93"
    },
    "alpha": {
-    "file": "siphoner_alpha_8c7feadb.png",
-    "size": 24000,
-    "sha256": "8c7feadb01728f09b6e948eddb36e9aaf21976af21d3599ce215a059b2f1093e"
+    "file": "siphoner_alpha_90c48822.png",
+    "size": 2230,
+    "sha256": "90c4882233c352aa389ab0e63c11e07524ed9531a85d3830266126f73cd2330f"
    }
   },
   "Sixth Sense": {
    "anim": {
-    "file": "sixthsense_anim_ea0020c2.json",
-    "size": 13826,
-    "sha256": "ea0020c266a1fbb3759fb19448a20da400b2ea2a8fb83831408f88cf7b0844b9"
+    "file": "sixthsense_anim_ab1b83a4.json",
+    "size": 30964,
+    "sha256": "ab1b83a47418a1aa5a499c318b3d041bac39386f2f7d125914cb35cccd025fe7"
    },
    "plate": {
-    "file": "sixthsense_plate_a0dc1682.jpg",
-    "size": 13188,
-    "sha256": "a0dc16827f3838ed7d7ccfcad82727efe36892ae25ecc694218c68a9485cf74f"
+    "file": "sixthsense_plate_ab87aedf.jpg",
+    "size": 16807,
+    "sha256": "ab87aedf7601c8ed48cce4220ff0cc038f8957bb9520c769deaa437ad735afd7"
    },
    "atlas": {
-    "file": "sixthsense_atlas_24864f62.jpg",
-    "size": 227911,
-    "sha256": "24864f62a5ecef28b169bd5f025685cc2312ba1a5fb3450d0286a9d5078b5e36"
+    "file": "sixthsense_atlas_77bb391d.jpg",
+    "size": 210384,
+    "sha256": "77bb391d39dc6b61f84ae064908a5efd04ba82986373e0fce66e7a095155543c"
    },
    "alpha": {
-    "file": "sixthsense_alpha_6fd986ba.png",
-    "size": 51683,
-    "sha256": "6fd986ba05ccd43db6c3e3bfba3d7d5b75a8921552b49c51848658bda5b31e36"
+    "file": "sixthsense_alpha_8cbf7af5.png",
+    "size": 3735,
+    "sha256": "8cbf7af5d15c656b80ec57aa71fba086e64e53f03eadaea29d47e6125eafea8c"
    }
   },
   "Skinwalker": {
    "anim": {
-    "file": "skinwalker_anim_ba38b40f.json",
-    "size": 11042,
-    "sha256": "ba38b40fa0a0a81aa3a2a1a1dec78f4ee7949fd0c1b4fc9b3d98d6ffc17ea4b4"
+    "file": "skinwalker_anim_cf726a0d.json",
+    "size": 12640,
+    "sha256": "cf726a0d5503b71dd840e59efd0bb9ccf92bc59a1a4340a1fb596327d6670ea3"
    },
    "plate": {
-    "file": "skinwalker_plate_1026ec7b.jpg",
-    "size": 13209,
-    "sha256": "1026ec7b9096f7204cc898a23cf5149d8bcf61da0b224e4de20ed6a44b36151d"
+    "file": "skinwalker_plate_b38814a3.jpg",
+    "size": 15010,
+    "sha256": "b38814a33b25f786387902c3463031223356e0f055ca472f820d6772cbe386a5"
    },
    "atlas": {
-    "file": "skinwalker_atlas_3f68a716.jpg",
-    "size": 139162,
-    "sha256": "3f68a71630162ddeb6d532ba212b2f4a96c0116af80e6839c861ab8b27347829"
+    "file": "skinwalker_atlas_16da9378.jpg",
+    "size": 151706,
+    "sha256": "16da9378e6f80a32c44d46e3a853bcacaa9024c58e3c251ec86050cf5c7c2f52"
    },
    "alpha": {
-    "file": "skinwalker_alpha_e76e74b9.png",
-    "size": 25863,
-    "sha256": "e76e74b9574a94db66e101aa9da104041f0e58890f6f8adf99f1c40980f48a75"
+    "file": "skinwalker_alpha_f90da824.png",
+    "size": 3173,
+    "sha256": "f90da824d54e9039cc28376b9732ed8452af3e8f928f45f4b5addf43599cafed"
    }
   },
   "Sleepwalker": {
    "anim": {
-    "file": "sleepwalker_anim_30a5cb28.json",
-    "size": 12798,
-    "sha256": "30a5cb28a4f97485d2b6bc695e09e70cf0d43a451e7814efcc66958916d00088"
+    "file": "sleepwalker_anim_851848c1.json",
+    "size": 10480,
+    "sha256": "851848c13bd55f25e26dc2dccc5797587a04ed7ac4d3d6813ea21ce9a11d6dfa"
    },
    "plate": {
-    "file": "sleepwalker_plate_a03a0dee.jpg",
-    "size": 15148,
-    "sha256": "a03a0dee200bda0b35de2541895acb4afa28a00768edc92711b42f857633ac1a"
+    "file": "sleepwalker_plate_482384b8.jpg",
+    "size": 18616,
+    "sha256": "482384b8a296d887eacc2171868beb36f9252c5dffba35bba598eb2acc719963"
    },
    "atlas": {
-    "file": "sleepwalker_atlas_126fb7e0.jpg",
-    "size": 151208,
-    "sha256": "126fb7e0f743fe6addc94a455f46d563bb04019bf211f20315eecc26d711e70c"
+    "file": "sleepwalker_atlas_58daa741.jpg",
+    "size": 147836,
+    "sha256": "58daa7418050f082fa38f0c01dfd401c777f2d5d898d0e1cf55f0da88c1eb22b"
    },
    "alpha": {
-    "file": "sleepwalker_alpha_601261b6.png",
-    "size": 25993,
-    "sha256": "601261b63f1e9aac97b31f5e116a8e7292f4e19908095b701f003b14a65e0768"
+    "file": "sleepwalker_alpha_f66dbf69.png",
+    "size": 2616,
+    "sha256": "f66dbf69548e3fc855ec30d643777d873a6185d56755bf82e9a5469999b1508b"
    }
   },
   "Snitch": {
    "anim": {
-    "file": "snitch_anim_0df45690.json",
-    "size": 10638,
-    "sha256": "0df45690b3e8fa3647258625c30cff0134fc12bfa973edb5af9789d3af7f33a2"
+    "file": "snitch_anim_be9858ef.json",
+    "size": 15051,
+    "sha256": "be9858ef9173732ecd19ce37bb009494253d370c351dbb2146080131f2168196"
    },
    "plate": {
-    "file": "snitch_plate_5f7e83a4.jpg",
-    "size": 13970,
-    "sha256": "5f7e83a40d3457162d28d1e57409bc89556e26b92c0424cfd37a69576ba131fe"
+    "file": "snitch_plate_0b5f4618.jpg",
+    "size": 17829,
+    "sha256": "0b5f46182270e87d836dad64d3f109359f6e9ff5c54c8d18386e219116b51c09"
    },
    "atlas": {
-    "file": "snitch_atlas_242dcdb7.jpg",
-    "size": 76314,
-    "sha256": "242dcdb7b75509ce392accbba3717baafa75b78cb45f1f800150c360b1f24c1a"
+    "file": "snitch_atlas_81e306df.jpg",
+    "size": 96840,
+    "sha256": "81e306dfabaaf3b397d1975981cfa6ea3239c630d6eadf0c8df1f90966a286c8"
    },
    "alpha": {
-    "file": "snitch_alpha_0d8b6189.png",
-    "size": 11786,
-    "sha256": "0d8b6189257b3fb795e5f4bfd5ce3fc553856807354dc6cca17f7013d12d6eda"
+    "file": "snitch_alpha_226e8b50.png",
+    "size": 1625,
+    "sha256": "226e8b50ba3012b3bb4f7a28add0656b844e2cdb14b2c21c69bde567e4306ef0"
    }
   },
   "Spy": {
    "anim": {
-    "file": "spy_anim_6e1f0475.json",
-    "size": 13610,
-    "sha256": "6e1f04756c346d760ee13c7e08b957481cbe3591528c24a972e30188a6161612"
+    "file": "spy_anim_3fa4a5d3.json",
+    "size": 6648,
+    "sha256": "3fa4a5d317cb94c4d41af674a7dca89f880ac925c1aefea240262a97a153db11"
    },
    "plate": {
-    "file": "spy_plate_a0dc1682.jpg",
-    "size": 13188,
-    "sha256": "a0dc16827f3838ed7d7ccfcad82727efe36892ae25ecc694218c68a9485cf74f"
+    "file": "spy_plate_8bfb9529.jpg",
+    "size": 18003,
+    "sha256": "8bfb9529d646f55cff6c3cdf50f935c337f571cda68de16ccb0b09d612e8cfb8"
    },
    "atlas": {
-    "file": "spy_atlas_91b63e37.jpg",
-    "size": 66633,
-    "sha256": "91b63e3734f0f7fa33aa1908e9fc45c1c3d109c3b55227ceb136df7ced7b1bc8"
+    "file": "spy_atlas_a2f35d49.jpg",
+    "size": 66019,
+    "sha256": "a2f35d49a60d2664498c835ed8c762a5762352400ccea87785092d125f39a388"
    },
    "alpha": {
-    "file": "spy_alpha_503ff400.png",
-    "size": 11017,
-    "sha256": "503ff4007324cb70dfd778f43097a96ef9c07fb026e413c090daa1eb4750b382"
+    "file": "spy_alpha_a493561e.png",
+    "size": 1360,
+    "sha256": "a493561e67fea01e5fdc261155a776e02ab71e68d58d428ffc60845d0299c39d"
    }
   },
   "Stalker": {
    "anim": {
-    "file": "stalker_anim_aef15565.json",
-    "size": 53143,
-    "sha256": "aef15565c4ecfd8c6294ad42820e5c653d5771f464fdf1a107effdb0e429764d"
+    "file": "stalker_anim_5ddb6ef3.json",
+    "size": 18576,
+    "sha256": "5ddb6ef303b3f60842fe55b457be04538b5a96b55ffd9845909b4bcb379089b3"
    },
    "plate": {
-    "file": "stalker_plate_a0dc1682.jpg",
-    "size": 13188,
-    "sha256": "a0dc16827f3838ed7d7ccfcad82727efe36892ae25ecc694218c68a9485cf74f"
+    "file": "stalker_plate_4556bc25.jpg",
+    "size": 17390,
+    "sha256": "4556bc25d2448d299d7121feb7cdbf880d90828775dae52aa67fef2fba7afcde"
    },
    "atlas": {
-    "file": "stalker_atlas_17644db4.jpg",
-    "size": 215827,
-    "sha256": "17644db4a1498d04f6b2ee9d259305ef0bd52c78975e2c844470654bc8cfb07d"
+    "file": "stalker_atlas_d5538abe.jpg",
+    "size": 117983,
+    "sha256": "d5538abe63f42ac4438d51254505c4bc6a31d7e546ff148b4946542882e0e1a4"
    },
    "alpha": {
-    "file": "stalker_alpha_738bab7b.png",
-    "size": 23040,
-    "sha256": "738bab7b348252272c76d66289c30e237c83efd21010c9cecb120aed91a18f37"
+    "file": "stalker_alpha_05a09e1a.png",
+    "size": 2640,
+    "sha256": "05a09e1af0b996b847b5783e480204a0d17fdd86f7add49d2ed15d45c697c13a"
    }
   },
   "Sunglasses": {
    "anim": {
-    "file": "sunglasses_anim_0aa9dff1.json",
-    "size": 50966,
-    "sha256": "0aa9dff1515c796d728c7c7c471f7d18708bb1cb5d59de867426e36f7820fd73"
+    "file": "sunglasses_anim_5f3c35fd.json",
+    "size": 18300,
+    "sha256": "5f3c35fd4a00b16210688ff8116a7a22a9de88dc8ffe7cae2966d004e785a579"
    },
    "plate": {
-    "file": "sunglasses_plate_a0dc1682.jpg",
-    "size": 13188,
-    "sha256": "a0dc16827f3838ed7d7ccfcad82727efe36892ae25ecc694218c68a9485cf74f"
+    "file": "sunglasses_plate_5710f8d2.jpg",
+    "size": 12868,
+    "sha256": "5710f8d2b67807b3222038c9a4811909e76dcd3ab496f7764f4fb3ce6c2cc85a"
    },
    "atlas": {
-    "file": "sunglasses_atlas_3962e5b7.jpg",
-    "size": 97793,
-    "sha256": "3962e5b7de038b189e2c305cbcef89c23ea7e7a82060e3c808dcff6a63d1bbc3"
+    "file": "sunglasses_atlas_80dbc589.jpg",
+    "size": 136181,
+    "sha256": "80dbc589b5d32affa2856449d662a04b6aabab1a6ebfce5f61c8bf2c56f16eb7"
    },
    "alpha": {
-    "file": "sunglasses_alpha_d7dabb26.png",
-    "size": 19132,
-    "sha256": "d7dabb266d7fc0c447815f643a8f963334f4feaab9025b3fb6540c93c759106e"
+    "file": "sunglasses_alpha_8b3a05ae.png",
+    "size": 3453,
+    "sha256": "8b3a05ae081ba18f4857577acbbfa45438940a4f563a8ab5531cf5b00a3cc34b"
    }
   },
   "Surveyor": {
    "anim": {
-    "file": "surveyor_anim_9387a536.json",
-    "size": 18602,
-    "sha256": "9387a536850d58a19a83461c9848383c16159593484b10b197c988cb002c8b4b"
+    "file": "surveyor_anim_dd9e631a.json",
+    "size": 10092,
+    "sha256": "dd9e631a6f729a65aaf664a723f8d71a35d433e16e28dad9cffdd623c9fa3ebb"
    },
    "plate": {
-    "file": "surveyor_plate_5c4b57fa.jpg",
-    "size": 14835,
-    "sha256": "5c4b57faaa0875709779e4237cc6eda88e09437554ccb3062ce61a93d549740d"
+    "file": "surveyor_plate_e5b89578.jpg",
+    "size": 22702,
+    "sha256": "e5b8957869ba306b27563bdda1f3e7274cd0613d546c5bb553aa3d682c6012cc"
    },
    "atlas": {
-    "file": "surveyor_atlas_d6c5b9cc.jpg",
-    "size": 152309,
-    "sha256": "d6c5b9ccd95d7a656cc3526d25776fbb03f6d5ec70216816f9da391ed150c40b"
+    "file": "surveyor_atlas_8ae40bcb.jpg",
+    "size": 140183,
+    "sha256": "8ae40bcbd950e5870d2c6a0695e3df39e3c6dd2c2753f332a28fe7c023d7145a"
    },
    "alpha": {
-    "file": "surveyor_alpha_119b906c.png",
-    "size": 23742,
-    "sha256": "119b906c6ed18a8e7c75d132e67d3fb8fe9248ee3b17ad297ca025106bb09482"
+    "file": "surveyor_alpha_a1f5ee8d.png",
+    "size": 2925,
+    "sha256": "a1f5ee8d9a74d9068ba740a306eb03a7c43793fd22f5c11e212dffe39b079953"
    }
   },
   "Swapper": {
    "anim": {
-    "file": "swapper_anim_2202f5cb.json",
-    "size": 17174,
-    "sha256": "2202f5cb1b48a9526e3bc215e0180bb91f6003e078c362347e2006781dcd079c"
+    "file": "swapper_anim_7f8658c4.json",
+    "size": 12780,
+    "sha256": "7f8658c40217038105ab018332768541285bc0ac47128018d1d81aadbd6e48f4"
    },
    "plate": {
-    "file": "swapper_plate_0f644d06.jpg",
-    "size": 15127,
-    "sha256": "0f644d06e5110631c48fc284ecd62611571e6e9874321d4675887dbbca64b487"
+    "file": "swapper_plate_8870f625.jpg",
+    "size": 19569,
+    "sha256": "8870f6253fb0b33b09f0b25f7084478d6c685263db210d4e071c98e0791d6a03"
    },
    "atlas": {
-    "file": "swapper_atlas_a2eec366.jpg",
-    "size": 91846,
-    "sha256": "a2eec3660a09a90298f1478062d50422a8b0081b1e8b2f8fae60e809f2bb8f8f"
+    "file": "swapper_atlas_d696dcdf.jpg",
+    "size": 182711,
+    "sha256": "d696dcdf3566ba5eb7a37f9a6dc879874504bb3d4604d234b0e2d7f2fb2b1d1d"
    },
    "alpha": {
-    "file": "swapper_alpha_47e9dcbf.png",
-    "size": 16653,
-    "sha256": "47e9dcbf7e06114e5b3893773bd441eb300ca05784638ccdb76d9f1297b1d274"
+    "file": "swapper_alpha_acb41daf.png",
+    "size": 4054,
+    "sha256": "acb41daf55db686bba8c4da680dac43a6296b3e09678cb7dffa0264d600fddc3"
    }
   },
   "Tesla": {
    "anim": {
-    "file": "tesla_anim_b1928903.json",
-    "size": 15903,
-    "sha256": "b192890332c2fd295b7f94a4a8202252185cafdee4049656473daf760143b455"
+    "file": "tesla_anim_0120f857.json",
+    "size": 20821,
+    "sha256": "0120f857825ea3afb747e9c999c12f23b3c6f34692527f75b4404451bab2eb6f"
    },
    "plate": {
-    "file": "tesla_plate_a0dc1682.jpg",
-    "size": 13188,
-    "sha256": "a0dc16827f3838ed7d7ccfcad82727efe36892ae25ecc694218c68a9485cf74f"
+    "file": "tesla_plate_171ac111.jpg",
+    "size": 17236,
+    "sha256": "171ac11113faec664b17fc897b425f32f98b8494e16b780202d1b6e33be6044b"
    },
    "atlas": {
-    "file": "tesla_atlas_8be9939a.jpg",
-    "size": 311463,
-    "sha256": "8be9939a85e3a8b6528b4dc27b02cf71d4d12a33fca44e09e8d3de0ab90fabaf"
+    "file": "tesla_atlas_e2dcf9fe.jpg",
+    "size": 319209,
+    "sha256": "e2dcf9fe5be23c5a6543734a619ed8009d7a39aa0c244dd43bd59dc65fdd389f"
    },
    "alpha": {
-    "file": "tesla_alpha_10ca0ea0.png",
-    "size": 51620,
-    "sha256": "10ca0ea0c731b9fb7ac7a47a8104cf65fe6c68c05284b9430d500b06eee5649f"
+    "file": "tesla_alpha_3b06259a.png",
+    "size": 5741,
+    "sha256": "3b06259a76176bd381a027cc8f9e82f6c46f210491e75f81242eb1249ca03cab"
    }
   },
   "Thief": {
    "anim": {
-    "file": "thief_anim_09d8fbc4.json",
-    "size": 8750,
-    "sha256": "09d8fbc4524e4909d31cc4d07828f53214709c9d5069df1d0c0ea0adc729a150"
+    "file": "thief_anim_77a9ef31.json",
+    "size": 12364,
+    "sha256": "77a9ef312a5194decaa514ed349e2223e2114a8a08d26956e5380a576ca3bff8"
    },
    "plate": {
-    "file": "thief_plate_a0dc1682.jpg",
-    "size": 13188,
-    "sha256": "a0dc16827f3838ed7d7ccfcad82727efe36892ae25ecc694218c68a9485cf74f"
+    "file": "thief_plate_e4f7790c.jpg",
+    "size": 23716,
+    "sha256": "e4f7790c70b72cc191a4721f8204050d29965db7a3705d61a6cb1b3fd8645402"
    },
    "atlas": {
-    "file": "thief_atlas_be4a33af.jpg",
-    "size": 110953,
-    "sha256": "be4a33af7aec673c8b38aed4ebbce211ffdd141ced82b69f6291c6511028f116"
+    "file": "thief_atlas_e3c0babe.jpg",
+    "size": 166424,
+    "sha256": "e3c0babebefd7c17af0b9acfb7023109b8d8599003bbd0a5f4b05fcf6269ad5c"
    },
    "alpha": {
-    "file": "thief_alpha_89beac85.png",
-    "size": 21784,
-    "sha256": "89beac85fb65a4cfc89409f90555b0e07b25d5db414c85f045411c7fd3746122"
+    "file": "thief_alpha_24340238.png",
+    "size": 3246,
+    "sha256": "243402387ce81f77c6a54593efd4ae17892aa644180e8af0f8ae600a1d732bc4"
    }
   },
   "Tiebreaker": {
    "anim": {
-    "file": "tiebreaker_anim_7faa6fcd.json",
-    "size": 23306,
-    "sha256": "7faa6fcd03562a3e03453c575e8b6d2b3d73247cc6f5560821063072695a8748"
+    "file": "tiebreaker_anim_855747c4.json",
+    "size": 19537,
+    "sha256": "855747c4c28a6896f28da2cec72fe2293e0cef4b2dd52dde64809850a783ce4b"
    },
    "plate": {
-    "file": "tiebreaker_plate_0f644d06.jpg",
-    "size": 15127,
-    "sha256": "0f644d06e5110631c48fc284ecd62611571e6e9874321d4675887dbbca64b487"
+    "file": "tiebreaker_plate_65443429.jpg",
+    "size": 23268,
+    "sha256": "6544342931063840012f52007d6e3ef310c9796f9a379d2af074dae952d5c1ce"
    },
    "atlas": {
-    "file": "tiebreaker_atlas_58a9751c.jpg",
-    "size": 111552,
-    "sha256": "58a9751c06b3ce759774df0e9b7fcca89b9c5378ade86aa0221fc6ba648bb987"
+    "file": "tiebreaker_atlas_a827611b.jpg",
+    "size": 202664,
+    "sha256": "a827611b48b4bca695d6e87e5d00bf2aac2c4c0da262206f66704c979440a0d5"
    },
    "alpha": {
-    "file": "tiebreaker_alpha_aff6901e.png",
-    "size": 21178,
-    "sha256": "aff6901e185edecea52e192c08613dfda801b5b67d500756d8f7e46c47dfdb91"
+    "file": "tiebreaker_alpha_4d4816d4.png",
+    "size": 4000,
+    "sha256": "4d4816d480c147e6baac2022f5b1f48a1e9a73987dea5f78c721ff9e6d23faba"
    }
   },
   "Time Master": {
    "anim": {
-    "file": "timemaster_anim_bc5492ec.json",
-    "size": 16895,
-    "sha256": "bc5492ec6901fcddfe744a5b77893f0daa3b0b4098e8d6ac4239374ee3dbc153"
+    "file": "timemaster_anim_7654bad8.json",
+    "size": 19849,
+    "sha256": "7654bad8d68f56091fa24c0be75c8b256ba91b231be7b1e1bf94b5afa6060212"
    },
    "plate": {
-    "file": "timemaster_plate_a0dc1682.jpg",
-    "size": 13188,
-    "sha256": "a0dc16827f3838ed7d7ccfcad82727efe36892ae25ecc694218c68a9485cf74f"
+    "file": "timemaster_plate_f9135ab0.jpg",
+    "size": 20612,
+    "sha256": "f9135ab019e54833a3aa9749585e505e9042c4fd48910a435ba42fe38fd6a31f"
    },
    "atlas": {
-    "file": "timemaster_atlas_8463f440.jpg",
-    "size": 213840,
-    "sha256": "8463f440b72a6e04ce55a4c60de12aa8d7f9ef8d4fc9e2fd4901b30d2f338c41"
+    "file": "timemaster_atlas_218911de.jpg",
+    "size": 288039,
+    "sha256": "218911de725381d652bf0b6a03c0bd37014891fbf2175039f7cc7b9d20831eae"
    },
    "alpha": {
-    "file": "timemaster_alpha_7601aa62.png",
-    "size": 20429,
-    "sha256": "7601aa62f20d7668aa732958ea6f95e4dcc7d37b7e77bc659ddf3d834d8b826b"
+    "file": "timemaster_alpha_c7f286c3.png",
+    "size": 5263,
+    "sha256": "c7f286c390ad47f1559777c41689e2b2b4998730a892e709e6eb3bd2a3392d6b"
    }
   },
   "Tracker": {
    "anim": {
-    "file": "tracker_anim_7bc49ec8.json",
-    "size": 8630,
-    "sha256": "7bc49ec89bf84c661378550cabadf085d59b9b8ef8b410ac5a12b975ffe01754"
+    "file": "tracker_anim_2078dd57.json",
+    "size": 13628,
+    "sha256": "2078dd5779a01e38656e0c91d05f09a97541391c1f0f6b6fe7cf67cfb12f2cf8"
    },
    "plate": {
-    "file": "tracker_plate_1026ec7b.jpg",
-    "size": 13209,
-    "sha256": "1026ec7b9096f7204cc898a23cf5149d8bcf61da0b224e4de20ed6a44b36151d"
+    "file": "tracker_plate_e298496a.jpg",
+    "size": 17200,
+    "sha256": "e298496ae2da585fcdfa9bb221b062313624286225f295c0f1a25fb861daf815"
    },
    "atlas": {
-    "file": "tracker_atlas_cb18e3db.jpg",
-    "size": 129782,
-    "sha256": "cb18e3db3ba855cf610fe576dab97fa5fe5423d00c27e88dbb76d212c4a993f4"
+    "file": "tracker_atlas_46659d19.jpg",
+    "size": 172266,
+    "sha256": "46659d194cc552649589cf3b619572f5a9258b439bc9b5ecd3b9dd1dba2eebdc"
    },
    "alpha": {
-    "file": "tracker_alpha_e4a7bac8.png",
-    "size": 24355,
-    "sha256": "e4a7bac8dea40db87e27c5959cd62a117fe77fdb1cde90cfb12652be4632507b"
+    "file": "tracker_alpha_f652152d.png",
+    "size": 3675,
+    "sha256": "f652152da41c00df57c22b5bcd7e758baac466bb832460c4e2da69fefbea86df"
    }
   },
   "Trapper": {
    "anim": {
-    "file": "trapper_anim_7fbe960e.json",
-    "size": 9758,
-    "sha256": "7fbe960eb24fbf12e33bf246965004acafc1570f039c09de4a26c254b06213c4"
+    "file": "trapper_anim_fc4f8251.json",
+    "size": 20599,
+    "sha256": "fc4f8251d5bc15d4c57b43d73af8515c9f8461f2afd6d64e248c8281d5dc57e0"
    },
    "plate": {
-    "file": "trapper_plate_a0dc1682.jpg",
-    "size": 13188,
-    "sha256": "a0dc16827f3838ed7d7ccfcad82727efe36892ae25ecc694218c68a9485cf74f"
+    "file": "trapper_plate_c25fc6ae.jpg",
+    "size": 16376,
+    "sha256": "c25fc6ae7f1b743f08bb83aff9491f444e6a868bef8346d3af7412dd38205fb9"
    },
    "atlas": {
-    "file": "trapper_atlas_6acc45ac.jpg",
-    "size": 97713,
-    "sha256": "6acc45ac867f1625ac4cea3ac906f274a25a31f956c49b4dd207a0e5e8fc7df6"
+    "file": "trapper_atlas_68678df8.jpg",
+    "size": 136453,
+    "sha256": "68678df8fce6d7b493463010c6ba7a546d505f78b9499e72b213dcbe0c73cf22"
    },
    "alpha": {
-    "file": "trapper_alpha_5373b195.png",
-    "size": 18393,
-    "sha256": "5373b19515b4e92b7a87c87c8f67687b471f6fe56e69def43456692f1df01575"
+    "file": "trapper_alpha_ec8d3abc.png",
+    "size": 2688,
+    "sha256": "ec8d3abc24bedc13ba1ac27fb29bb0fac376bb593f863014fd47f40c34e59703"
    }
   },
   "Trickster": {
    "anim": {
-    "file": "trickster_anim_112bce75.json",
-    "size": 21043,
-    "sha256": "112bce7584d82a3b01dc7ec64bb9da0de6fbfde934037c016ef6edd383cae9a8"
+    "file": "trickster_anim_6e9df679.json",
+    "size": 30877,
+    "sha256": "6e9df67980c21b01732db5fa78bcfd6126f75c863e7cf65f3d2b5e7e96ccb8de"
    },
    "plate": {
-    "file": "trickster_plate_a0dc1682.jpg",
-    "size": 13188,
-    "sha256": "a0dc16827f3838ed7d7ccfcad82727efe36892ae25ecc694218c68a9485cf74f"
+    "file": "trickster_plate_4fd20c99.jpg",
+    "size": 22596,
+    "sha256": "4fd20c991f7411cc877434dc18fbb8708e3229f340d5c9809b250502acb39942"
    },
    "atlas": {
-    "file": "trickster_atlas_428efbed.jpg",
-    "size": 214465,
-    "sha256": "428efbed26c618061638fb503cc87274e3a0c89950a3dd5d1f04b846ec2fc0a3"
+    "file": "trickster_atlas_f4b8e040.jpg",
+    "size": 244757,
+    "sha256": "f4b8e0409bee5dc78e928d9af0ef54b6e7d6dec4c9d24bca31848b05ea2f29c6"
    },
    "alpha": {
-    "file": "trickster_alpha_0a582a05.png",
-    "size": 40287,
-    "sha256": "0a582a0518e0757a374f8c2bfb1e5178907b1dd9eace80e5e5f845124ef83981"
-   }
-  },
-  "Vampire": {
-   "anim": {
-    "file": "vampire_anim_01f9d765.json",
-    "size": 9730,
-    "sha256": "01f9d765ca2d785375ac458eea4f59ce76e6c4c2fb62e4d8a74b83ec2d173b30"
-   },
-   "plate": {
-    "file": "vampire_plate_a0dc1682.jpg",
-    "size": 13188,
-    "sha256": "a0dc16827f3838ed7d7ccfcad82727efe36892ae25ecc694218c68a9485cf74f"
-   },
-   "atlas": {
-    "file": "vampire_atlas_9b1016f7.jpg",
-    "size": 166842,
-    "sha256": "9b1016f7a95e6ac0cd15afab028ef11a7539d70ca73847eb946ce57a073917a9"
-   },
-   "alpha": {
-    "file": "vampire_alpha_98cd879b.png",
-    "size": 35671,
-    "sha256": "98cd879bb96b2950a59561007f6fb0740893041a3ffec32abad30be562b220fc"
+    "file": "trickster_alpha_5b3c7d67.png",
+    "size": 3570,
+    "sha256": "5b3c7d67e9cd50dfd67107c17402cdfb9dc3771fe885a49ee096c3d67a2c55c7"
    }
   },
   "VIP": {
    "anim": {
-    "file": "vip_anim_1a3cff97.json",
-    "size": 19578,
-    "sha256": "1a3cff97fce66606872d59fff8a4918ec5e5ca2731737fcaccc78853bd62b0b4"
+    "file": "vip_anim_85de3fdf.json",
+    "size": 16368,
+    "sha256": "85de3fdf09d6ade0292147784ff2c4324803fff1f8039ecf81becd8573d273fe"
    },
    "plate": {
-    "file": "vip_plate_a0dc1682.jpg",
-    "size": 13188,
-    "sha256": "a0dc16827f3838ed7d7ccfcad82727efe36892ae25ecc694218c68a9485cf74f"
+    "file": "vip_plate_065e24c7.jpg",
+    "size": 20677,
+    "sha256": "065e24c7ad61918be37f944b423a02ce3be3b5e832f98176120f25f2433289bf"
    },
    "atlas": {
-    "file": "vip_atlas_a4fc9079.jpg",
-    "size": 173271,
-    "sha256": "a4fc907922b8441f6b2f1f120c4ecc3944241d633b135f808ec188c58f22eb88"
+    "file": "vip_atlas_1217bf39.jpg",
+    "size": 177897,
+    "sha256": "1217bf397cfcd83b395f16fc1c474c9f8dc5ada569a2e737028043a77e25ec26"
    },
    "alpha": {
-    "file": "vip_alpha_fc9c6810.png",
-    "size": 18321,
-    "sha256": "fc9c6810b4535b8790acdf3872d4348f955e3052a26fdc487899a5f22903e40d"
+    "file": "vip_alpha_f366b5fc.png",
+    "size": 3610,
+    "sha256": "f366b5fc8e020fe42257703e2c3b6a81a7f1bb31b20829761cd7d3a4cfe6d069"
+   }
+  },
+  "Vampire": {
+   "anim": {
+    "file": "vampire_anim_b7affe01.json",
+    "size": 10364,
+    "sha256": "b7affe018d49d7cde1203c694a87034d7a7075ed4e5f4b74c1d28f99c91f8ddf"
+   },
+   "plate": {
+    "file": "vampire_plate_4d87d7dc.jpg",
+    "size": 17909,
+    "sha256": "4d87d7dc466bcc157c1e17402c8374f4888f296ab7b3e585c24d5497bdac7486"
+   },
+   "atlas": {
+    "file": "vampire_atlas_acca8d1a.jpg",
+    "size": 160435,
+    "sha256": "acca8d1a627717966931e01ac15c8beb31bd0cc2a4574b1333b383b9dcf4b6e6"
+   },
+   "alpha": {
+    "file": "vampire_alpha_25520413.png",
+    "size": 3016,
+    "sha256": "25520413f8cc5893025dc66ec59aef4ac2a267bce725edf7ec0766cb98b502e7"
    }
   },
   "Void": {
    "anim": {
-    "file": "void_anim_07c183a6.json",
-    "size": 18410,
-    "sha256": "07c183a6e0ea497395c2f28b6993d482ba2322d528134b9ab8096fdf7c97888c"
+    "file": "void_anim_13d2e7b2.json",
+    "size": 17020,
+    "sha256": "13d2e7b22f6b9ff77cf53f64411793cc6a63484743b685280ad1a3a50c3aad2b"
    },
    "plate": {
-    "file": "void_plate_1a996a3f.jpg",
-    "size": 15174,
-    "sha256": "1a996a3f77e696a1e090e4debfc18ac533858c781d35c29f22fd7ed4f47d036e"
+    "file": "void_plate_465f8f21.jpg",
+    "size": 18534,
+    "sha256": "465f8f2109c4ae3406a6b3dd057e05e710cc9252dbf4d5dfdaf5f0d40b44f262"
    },
    "atlas": {
-    "file": "void_atlas_e31d5f5a.jpg",
-    "size": 121161,
-    "sha256": "e31d5f5ad58745e4bc004fdd08dc1be6d19958e9082351c6eac75366253fc6f8"
+    "file": "void_atlas_f895516f.jpg",
+    "size": 158354,
+    "sha256": "f895516ffd42842704f26bce3d2544535bdc43758babe364548ca580d760acdc"
    },
    "alpha": {
-    "file": "void_alpha_b8853ffd.png",
-    "size": 21577,
-    "sha256": "b8853ffd68b66439584cba1d1a594b2b5bf63e254ba3edf7e84f7ae6531284d6"
+    "file": "void_alpha_66ef797f.png",
+    "size": 3118,
+    "sha256": "66ef797f6f3b6ee5a7a9288df25abba9a9ea21ac743a09ea6f1c2f136afd86d6"
    }
   },
   "Vulture": {
    "anim": {
-    "file": "vulture_anim_43a25688.json",
-    "size": 8382,
-    "sha256": "43a25688e634121b4466b4523e909f87a56264467f2ba3a5cb3539d737029ec9"
+    "file": "vulture_anim_ef4ba925.json",
+    "size": 14129,
+    "sha256": "ef4ba92575d48dd8e06062c7820c92c1c2a624a35299068466272665b1ca8d16"
    },
    "plate": {
-    "file": "vulture_plate_1026ec7b.jpg",
-    "size": 13209,
-    "sha256": "1026ec7b9096f7204cc898a23cf5149d8bcf61da0b224e4de20ed6a44b36151d"
+    "file": "vulture_plate_b1bd95e2.jpg",
+    "size": 19983,
+    "sha256": "b1bd95e2ef901d888e670f19e881f137228d9ea98b5bce1080be2e5aa3a5767c"
    },
    "atlas": {
-    "file": "vulture_atlas_03ffc662.jpg",
-    "size": 137790,
-    "sha256": "03ffc66288e0a9729fa00e692e5871d9b6676e771b5f1f0b0615181d7bdf0a3e"
+    "file": "vulture_atlas_e015a4bf.jpg",
+    "size": 218293,
+    "sha256": "e015a4bfa78d18848cfb2fde7afd5d0d7873f7579abf659889242f3a7b925ccd"
    },
    "alpha": {
-    "file": "vulture_alpha_80a00a12.png",
-    "size": 26804,
-    "sha256": "80a00a1250a213dce3496d4bf7709529b6ea5a5b5250268c3d9bfa7b7cd59332"
+    "file": "vulture_alpha_ea3c17fa.png",
+    "size": 3785,
+    "sha256": "ea3c17fa979c57dd10c8307f8176da72a48c978caaddeed3850a49ae599427ef"
    }
   },
   "Warlock": {
    "anim": {
-    "file": "warlock_anim_93a46f39.json",
-    "size": 12234,
-    "sha256": "93a46f3972eb779a8eaf62dcd62f6420464a96a9bf42b817c0274866ee4f2a83"
+    "file": "warlock_anim_e82c986b.json",
+    "size": 14353,
+    "sha256": "e82c986bf208f91ce19b1a85e42a36b60c79fa42cf47e53b6bc550b018b4bced"
    },
    "plate": {
-    "file": "warlock_plate_a0dc1682.jpg",
-    "size": 13188,
-    "sha256": "a0dc16827f3838ed7d7ccfcad82727efe36892ae25ecc694218c68a9485cf74f"
+    "file": "warlock_plate_a03e26f8.jpg",
+    "size": 18742,
+    "sha256": "a03e26f887fb5431db471099030accaa77f0474e4c8d59d974ef9fca7f0e8425"
    },
    "atlas": {
-    "file": "warlock_atlas_a0797b89.jpg",
-    "size": 162058,
-    "sha256": "a0797b8985424fc7d8a5fed5ac33b4aa3d5073d7cb116ab418366d616e8b1a4c"
+    "file": "warlock_atlas_13d1a261.jpg",
+    "size": 166451,
+    "sha256": "13d1a261e4ca7d1645c33eadc2626ecc66ec46f66ecf5cd9ff55eab97dc01e4d"
    },
    "alpha": {
-    "file": "warlock_alpha_2e100aff.png",
-    "size": 26183,
-    "sha256": "2e100aff6b51cd6f125a25430ee7e2404d84694c9020846dff6f8a6a1584ab14"
+    "file": "warlock_alpha_cbb249c5.png",
+    "size": 3427,
+    "sha256": "cbb249c5bdd0479e712b9fd9d8207cb200e92d6965799203730569b90f23c4e5"
    }
   },
   "Werewolf": {
    "anim": {
-    "file": "werewolf_anim_b1890b96.json",
-    "size": 49875,
-    "sha256": "b1890b9642ef1d0dfb868abe25274cba0fa5c57ac31ab3941975a7aabc3ce2e2"
+    "file": "werewolf_anim_185c43c8.json",
+    "size": 18060,
+    "sha256": "185c43c89395497717923ac3bbe23fc53f37f9cd65a69cdc687bb66b20667440"
    },
    "plate": {
-    "file": "werewolf_plate_a0dc1682.jpg",
-    "size": 13188,
-    "sha256": "a0dc16827f3838ed7d7ccfcad82727efe36892ae25ecc694218c68a9485cf74f"
+    "file": "werewolf_plate_a37a0fdb.jpg",
+    "size": 14262,
+    "sha256": "a37a0fdb26b9db6da9337b44ebe797acc7cfddb8f70753c6e2e8a4e8f2ede16e"
    },
    "atlas": {
-    "file": "werewolf_atlas_573b66a0.jpg",
-    "size": 193421,
-    "sha256": "573b66a01c9eac8932760395217245ee06178bddfce66c7bcc709a794498307d"
+    "file": "werewolf_atlas_eadba28b.jpg",
+    "size": 123808,
+    "sha256": "eadba28bfbd15698d4c192d1690de98feec3e9a31fa48415840f8cee966fbc87"
    },
    "alpha": {
-    "file": "werewolf_alpha_8818465c.png",
-    "size": 34611,
-    "sha256": "8818465c4e1b5bd524f1292a493976dd7488d05718a71d49f27d77e300a27c4a"
+    "file": "werewolf_alpha_82efe8a7.png",
+    "size": 2921,
+    "sha256": "82efe8a795518d3ea92ee8071ba94a884056102b5fe6bc42d96a9c5a574e0145"
    }
   },
   "Witch": {
    "anim": {
-    "file": "witch_anim_8981a57b.json",
-    "size": 16854,
-    "sha256": "8981a57b871733299e18f159abfe57c78a43b3e18ae2560897deec7345ab6527"
+    "file": "witch_anim_f7e0540f.json",
+    "size": 12928,
+    "sha256": "f7e0540ff9e0fad5b362227c5a1e93d4f9f0d4d12710dded646411841f6cdf50"
    },
    "plate": {
-    "file": "witch_plate_8859df24.jpg",
-    "size": 15163,
-    "sha256": "8859df241bca8e4b66a97a94a8c26c90b1fcfbe442229d175e7349d96171b328"
+    "file": "witch_plate_aa9222eb.jpg",
+    "size": 19577,
+    "sha256": "aa9222eb0efca2f2e645dace1552fcbea3a5b57dfe7baf8ef64bab169d449d7d"
    },
    "atlas": {
-    "file": "witch_atlas_74578639.jpg",
-    "size": 143929,
-    "sha256": "745786396bfd7eb1ced4771ca7214582445d3cdff10db5dbfd22c22b478c0381"
+    "file": "witch_atlas_0bbca3b1.jpg",
+    "size": 182854,
+    "sha256": "0bbca3b13a232bfeb41a1e8021d716d3e297b34c7fb9ef74db33a2c97f744ff6"
    },
    "alpha": {
-    "file": "witch_alpha_5f2c9716.png",
-    "size": 23409,
-    "sha256": "5f2c971627308c70c4ba8de6d9c8e398bf5bfc6a4be1288ba1169ee3c4908267"
+    "file": "witch_alpha_9f0cb3f3.png",
+    "size": 3518,
+    "sha256": "9f0cb3f312741ae815b842f670bee1c1cc0e88ef4c375d6919b189232aa04d0c"
    }
   },
   "Witness": {
    "anim": {
-    "file": "witness_anim_50c032df.json",
-    "size": 21778,
-    "sha256": "50c032df82c0f06e643e0fcc1ef02ee0f5002b7d40aa5e112ec224bca1aaf28d"
+    "file": "witness_anim_1c1797ff.json",
+    "size": 23601,
+    "sha256": "1c1797ff44867cdccd81b661e8b4a6f760828fe3979a563f6c98a77b24764891"
    },
    "plate": {
-    "file": "witness_plate_6d975455.jpg",
-    "size": 15204,
-    "sha256": "6d97545578abf95054a578657bd1615b0038b884b6c2e49dcb3e4ede99249d51"
+    "file": "witness_plate_73ce8502.jpg",
+    "size": 17518,
+    "sha256": "73ce8502cd6f0a0f59750cf5c88c8a0da694281ffee2d23bccc035dc51a003c4"
    },
    "atlas": {
-    "file": "witness_atlas_fee08f04.jpg",
-    "size": 161967,
-    "sha256": "fee08f0443641b75ee26fb822c0a1da82635135bf65b5b05851f4c8ddc3a202c"
+    "file": "witness_atlas_6a975def.jpg",
+    "size": 208715,
+    "sha256": "6a975defd389233c59b89543432127fb2e2a84a19935f6b37be69c0b84a4622b"
    },
    "alpha": {
-    "file": "witness_alpha_7f97a475.png",
-    "size": 25393,
-    "sha256": "7f97a4759afa4d3b4a08537ff16df01afbaa6d9dcf5bfb01c674bd258891274c"
+    "file": "witness_alpha_8f66905b.png",
+    "size": 3808,
+    "sha256": "8f66905b0de9aef909ee3263b1e943e14e7adc92ac8227207f37942cc6aad84c"
    }
   },
   "Yo-Yo": {
    "anim": {
-    "file": "yoyo_anim_c73ca527.json",
-    "size": 11114,
-    "sha256": "c73ca52722dcb4db52a25d0ff30ff3e020f78963d5a299998eedd19d32e5fe6d"
+    "file": "yoyo_anim_51d1c964.json",
+    "size": 13272,
+    "sha256": "51d1c964fd06351b64a1bdbd1a13dc98fe20c33eb9bc44c152904b40bd0865b2"
    },
    "plate": {
-    "file": "yoyo_plate_1026ec7b.jpg",
-    "size": 13209,
-    "sha256": "1026ec7b9096f7204cc898a23cf5149d8bcf61da0b224e4de20ed6a44b36151d"
+    "file": "yoyo_plate_5059fb03.jpg",
+    "size": 19855,
+    "sha256": "5059fb037fb154aa03591aa70f6aff239092c6ab3eb5064e6265b419777dfb30"
    },
    "atlas": {
-    "file": "yoyo_atlas_3aff9b2a.jpg",
-    "size": 206353,
-    "sha256": "3aff9b2adf0b47c8f64524bcb6213887bb2c041490908a355b005fafb6d644e7"
+    "file": "yoyo_atlas_ff701fc3.jpg",
+    "size": 198072,
+    "sha256": "ff701fc349ab528ab18b5e8c2b41d482b3aa8a8c9801f6176f9842af4023fff0"
    },
    "alpha": {
-    "file": "yoyo_alpha_7f6a30f2.png",
-    "size": 39062,
-    "sha256": "7f6a30f245ea6e43bb04cb8a43e0455089abf6c09895f5b435127899c5018fab"
+    "file": "yoyo_alpha_047ce7a3.png",
+    "size": 3541,
+    "sha256": "047ce7a34853745ae292441d0855c27be58a1b56d48a93709629648e25f24295"
    }
   }
  }
