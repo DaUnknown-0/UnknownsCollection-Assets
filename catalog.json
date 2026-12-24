@@ -1,5 +1,5 @@
 {
- "tag": "v3",
+ "tag": "v4",
  "files": [
   {
    "name": "anim.collector_collect_f00.png",
@@ -2512,620 +2512,620 @@
   {
    "name": "hats.hunter_1.png",
    "res": "UnknownsCollection.Resources.hats.hunter_1.png",
-   "size": 23487,
-   "sha256": "db35e20b5d08711cce11d57d9637614161a796573c1dfa9bf3bf59cac30bafb1"
+   "size": 27708,
+   "sha256": "b8e0d2a3ded670c9f3d82b910a145bc720d460cab3d2070536875d22420cfb57"
   },
   {
    "name": "hats.hunter_10.png",
    "res": "UnknownsCollection.Resources.hats.hunter_10.png",
-   "size": 23131,
-   "sha256": "43340101c6915f69b51b01a1433ab4f1fe61a55cd9eb2223be5dc8f6f2ac388b"
+   "size": 27697,
+   "sha256": "cc77345d68ace9f42d4457079e7af67febd484d1209a43ef13d7e571357030db"
   },
   {
    "name": "hats.hunter_11.png",
    "res": "UnknownsCollection.Resources.hats.hunter_11.png",
-   "size": 23098,
-   "sha256": "5e2ce322cfad38667d9e1783bfb61906ff0b8c4838214d38c6b5e4253de0ee58"
+   "size": 27161,
+   "sha256": "967de4788fdaa97137882bd5b26afa7e4dc33fba0b1ac41d75e19efac56ee049"
   },
   {
    "name": "hats.hunter_12.png",
    "res": "UnknownsCollection.Resources.hats.hunter_12.png",
-   "size": 23257,
-   "sha256": "66247088467d3c21369f6e329dc966dd1f06e78d2753f20556a92542a58421e7"
+   "size": 27384,
+   "sha256": "1562d2d8fcb6e19e9b19b21c8a765c470c3cb754a52bfe9fe81db3f45d8bb41f"
   },
   {
    "name": "hats.hunter_13.png",
    "res": "UnknownsCollection.Resources.hats.hunter_13.png",
-   "size": 28566,
-   "sha256": "cb77bab387975e26e897b4cea5db91384036521a28ea9b2e2b67e2e162641d9c"
+   "size": 27854,
+   "sha256": "72d19d394ddfa4f101b4ae85a4ed03cedf2a9c6c1473cc496733de30dcd80fab"
   },
   {
    "name": "hats.hunter_14.png",
    "res": "UnknownsCollection.Resources.hats.hunter_14.png",
-   "size": 23257,
-   "sha256": "66247088467d3c21369f6e329dc966dd1f06e78d2753f20556a92542a58421e7"
+   "size": 27384,
+   "sha256": "1562d2d8fcb6e19e9b19b21c8a765c470c3cb754a52bfe9fe81db3f45d8bb41f"
   },
   {
    "name": "hats.hunter_15.png",
    "res": "UnknownsCollection.Resources.hats.hunter_15.png",
-   "size": 23098,
-   "sha256": "5e2ce322cfad38667d9e1783bfb61906ff0b8c4838214d38c6b5e4253de0ee58"
+   "size": 27161,
+   "sha256": "967de4788fdaa97137882bd5b26afa7e4dc33fba0b1ac41d75e19efac56ee049"
   },
   {
    "name": "hats.hunter_16.png",
    "res": "UnknownsCollection.Resources.hats.hunter_16.png",
-   "size": 23131,
-   "sha256": "43340101c6915f69b51b01a1433ab4f1fe61a55cd9eb2223be5dc8f6f2ac388b"
+   "size": 27697,
+   "sha256": "cc77345d68ace9f42d4457079e7af67febd484d1209a43ef13d7e571357030db"
   },
   {
    "name": "hats.hunter_2.png",
    "res": "UnknownsCollection.Resources.hats.hunter_2.png",
-   "size": 23285,
-   "sha256": "bbc4dd3967f6101904919ad1a64dd6f267229f65291f11525a0646fdac37b8db"
+   "size": 27390,
+   "sha256": "fedd2b98a3394fc300695906d6e154111fea467af1fb10eb83f74b8e69c67429"
   },
   {
    "name": "hats.hunter_3.png",
    "res": "UnknownsCollection.Resources.hats.hunter_3.png",
-   "size": 23221,
-   "sha256": "7dab85fc347aca497f1fea5ec46674ffa3bec0fcd009e76426f7b38da10b5120"
+   "size": 27149,
+   "sha256": "9ccc86e212f722faf9f664ec043654755b76fae99c73289c4e71197c299535ca"
   },
   {
    "name": "hats.hunter_4.png",
    "res": "UnknownsCollection.Resources.hats.hunter_4.png",
-   "size": 23777,
-   "sha256": "04357034fd730762ce1904ec0d644ca990ecdbb3f877c123fbadb2376b5b923d"
+   "size": 27067,
+   "sha256": "a867ca4a85ca49e3a61e723e6ab20cf490deb9a1dd1eb5b66fe78182bf3d6828"
   },
   {
    "name": "hats.hunter_5.png",
    "res": "UnknownsCollection.Resources.hats.hunter_5.png",
-   "size": 23348,
-   "sha256": "1248d7646b2ec1039563ccfb1937f6017b5c26458dd1aa68d4c267378015164c"
+   "size": 27591,
+   "sha256": "dec79815ca4bb710df590dd935ab6dbd55201592489a6bec57ecec78e4c00b03"
   },
   {
    "name": "hats.hunter_6.png",
    "res": "UnknownsCollection.Resources.hats.hunter_6.png",
-   "size": 23777,
-   "sha256": "04357034fd730762ce1904ec0d644ca990ecdbb3f877c123fbadb2376b5b923d"
+   "size": 27067,
+   "sha256": "a867ca4a85ca49e3a61e723e6ab20cf490deb9a1dd1eb5b66fe78182bf3d6828"
   },
   {
    "name": "hats.hunter_7.png",
    "res": "UnknownsCollection.Resources.hats.hunter_7.png",
-   "size": 23221,
-   "sha256": "7dab85fc347aca497f1fea5ec46674ffa3bec0fcd009e76426f7b38da10b5120"
+   "size": 27149,
+   "sha256": "9ccc86e212f722faf9f664ec043654755b76fae99c73289c4e71197c299535ca"
   },
   {
    "name": "hats.hunter_8.png",
    "res": "UnknownsCollection.Resources.hats.hunter_8.png",
-   "size": 23285,
-   "sha256": "bbc4dd3967f6101904919ad1a64dd6f267229f65291f11525a0646fdac37b8db"
+   "size": 27390,
+   "sha256": "fedd2b98a3394fc300695906d6e154111fea467af1fb10eb83f74b8e69c67429"
   },
   {
    "name": "hats.hunter_9.png",
    "res": "UnknownsCollection.Resources.hats.hunter_9.png",
-   "size": 23487,
-   "sha256": "db35e20b5d08711cce11d57d9637614161a796573c1dfa9bf3bf59cac30bafb1"
+   "size": 27708,
+   "sha256": "b8e0d2a3ded670c9f3d82b910a145bc720d460cab3d2070536875d22420cfb57"
   },
   {
    "name": "hats.hunter_back.png",
    "res": "UnknownsCollection.Resources.hats.hunter_back.png",
-   "size": 31715,
-   "sha256": "4262f7e470d0664b7d874d47632db51d859052c9ea3bffc6110c9066ed7b613c"
+   "size": 44078,
+   "sha256": "8e8f56c2d0294fcd1b76efa75e3fcdc79c47941085a451301031f1fee3aa8819"
   },
   {
    "name": "hats.hunter_back_walk_1.png",
    "res": "UnknownsCollection.Resources.hats.hunter_back_walk_1.png",
-   "size": 33830,
-   "sha256": "91867142bc695b0f69f557d5f899bb7acd699e19e93281d176c4c0a2a7f56b8c"
+   "size": 44113,
+   "sha256": "a14e5a5e04a438d55aadea0753a05b2cc2a40adab313d41eea1ddc0b49aa5f6c"
   },
   {
    "name": "hats.hunter_back_walk_10.png",
    "res": "UnknownsCollection.Resources.hats.hunter_back_walk_10.png",
-   "size": 33205,
-   "sha256": "9849f06e917615cc21216dd06dc318db4d39705721fd814c48ff16feba67c761"
+   "size": 44218,
+   "sha256": "324d4ce869fd067d0f420a8d4e1a9d403cbe9e085d6e8a0a01842c4d077530c6"
   },
   {
    "name": "hats.hunter_back_walk_11.png",
    "res": "UnknownsCollection.Resources.hats.hunter_back_walk_11.png",
-   "size": 32289,
-   "sha256": "b9f4f236e5fbc25f807f3738b2171d3b46315b20f14997dd537796e8f34b6465"
+   "size": 43923,
+   "sha256": "5fb58935a6e319df91c4a12ffc05685b319a7e0e7d8033bcf2f299be2d89d30e"
   },
   {
    "name": "hats.hunter_back_walk_12.png",
    "res": "UnknownsCollection.Resources.hats.hunter_back_walk_12.png",
-   "size": 32867,
-   "sha256": "e7afb36b2eede6fa38a297fc31104426ed84d753dc903b53a10dcee21759789e"
+   "size": 43510,
+   "sha256": "d4cf13815240b105347386f71848f74ab66e11e9d9deeb982ac1f705c449898c"
   },
   {
    "name": "hats.hunter_back_walk_2.png",
    "res": "UnknownsCollection.Resources.hats.hunter_back_walk_2.png",
-   "size": 33755,
-   "sha256": "154c7ee7b6b4c9464f339ff1280e72aac17038c788181e5c43fb666c1c11dcd3"
+   "size": 45147,
+   "sha256": "f701e685c60542ff7862deb593941322d278c1d91edbb6cc7c2c08209507311a"
   },
   {
    "name": "hats.hunter_back_walk_3.png",
    "res": "UnknownsCollection.Resources.hats.hunter_back_walk_3.png",
-   "size": 34107,
-   "sha256": "06721477fa107db91747ee88df53c601680488cbdb26cac5ec0de6c8c192d5ac"
+   "size": 44827,
+   "sha256": "f84cc49ac06b2dbdd10e2d14dd548ae185c7a3586e950e6f6d1a4e009b1d944e"
   },
   {
    "name": "hats.hunter_back_walk_4.png",
    "res": "UnknownsCollection.Resources.hats.hunter_back_walk_4.png",
-   "size": 32723,
-   "sha256": "fd927cb6c1e810b3a058b146518ce4580bad92ed43e8c5ed71df91c70c5849c3"
+   "size": 44612,
+   "sha256": "e0ef8d12c5a1c5506ddbdb02d6b512513f7adb8b74f63d571e805a1711c5bf9c"
   },
   {
    "name": "hats.hunter_back_walk_5.png",
    "res": "UnknownsCollection.Resources.hats.hunter_back_walk_5.png",
-   "size": 34355,
-   "sha256": "d94b9c3360a81d14f600ffcce27be26bad012d1b7b3029c53aa31424851c9532"
+   "size": 44480,
+   "sha256": "7ad8df4ed0f0da8330560192c38530f3ad3f991d6c9b9d5a5d9e6c20ae4366e3"
   },
   {
    "name": "hats.hunter_back_walk_6.png",
    "res": "UnknownsCollection.Resources.hats.hunter_back_walk_6.png",
-   "size": 32867,
-   "sha256": "e7afb36b2eede6fa38a297fc31104426ed84d753dc903b53a10dcee21759789e"
+   "size": 43510,
+   "sha256": "d4cf13815240b105347386f71848f74ab66e11e9d9deeb982ac1f705c449898c"
   },
   {
    "name": "hats.hunter_back_walk_7.png",
    "res": "UnknownsCollection.Resources.hats.hunter_back_walk_7.png",
-   "size": 33414,
-   "sha256": "76dfef0a3a885a9949e7c6067c4eeb871f9dd29f320797245696794b84eaf097"
+   "size": 44075,
+   "sha256": "d14bd8b99b6061c482baec2345d4cf08ccb009d623c816f0ad4230fca963078a"
   },
   {
    "name": "hats.hunter_back_walk_8.png",
    "res": "UnknownsCollection.Resources.hats.hunter_back_walk_8.png",
-   "size": 32847,
-   "sha256": "a0410df79c4ba57a605b3bdf4e9cd83be2f4a1470648bddff825d0de61f804a1"
+   "size": 45015,
+   "sha256": "c9bb15b9c1de72b6f1b560dfbc161e16c4f45ab267f97e64289a7cd25ef8ec65"
   },
   {
    "name": "hats.hunter_back_walk_9.png",
    "res": "UnknownsCollection.Resources.hats.hunter_back_walk_9.png",
-   "size": 32849,
-   "sha256": "8693be74580be2b35146c750d1af641ff63bd7d366a949187e033eb869a1a73f"
+   "size": 44589,
+   "sha256": "7b22a14dc29190b642737cd78f986334eddc779f31beb6e339546fb54cbb2acb"
   },
   {
    "name": "hats.hunter_climb.png",
    "res": "UnknownsCollection.Resources.hats.hunter_climb.png",
-   "size": 49336,
-   "sha256": "ccd2853c078ee7284149757699a248d6289aefe1bfe348cc21eb5f874a40602c"
+   "size": 106614,
+   "sha256": "c1262ee7d302ed6905e3fb1341ec295ddaef9e0f12c77980382342325b00eba3"
   },
   {
    "name": "hats.hunter_walk_1.png",
    "res": "UnknownsCollection.Resources.hats.hunter_walk_1.png",
-   "size": 22954,
-   "sha256": "36e5c0745ae935a48b3acb71c523bcc2651c96a2d5fe9d0554e3e4b21a82a0c2"
+   "size": 27564,
+   "sha256": "a0caa478c06ed346302c61e88d20b43988972f6690d6dd5e483d42e383c05418"
   },
   {
    "name": "hats.hunter_walk_10.png",
    "res": "UnknownsCollection.Resources.hats.hunter_walk_10.png",
-   "size": 28391,
-   "sha256": "f8ad07d476d631ea9b33d25cf5d2dfdc7aa03ca4f22fc87bc262e41537f1015a"
+   "size": 27258,
+   "sha256": "f3e1c946c9efe61c3ac538fe98bb75672b14beddca4df9aa6c036e833d4f5b49"
   },
   {
    "name": "hats.hunter_walk_11.png",
    "res": "UnknownsCollection.Resources.hats.hunter_walk_11.png",
-   "size": 28296,
-   "sha256": "8a8703feee2570a3d28b35093de1ab6ee4fb79601add52d63b1c3951404bae73"
+   "size": 27624,
+   "sha256": "73e8c870c85ebd8514e1c97a7b9d3bb3f39f1965ed81236bc80080345a34dd55"
   },
   {
    "name": "hats.hunter_walk_12.png",
    "res": "UnknownsCollection.Resources.hats.hunter_walk_12.png",
-   "size": 23373,
-   "sha256": "79687dfb4109200afac5f3d7b78a237238a79e7fe978e7d87395520aa57c2e0c"
+   "size": 26970,
+   "sha256": "b226f3aeb33a6290664cbe4625890bb310ff64e1e08ec9345cc43a3ad20b4458"
   },
   {
    "name": "hats.hunter_walk_2.png",
    "res": "UnknownsCollection.Resources.hats.hunter_walk_2.png",
-   "size": 22987,
-   "sha256": "388afc85e8e8b5e3c98059a7347e14157ea116dee998a1c632c9490107fd6b25"
+   "size": 27295,
+   "sha256": "1c09ffd13fe0c99abeb738a5a394d0d33943802a1fb9535138aadbb2614527cb"
   },
   {
    "name": "hats.hunter_walk_3.png",
    "res": "UnknownsCollection.Resources.hats.hunter_walk_3.png",
-   "size": 23536,
-   "sha256": "4e96199ecd6eef4877ea7940637a2041d0f54865586b782f08f6bf2c3ff492e9"
+   "size": 27564,
+   "sha256": "05d25144fed8fabe8cfccaa4e9b08be838a5aab605a17ebf48ae2a01c4978706"
   },
   {
    "name": "hats.hunter_walk_4.png",
    "res": "UnknownsCollection.Resources.hats.hunter_walk_4.png",
-   "size": 23068,
-   "sha256": "cd913ea762b781318ae09f87c8bf45acb0570bb8fed6165d6124298b6be37462"
+   "size": 27373,
+   "sha256": "8c311acd86ad16f542f83c64b61169b73cc493e213877cdee1213150980fb53a"
   },
   {
    "name": "hats.hunter_walk_5.png",
    "res": "UnknownsCollection.Resources.hats.hunter_walk_5.png",
-   "size": 23492,
-   "sha256": "18687f24771d50bb6d23e013538287df4485f9ac4766270556d5c1e47679983c"
+   "size": 27260,
+   "sha256": "2690246234907ecea01ced3402ae8fea71d6d1aa49e1c6c00c4b80656efdc9cb"
   },
   {
    "name": "hats.hunter_walk_6.png",
    "res": "UnknownsCollection.Resources.hats.hunter_walk_6.png",
-   "size": 23023,
-   "sha256": "b55a840298b1263f9eb0ec30db3b42486f9a01621606f57eee6d1ac05191a61a"
+   "size": 26916,
+   "sha256": "55f25a218dedf30be34ec6f10cdcf4e5e453472c2f64d3e57c1a37154450f4e0"
   },
   {
    "name": "hats.hunter_walk_7.png",
    "res": "UnknownsCollection.Resources.hats.hunter_walk_7.png",
-   "size": 23394,
-   "sha256": "0b87883c038c7652989fce10bc87515a89f5781c5b54fa549ae43fcad8237e39"
+   "size": 27432,
+   "sha256": "fe5c7acc211c427e1015297cbd17b418030514c4018cfab8cbad5cfd01737f4f"
   },
   {
    "name": "hats.hunter_walk_8.png",
    "res": "UnknownsCollection.Resources.hats.hunter_walk_8.png",
-   "size": 23509,
-   "sha256": "90d781a3d3860776ba254b70f922636d2056b9b414427108b475868a519d9f47"
+   "size": 27354,
+   "sha256": "1a3ca9ed796cbb0f7f0133d6e45ce202bfd46a81ebcd18f60ee3bd0fd65ddb53"
   },
   {
    "name": "hats.hunter_walk_9.png",
    "res": "UnknownsCollection.Resources.hats.hunter_walk_9.png",
-   "size": 22902,
-   "sha256": "d1a790c49b9ccd16442289c207c55d90761c4153ec5208ba84ca02949e925087"
+   "size": 26929,
+   "sha256": "3b224283bea608f33015200758e99a997061a433b86f61394f1150051a87e351"
   },
   {
    "name": "hats.virus_1.png",
    "res": "UnknownsCollection.Resources.hats.virus_1.png",
-   "size": 28342,
-   "sha256": "96d146cc1d79d5338080f6b55ea4ed30b20743707044b5ea1c42bd70c5b7f5c2"
+   "size": 29699,
+   "sha256": "dc3e7d1c567edeefa07a9540c87aa61ee327bc2b1d53a907fbde4c5b113b0546"
   },
   {
    "name": "hats.virus_10.png",
    "res": "UnknownsCollection.Resources.hats.virus_10.png",
-   "size": 27718,
-   "sha256": "d9f3661a5251793ae4f0e9ac1d932fb49c708a73ca58a08e32c41f05fdcda916"
+   "size": 29189,
+   "sha256": "c75f95c74c55607bd88cd921080c68117d069dfe627262b1f9222045914a6f99"
   },
   {
    "name": "hats.virus_11.png",
    "res": "UnknownsCollection.Resources.hats.virus_11.png",
-   "size": 28704,
-   "sha256": "ac62464f162dbe6bab8d516c653aa22b191dc7e95b40ba3269c7cd20e5fdf55b"
+   "size": 30484,
+   "sha256": "ab36b0e11b524a246ff24536523a916a9e3e31038151c8117ea7a0803e14e1fe"
   },
   {
    "name": "hats.virus_12.png",
    "res": "UnknownsCollection.Resources.hats.virus_12.png",
-   "size": 29133,
-   "sha256": "de4a06bb37cc31de39573a64d12e4b82fabf995da7c2fe3c303f8cc83fdacecd"
+   "size": 30236,
+   "sha256": "186e38f414fc2d9c7b0ad4ea4ee710b0446a37e12f1e359f038335993ca55e6f"
   },
   {
    "name": "hats.virus_13.png",
    "res": "UnknownsCollection.Resources.hats.virus_13.png",
-   "size": 28108,
-   "sha256": "4263c90c226b4a2f56c2fd53b9361ef7c27af6fe0404b3613cc36962f159221a"
+   "size": 29816,
+   "sha256": "5dce8a3aaf9b167d49fc394a526ed77815e2e2a7de82f9aaee027795ddec5737"
   },
   {
    "name": "hats.virus_14.png",
    "res": "UnknownsCollection.Resources.hats.virus_14.png",
-   "size": 28261,
-   "sha256": "f7336d790aceddf7d63f4d79378c8a2ec8e88a036cb00def36ec67289ff789ee"
+   "size": 29893,
+   "sha256": "ceadbcd1bfa670add5d75be5575d06c0e76b3a1914ac4c3643290bea3d0e5443"
   },
   {
    "name": "hats.virus_15.png",
    "res": "UnknownsCollection.Resources.hats.virus_15.png",
-   "size": 28101,
-   "sha256": "2ac8c06374270077f40926423da01a852461fb66a1f09e6b9ce86b84efad52a2"
+   "size": 29723,
+   "sha256": "3a4a0fe14eee96e647da4c4c5f15c1e61f35a764602b2716970cdebdcffb8b3b"
   },
   {
    "name": "hats.virus_16.png",
    "res": "UnknownsCollection.Resources.hats.virus_16.png",
-   "size": 27510,
-   "sha256": "5b02285f11f35260659e08b0ea89f81694b78481e7238d4482e130e602b19cac"
+   "size": 29344,
+   "sha256": "b11b85918d85f3b1b681420c81cfce934de06ccedd707b817d4704e115ade80d"
   },
   {
    "name": "hats.virus_2.png",
    "res": "UnknownsCollection.Resources.hats.virus_2.png",
-   "size": 28181,
-   "sha256": "312e7f1d82466f24ec1f5d2afff9569121307f2331ff3912d105631b83b53de6"
+   "size": 29800,
+   "sha256": "514a8cdc8a74f9e084b1617ae20dcacf40150fcd49baa465244776f519c9e3b7"
   },
   {
    "name": "hats.virus_3.png",
    "res": "UnknownsCollection.Resources.hats.virus_3.png",
-   "size": 28726,
-   "sha256": "88459ebbf6b1a8d99f7be692a754a2337d544eccd2e51511721979e52e8cb52d"
+   "size": 30292,
+   "sha256": "827baf953a463a055257a77a88cc55fc097244e4410d7deb4ef7d1489824a9d6"
   },
   {
    "name": "hats.virus_4.png",
    "res": "UnknownsCollection.Resources.hats.virus_4.png",
-   "size": 28180,
-   "sha256": "2a7e783dc0f971d04a9e251be8402a3dc2cf5a33b76cb3ac87ea3445377e6bdc"
+   "size": 29664,
+   "sha256": "b4f629b264b55d52e5e8f289985723c74b179824139770deb3281e4368cca999"
   },
   {
    "name": "hats.virus_5.png",
    "res": "UnknownsCollection.Resources.hats.virus_5.png",
-   "size": 27511,
-   "sha256": "bd54f7579949175d486f2d249b1cec7d36ee29db55d4b8c845ddd04d521dbb0b"
+   "size": 28446,
+   "sha256": "54fefae3d2d52bbf6b3fcf9f4c2b5dd944a1c18b60d9413f8ed82a224cd88a1d"
   },
   {
    "name": "hats.virus_6.png",
    "res": "UnknownsCollection.Resources.hats.virus_6.png",
-   "size": 28837,
-   "sha256": "54a03513e732ace5d5f5c2aed622270177e7a8735154be42fc0618d6a2ab53ce"
+   "size": 30073,
+   "sha256": "8be2cde398026ad9ead1bbf1e37bc076d822f768299947f660556dec4537ad7d"
   },
   {
    "name": "hats.virus_7.png",
    "res": "UnknownsCollection.Resources.hats.virus_7.png",
-   "size": 27836,
-   "sha256": "e52678d1b4d2a13cf3246e2b730c72f41e558a0704b65d4f6fca063374c7916b"
+   "size": 29612,
+   "sha256": "e57deadc1b14e7d134f272ecf2e319b8cd38421ce80404f755032240bc9bafb7"
   },
   {
    "name": "hats.virus_8.png",
    "res": "UnknownsCollection.Resources.hats.virus_8.png",
-   "size": 28118,
-   "sha256": "7763eaf49e5f14f8529f85c8a38e95ef203ccc693e1c499c6bfadb154f021b5e"
+   "size": 29598,
+   "sha256": "449e1dcc2e4264fb64e38f3080589ed8aa07fac92d590c2007f51ab5fbcc7df1"
   },
   {
    "name": "hats.virus_9.png",
    "res": "UnknownsCollection.Resources.hats.virus_9.png",
-   "size": 28349,
-   "sha256": "e8e59d11ac74bf726b62a398b923efdb02ede13799e341f8d223a96f2df3ed21"
+   "size": 30071,
+   "sha256": "7f38ee6d676c28868de49553980a1dfa9db05980c8b9f08705d9d3fca680f89c"
   },
   {
    "name": "hats.virus_walk_1.png",
    "res": "UnknownsCollection.Resources.hats.virus_walk_1.png",
-   "size": 22144,
-   "sha256": "e20ed5e5164815bf51811514e3d7fece9a8890c17671f6a4aafa86d42808504c"
+   "size": 23217,
+   "sha256": "15e8cd9fa209dd8781ef19a41e95c225001b7c513dcfc9e2ae2bba94796e48f6"
   },
   {
    "name": "hats.virus_walk_10.png",
    "res": "UnknownsCollection.Resources.hats.virus_walk_10.png",
-   "size": 22155,
-   "sha256": "4870f1c6d96767c7d99f6ae7c5a29a74838daf3fde145cb39b72e4883ef9988c"
+   "size": 22926,
+   "sha256": "1a7a8a3ea57026ee484ae281de4f9f4a23f24b5b9e2f4368d74c8e3236f1a26c"
   },
   {
    "name": "hats.virus_walk_11.png",
    "res": "UnknownsCollection.Resources.hats.virus_walk_11.png",
-   "size": 22573,
-   "sha256": "c631f5e53515bb93a0f56a6707828659e7f04e6e956b5c3f38ba879fc742c165"
+   "size": 23482,
+   "sha256": "45f176b4fce82e0afd1a9d269c0566b9c071061760c3b60bca41f79b0c864149"
   },
   {
    "name": "hats.virus_walk_12.png",
    "res": "UnknownsCollection.Resources.hats.virus_walk_12.png",
-   "size": 21829,
-   "sha256": "281ad86943923ff1ac3c4e6ccf1a63e303143a5c0a5689d05e074254d038295d"
+   "size": 23112,
+   "sha256": "d56d254433e276aa65f3570d1ef4b8649a8a051c847cde60d1034e52daac8a23"
   },
   {
    "name": "hats.virus_walk_2.png",
    "res": "UnknownsCollection.Resources.hats.virus_walk_2.png",
-   "size": 22057,
-   "sha256": "ac729efa2f20322d20c942f694898016951decc69870d821bd673835bd13137f"
+   "size": 23470,
+   "sha256": "3a9560b01bae68b695d5f916da58f790dc004d3f392eeae7dc6afcc850a4728c"
   },
   {
    "name": "hats.virus_walk_3.png",
    "res": "UnknownsCollection.Resources.hats.virus_walk_3.png",
-   "size": 21746,
-   "sha256": "3323a87d96f5c299efb974885501725380ec5090dbe86e7872bccda3185a79d1"
+   "size": 22583,
+   "sha256": "0305204e3088a01d150cbcbcfeaaac760e4fd8af264641722c3f0ffe45b6bc1a"
   },
   {
    "name": "hats.virus_walk_4.png",
    "res": "UnknownsCollection.Resources.hats.virus_walk_4.png",
-   "size": 21521,
-   "sha256": "b4e11a7dec45f8849a90c434ae72f92205b537b2cf6af386a0832816c0580e17"
+   "size": 22328,
+   "sha256": "fee5e8e9036d237feb7376144e82da0b56bdfee9d9932a693ea478da48477f5e"
   },
   {
    "name": "hats.virus_walk_5.png",
    "res": "UnknownsCollection.Resources.hats.virus_walk_5.png",
-   "size": 22751,
-   "sha256": "c6ed843bff3985f5d70163b6a9d4df2bcbc156cfcdebb84a5a71e681591a33c1"
+   "size": 23753,
+   "sha256": "2c326d7dd930bdfe70efcf57c37e13da77b100537b9981bdfe5a1f18691cc539"
   },
   {
    "name": "hats.virus_walk_6.png",
    "res": "UnknownsCollection.Resources.hats.virus_walk_6.png",
-   "size": 22423,
-   "sha256": "c468c96b5f9f9dcd0651446a81995a43559720de9333a07e0d69604cd59bbb7b"
+   "size": 23614,
+   "sha256": "7425354b21f5897b89ecfa378859d874d937968dd54cd8a4d21a15c983d2d3c4"
   },
   {
    "name": "hats.virus_walk_7.png",
    "res": "UnknownsCollection.Resources.hats.virus_walk_7.png",
-   "size": 22083,
-   "sha256": "d31a94b384414b60fd19e8c9e1db937ca1ba06245d43e721ab1c994603a0a787"
+   "size": 23016,
+   "sha256": "8834105b7c85a07db3fdcd846cdf31a16fda73973d5dd5226f3ab446e955d393"
   },
   {
    "name": "hats.virus_walk_8.png",
    "res": "UnknownsCollection.Resources.hats.virus_walk_8.png",
-   "size": 21405,
-   "sha256": "814611697639db37deccdfb1b4dceda8ae343448752a007ea4393fd7045f6bea"
+   "size": 22447,
+   "sha256": "79a8a5569128f461175def50349eb95d139ef9cedd9b303f85038a29acd560ff"
   },
   {
    "name": "hats.virus_walk_9.png",
    "res": "UnknownsCollection.Resources.hats.virus_walk_9.png",
-   "size": 22623,
-   "sha256": "8a2dffe64edfe4aad4150c20792e61afe3eb98d1127e9122df3e3ed9bc47b93a"
+   "size": 23797,
+   "sha256": "88ce6e752f97feb023e9d93d24dc44e06c9e1e8ffbe666013a7d2a363a1a75fb"
   },
   {
    "name": "hats.werbetafel_1.png",
    "res": "UnknownsCollection.Resources.hats.werbetafel_1.png",
-   "size": 24105,
-   "sha256": "de5780a88276302b4ddd6a5d3db6238b2b399b98adfe918a10396c3ca336ebad"
+   "size": 22899,
+   "sha256": "aa6d920284ab3a5a1954dc7a256efd835f0be31ecaae0e2cb217f82a3854af77"
   },
   {
    "name": "hats.werbetafel_10.png",
    "res": "UnknownsCollection.Resources.hats.werbetafel_10.png",
-   "size": 23873,
-   "sha256": "b6f44948f3753a694c1cae7f358d5a69f8ac6d5effc6e7cadb75ef442cb0ad27"
+   "size": 22816,
+   "sha256": "1e537822a9b667469937034c549ccf9f590f5871addbb7b28f620d2a6ecf9ffa"
   },
   {
    "name": "hats.werbetafel_11.png",
    "res": "UnknownsCollection.Resources.hats.werbetafel_11.png",
-   "size": 23610,
-   "sha256": "3562afddf0ab443e3e5161bc07f8a73d60ece870a5d4ac62c64ee885dfbccc34"
+   "size": 22739,
+   "sha256": "a7077e9a01ab1db416ac0f7e7471749023e70d138e0676ad28a0b1ee0a93c6bb"
   },
   {
    "name": "hats.werbetafel_12.png",
    "res": "UnknownsCollection.Resources.hats.werbetafel_12.png",
-   "size": 23898,
-   "sha256": "d0790f2912ea5ac9ca690686dd06dcac6d361f3a1663d26f5a7f2af085e054c9"
+   "size": 22804,
+   "sha256": "212bbc1b672aa1ddc1936c27f309395750646dbb5a3df640846112a5294e98d4"
   },
   {
    "name": "hats.werbetafel_13.png",
    "res": "UnknownsCollection.Resources.hats.werbetafel_13.png",
-   "size": 23684,
-   "sha256": "bb143de1fafd390f93bd5333731e0f60fcabf86e54d7da080da0a33d0a9ec381"
+   "size": 23060,
+   "sha256": "19fedff666c048d9c49252e8ac49621e169ac2e6b6d398540ed85827f4b0781c"
   },
   {
    "name": "hats.werbetafel_14.png",
    "res": "UnknownsCollection.Resources.hats.werbetafel_14.png",
-   "size": 23698,
-   "sha256": "ec96785290aebab53bbbf67d463ae36113dd995ea79c0cb6ad9db6d341ca7ccd"
+   "size": 23046,
+   "sha256": "7def5335ac9a0c3e86a1f57f0dde01d84469543c633d32640c13195239de5496"
   },
   {
    "name": "hats.werbetafel_15.png",
    "res": "UnknownsCollection.Resources.hats.werbetafel_15.png",
-   "size": 24017,
-   "sha256": "a6d91282a5854bc3a22d242c4ab7ba149748982b3abcd59b90705ca80bcc7c25"
+   "size": 22858,
+   "sha256": "2cde92573df940801d33fd74de7b93f69788aff9d2e3a924a9f53275550a17df"
   },
   {
    "name": "hats.werbetafel_16.png",
    "res": "UnknownsCollection.Resources.hats.werbetafel_16.png",
-   "size": 23860,
-   "sha256": "8c866318f0018577c922a26949958b85aaceddeabeb706968c1da345fe224466"
+   "size": 23171,
+   "sha256": "3fa6cea6c23f5fa208396dcdd71369415b91df99e380315c7486652cb07e6af3"
   },
   {
    "name": "hats.werbetafel_2.png",
    "res": "UnknownsCollection.Resources.hats.werbetafel_2.png",
-   "size": 24032,
-   "sha256": "40ef7f4042a14c8695215389f29e285e9fa9693cf445168bd5adb73044f2c573"
+   "size": 22905,
+   "sha256": "c64a615bba39831a13e47a024ffa71e02e134c595aefd5dd55a16b60eadbff91"
   },
   {
    "name": "hats.werbetafel_3.png",
    "res": "UnknownsCollection.Resources.hats.werbetafel_3.png",
-   "size": 24347,
-   "sha256": "939c7ccbc09df4186a682e75e5aabe05cf2a0355c69c8d2e861216771f4ac7c5"
+   "size": 23034,
+   "sha256": "1902a7f9d48ee8a55abec69ee8b5e78d72efe6fb33a366393cca70311ce9ba4f"
   },
   {
    "name": "hats.werbetafel_4.png",
    "res": "UnknownsCollection.Resources.hats.werbetafel_4.png",
-   "size": 24007,
-   "sha256": "28fefc4f9f987754f04def1ff6f51205d7c6b1dd04d9001770f049d1dfabb22f"
+   "size": 23007,
+   "sha256": "8e4d5f52651c3816656701b2472c0012a68eb83f2e49fd415c957b7cf484279d"
   },
   {
    "name": "hats.werbetafel_5.png",
    "res": "UnknownsCollection.Resources.hats.werbetafel_5.png",
-   "size": 24031,
-   "sha256": "97af92ff8622fd9fe76611409d3165f9af54d4aaa6fe2a6793d53e69a53fa297"
+   "size": 22891,
+   "sha256": "9624bd42112b9eec07672d96eba781b6c27742a167c9038b99a8c5c3af73dfbe"
   },
   {
    "name": "hats.werbetafel_6.png",
    "res": "UnknownsCollection.Resources.hats.werbetafel_6.png",
-   "size": 23774,
-   "sha256": "b52c1d463a910f82462e8452b17da128b4e6cfc5d7200023ad5031fe189d7ea9"
+   "size": 22884,
+   "sha256": "1d31464ae391b56d3215a31a95e1b638c67261608c3f88dd6b04f76015182f13"
   },
   {
    "name": "hats.werbetafel_7.png",
    "res": "UnknownsCollection.Resources.hats.werbetafel_7.png",
-   "size": 24280,
-   "sha256": "7c84a81b06083e9825f49a9ba242ade5afadeeace9caf12dea6ca6cfdbfd1d89"
+   "size": 23238,
+   "sha256": "f3ec58e23372e3f41f22b80b39c47ccb037e68f501ed3c68fa38cfff1430b131"
   },
   {
    "name": "hats.werbetafel_8.png",
    "res": "UnknownsCollection.Resources.hats.werbetafel_8.png",
-   "size": 24036,
-   "sha256": "e2fd33a6939f33f89c6c077dc6842d42904849a6a1d4a2b1e3147d7218af379d"
+   "size": 23201,
+   "sha256": "1202a85b09f5a41df5ce251d4ee2db2455d8008e207efe1ce890f0468cc51050"
   },
   {
    "name": "hats.werbetafel_9.png",
    "res": "UnknownsCollection.Resources.hats.werbetafel_9.png",
-   "size": 24105,
-   "sha256": "de5780a88276302b4ddd6a5d3db6238b2b399b98adfe918a10396c3ca336ebad"
+   "size": 22899,
+   "sha256": "aa6d920284ab3a5a1954dc7a256efd835f0be31ecaae0e2cb217f82a3854af77"
   },
   {
    "name": "hats.werbetafel_climb.png",
    "res": "UnknownsCollection.Resources.hats.werbetafel_climb.png",
-   "size": 10244,
-   "sha256": "a6dc4b72b0801b1e750b0f6a70c0c2c0a5f0fa88ace043bcff2f791301f6893d"
+   "size": 11667,
+   "sha256": "7e84159b75c95c4d97d9907f31a08f13b6b74a2408871ebc1dfabab6814fd4e9"
   },
   {
    "name": "hats.werewolf_1.png",
    "res": "UnknownsCollection.Resources.hats.werewolf_1.png",
-   "size": 50936,
-   "sha256": "47b0dcef87a5ecdec5770998b0693d599ee226b7b83531eb1fe30906ac5a8115"
+   "size": 69507,
+   "sha256": "9361920c2f99460133152f781547ec96637207e74c87d3555cbe5188b8e4cded"
   },
   {
    "name": "hats.werewolf_10.png",
    "res": "UnknownsCollection.Resources.hats.werewolf_10.png",
-   "size": 41802,
-   "sha256": "13e41f11be39bfc0464c2b96abb0c38a15e96a474e06538a157bc251ffb626f6"
+   "size": 69751,
+   "sha256": "64b354987c659bf16958974d51cff961e0dbef2535dcd58a718a698a387bf36a"
   },
   {
    "name": "hats.werewolf_11.png",
    "res": "UnknownsCollection.Resources.hats.werewolf_11.png",
-   "size": 42432,
-   "sha256": "ade216962893c167d93aa417975305c1e83cf1ea3471e23c29a8acf0baf4893a"
+   "size": 69891,
+   "sha256": "c6c2bd12fa5d3cc7da17e502e653f79e691f309244cb62ecd058dae79a7a3e4e"
   },
   {
    "name": "hats.werewolf_12.png",
    "res": "UnknownsCollection.Resources.hats.werewolf_12.png",
-   "size": 42178,
-   "sha256": "588aa242257ca494975e3ca4ca09f7e2477f5466ff0aef319dc2a214bb3ff2fb"
+   "size": 70089,
+   "sha256": "651d494c981a7ced42afbde7790ef3a2f808d5959e89a8bac2a92989426c8c55"
   },
   {
    "name": "hats.werewolf_13.png",
    "res": "UnknownsCollection.Resources.hats.werewolf_13.png",
-   "size": 50331,
-   "sha256": "b5862c1e7200612f16545e83725636a7003fef82921aea387461b89c24e3001e"
+   "size": 69533,
+   "sha256": "032b6c19450c4a32e4e7221957a6ef1cac6fc97396f2d31b6771aaecbd5a4d7c"
   },
   {
    "name": "hats.werewolf_14.png",
    "res": "UnknownsCollection.Resources.hats.werewolf_14.png",
-   "size": 50505,
-   "sha256": "2f48f862d38e90570de38af22a7b05c546555b555dcc9fb370a3542045514d82"
+   "size": 68954,
+   "sha256": "032ab47c30ac8cd9fd9fbff23212c1e8a4b4dad07125e4e8d4c7e3977129b0df"
   },
   {
    "name": "hats.werewolf_15.png",
    "res": "UnknownsCollection.Resources.hats.werewolf_15.png",
-   "size": 43317,
-   "sha256": "d31bb4459fd5072356f3d47a4b63014ba289448b05a2e0796a22be913ae4e094"
+   "size": 69080,
+   "sha256": "c803a35e5b13a150be806105b3aef6789219f20dd6f253a5b3b8841cfb3f62e5"
   },
   {
    "name": "hats.werewolf_16.png",
    "res": "UnknownsCollection.Resources.hats.werewolf_16.png",
-   "size": 42290,
-   "sha256": "1e35555d97bd690ad49db6bb9f10e9981ccb147df3876569eab02b00fc370ec0"
+   "size": 69201,
+   "sha256": "6d03e7ceec9f9f9950541dc108ee7e61fbf25ef9e1d1ec3e5173092a2e25267a"
   },
   {
    "name": "hats.werewolf_2.png",
    "res": "UnknownsCollection.Resources.hats.werewolf_2.png",
-   "size": 41946,
-   "sha256": "db095896a04697c7ed0fbbb99b69b3b35a7455c324c9617d1fa95922aab42a66"
+   "size": 69737,
+   "sha256": "9e6fbbe07987c18ac1b9a1b1b0be5c6c1f6f971db5232dc4c8a8fe79b513b854"
   },
   {
    "name": "hats.werewolf_3.png",
    "res": "UnknownsCollection.Resources.hats.werewolf_3.png",
-   "size": 50089,
-   "sha256": "403361d38a93c127c6a6f11162262da302e1b220370ede8b81811cc3b4e8cffe"
+   "size": 71126,
+   "sha256": "28304a9036a250218db28ec186905b41767ebde0c34f75df1bf403be598f760f"
   },
   {
    "name": "hats.werewolf_4.png",
    "res": "UnknownsCollection.Resources.hats.werewolf_4.png",
-   "size": 49991,
-   "sha256": "577d41160597bec4251ecc512e070ee9d1f338c94132909b5f096e4cdfb46f3d"
+   "size": 69627,
+   "sha256": "1cc925d5ab797f01cb952e84c843e0ef15cd39be818bda5b3937a236aca3cd79"
   },
   {
    "name": "hats.werewolf_5.png",
    "res": "UnknownsCollection.Resources.hats.werewolf_5.png",
-   "size": 43346,
-   "sha256": "9edb3ade6e7cd7e85eb683347c4db04908803724396afa53454f55ee0773be07"
+   "size": 69623,
+   "sha256": "050ec9b0475c33c3736dea25d781df590591271ea2b352846323eb45a927bbc6"
   },
   {
    "name": "hats.werewolf_6.png",
    "res": "UnknownsCollection.Resources.hats.werewolf_6.png",
-   "size": 43160,
-   "sha256": "87d5810cf14d23a073f5d491410a7a6532752cfc5f7401489ceb42700b7ade58"
+   "size": 69011,
+   "sha256": "5a46e479b0745b7a1cd6c995ef3f97a934fd5a3e88292ef68e1e139bfde4ef12"
   },
   {
    "name": "hats.werewolf_7.png",
    "res": "UnknownsCollection.Resources.hats.werewolf_7.png",
-   "size": 49875,
-   "sha256": "e93e6dd84213ee01a65eb30aca78296cb578ca5f45feda1ac80b0dc09dd71e18"
+   "size": 67786,
+   "sha256": "3b20ebc62a3628a12f94a336c4ad233d2d3b99631ae45d01fbdd35dc43e44556"
   },
   {
    "name": "hats.werewolf_8.png",
    "res": "UnknownsCollection.Resources.hats.werewolf_8.png",
-   "size": 43189,
-   "sha256": "62eef5936278062a7c7d5be232fb84fee0df245f1483feee8f52d034b8cc6c85"
+   "size": 69298,
+   "sha256": "1f8ef24c8425932cdc805e457569f7e301920abe987f94f1df7de0c19ea89627"
   },
   {
    "name": "hats.werewolf_9.png",
    "res": "UnknownsCollection.Resources.hats.werewolf_9.png",
-   "size": 43542,
-   "sha256": "a2b289685678c1b3779a9148ae62d9d5e0b01d42eb2efc1b3a829f3d93d4a417"
+   "size": 69200,
+   "sha256": "073e8650cf0b7ba0dd7dc3019847dd82de7718fc32bcb2001e3cb7083eacc23c"
   },
   {
    "name": "hats.werewolf_back.png",
@@ -3136,80 +3136,80 @@
   {
    "name": "hats.werewolf_climb.png",
    "res": "UnknownsCollection.Resources.hats.werewolf_climb.png",
-   "size": 40651,
-   "sha256": "b8555e11c13b477faab9defe1a0b2e57e171ca12ade6f647657fbfd71e4009c6"
+   "size": 204347,
+   "sha256": "aa04c00fc5c1cafaa5f7d9639b382f9b763aa0a389e98c01645d15930c22f510"
   },
   {
    "name": "hats.werewolf_walk_1.png",
    "res": "UnknownsCollection.Resources.hats.werewolf_walk_1.png",
-   "size": 49290,
-   "sha256": "6b075ae4c5ccf83b662af011e3b424d7f704e512e8033b27fbab561705d278f6"
+   "size": 66280,
+   "sha256": "4562c24c64b3d1ec114be8484fdc0aedd2ceccadb7ddf5268a0d5b454169ebe9"
   },
   {
    "name": "hats.werewolf_walk_10.png",
    "res": "UnknownsCollection.Resources.hats.werewolf_walk_10.png",
-   "size": 49787,
-   "sha256": "82ec0e824e1cdacb73721334ef04947bfe39386f27d8637106f337e0b1eafefb"
+   "size": 66135,
+   "sha256": "04b64e84de9323db67918a28b1fefdc554e11926962f6c9e425f18aae4e58144"
   },
   {
    "name": "hats.werewolf_walk_11.png",
    "res": "UnknownsCollection.Resources.hats.werewolf_walk_11.png",
-   "size": 50908,
-   "sha256": "d9d8db93ba1e8eefb9c0a2326ee94f6b6eaf0539f674ea3cd7644dd12c95e157"
+   "size": 68060,
+   "sha256": "03fbc2b82530d7fbd2213d2098982eff240148a7a39563a42c081104660e6625"
   },
   {
    "name": "hats.werewolf_walk_12.png",
    "res": "UnknownsCollection.Resources.hats.werewolf_walk_12.png",
-   "size": 41698,
-   "sha256": "d8f47c6eb809a38762945c20ec12ff28d59c11dd4297e73e69cbc5d3953d6372"
+   "size": 68652,
+   "sha256": "3662c3c2b09968f2a7f478bd4fb2eae73ab6338b158920f3637f1cbad601a6a7"
   },
   {
    "name": "hats.werewolf_walk_2.png",
    "res": "UnknownsCollection.Resources.hats.werewolf_walk_2.png",
-   "size": 42393,
-   "sha256": "927c6c9884167e01dc765adc879985dbc21051af6d7ac42638a3d600d845c4fc"
+   "size": 68360,
+   "sha256": "d26eb57f4fbef29b496b87b20f605b310d192d8bd67241f6f3dfedaaf7411fa7"
   },
   {
    "name": "hats.werewolf_walk_3.png",
    "res": "UnknownsCollection.Resources.hats.werewolf_walk_3.png",
-   "size": 42533,
-   "sha256": "2d5ce95a1bc51c3c7f1ccb7f5b1634afa2b22ca043dc11211374f9154cce56f6"
+   "size": 65690,
+   "sha256": "4a1b8481fa467cb9f8fa506b95f81324a720f100fa64c62485f63765d10e1420"
   },
   {
    "name": "hats.werewolf_walk_4.png",
    "res": "UnknownsCollection.Resources.hats.werewolf_walk_4.png",
-   "size": 43254,
-   "sha256": "218f7de532ec9f28ca1ee9074b79746b87e5e4103a4dfd16ed2fb34f521528d0"
+   "size": 65547,
+   "sha256": "1db786f5b8d34cf78074139001e9da447a72a7f2d43cd1fd6b7a0201115c2884"
   },
   {
    "name": "hats.werewolf_walk_5.png",
    "res": "UnknownsCollection.Resources.hats.werewolf_walk_5.png",
-   "size": 43177,
-   "sha256": "4d7db64d97c830812460cd59c91501ff886799cfe554c30f1a14d4ec91e92f6b"
+   "size": 67363,
+   "sha256": "03b5f02f7c13c505803df7d26bcb24141398ee1d85f5c862ffb197b0563fc8fd"
   },
   {
    "name": "hats.werewolf_walk_6.png",
    "res": "UnknownsCollection.Resources.hats.werewolf_walk_6.png",
-   "size": 42647,
-   "sha256": "7bb1719f0d564b0e9a5e93d66f36f0a782e39eda29159e4b983b99e969cb009f"
+   "size": 69024,
+   "sha256": "11f28161018183f2e3f760be82c611f3da2e7e2351abdb3bf68cbaafcca4c18d"
   },
   {
    "name": "hats.werewolf_walk_7.png",
    "res": "UnknownsCollection.Resources.hats.werewolf_walk_7.png",
-   "size": 49882,
-   "sha256": "c6eba4c70a6234b57e719a940bdbb5ce1364c3c9852bc9dfe50a642eb869b80b"
+   "size": 66934,
+   "sha256": "96bffa5aef06ad8ede2bbc20fc18ea4d0505232d151aecbf7d07bb9271f61e8f"
   },
   {
    "name": "hats.werewolf_walk_8.png",
    "res": "UnknownsCollection.Resources.hats.werewolf_walk_8.png",
-   "size": 42674,
-   "sha256": "1d0ba0edb824b427954b1424273b924a1819a5437433560d0f3ac7ba68fc949e"
+   "size": 67006,
+   "sha256": "cecadfcf279ca7bbdfe0696efb90404cc600d225c952fc3667a2f8faeac7bd52"
   },
   {
    "name": "hats.werewolf_walk_9.png",
    "res": "UnknownsCollection.Resources.hats.werewolf_walk_9.png",
-   "size": 43300,
-   "sha256": "76dc27c46e759ebab5f6b0842bcc3a05007ebaaa144af2788848069cb9811f95"
+   "size": 66132,
+   "sha256": "fb61a56c86e95c8dd08e4c00c79be1de69f8e09b722556f4eee62e177af467c2"
   },
   {
    "name": "maniac_explosion.ogg",
