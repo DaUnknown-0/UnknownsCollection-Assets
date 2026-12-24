@@ -1,5 +1,5 @@
 {
- "tag": "v2",
+ "tag": "v3",
  "files": [
   {
    "name": "anim.collector_collect_f00.png",
@@ -292,98 +292,98 @@
   {
    "name": "anim.hunter_shoot_f00.png",
    "res": "UnknownsCollection.Resources.anim.hunter_shoot_f00.png",
-   "size": 4698,
-   "sha256": "4b0745092f330e831dae0865fdd5a056bdf6411ece346bb327b9ae8a0477d6da"
+   "size": 8284,
+   "sha256": "fbfbc217f0b5310e9c0bd9782eb871a461f1d071b58d4f03baa60c83712a38b6"
   },
   {
    "name": "anim.hunter_shoot_f01.png",
    "res": "UnknownsCollection.Resources.anim.hunter_shoot_f01.png",
-   "size": 4635,
-   "sha256": "704d71b69d4b5f65b4bcb62c241683d42befed6cc3aaf1c90226145c18e9ef67"
+   "size": 8407,
+   "sha256": "ec2f91e818244452fb01cf3e9eed6573f2b8375d83ce433fdb836a57baf4ece1"
   },
   {
    "name": "anim.hunter_shoot_f02.png",
    "res": "UnknownsCollection.Resources.anim.hunter_shoot_f02.png",
-   "size": 4739,
-   "sha256": "1556c3e99166ce4ed7168b94b73022713c82d65a2fa1c24dda2b9a94790f3250"
+   "size": 8415,
+   "sha256": "e23ff89fb4021ca08712d742eca3c83d3f066e9dde01e2bf227f1aa24a5d51cd"
   },
   {
    "name": "anim.hunter_shoot_f03.png",
    "res": "UnknownsCollection.Resources.anim.hunter_shoot_f03.png",
-   "size": 4799,
-   "sha256": "0af765e0d73d535327f8b1b61197ad48e767389442555c34317a26c215503477"
+   "size": 8472,
+   "sha256": "1797969cc92c55fc59df6e74806fa332c880b9800fa59ff436e3998a584a1f5b"
   },
   {
    "name": "anim.hunter_shoot_f04.png",
    "res": "UnknownsCollection.Resources.anim.hunter_shoot_f04.png",
-   "size": 4748,
-   "sha256": "d844917ce22025d4fe62771254159f95b7cd2f991eaddc8bfdab6b9a144352a2"
+   "size": 8231,
+   "sha256": "f84dcb401a56e1f02ee37780b66dd02df0596172d9f9393461d9ef02deb02fac"
   },
   {
    "name": "anim.hunter_shoot_f05.png",
    "res": "UnknownsCollection.Resources.anim.hunter_shoot_f05.png",
-   "size": 4666,
-   "sha256": "273473442646d0f5915afd96e5bf18b06729a3f28e6b66e392ebe8b59f33c063"
+   "size": 8145,
+   "sha256": "926b8dfcdabf63fc31ef807111f14287ee71175541dcb23240116df4ad2e168f"
   },
   {
    "name": "anim.hunter_shoot_f06.png",
    "res": "UnknownsCollection.Resources.anim.hunter_shoot_f06.png",
-   "size": 4738,
-   "sha256": "bc565d797029bf18038192d56c88bb32f970d82b402061797fb537e196809a06"
+   "size": 8302,
+   "sha256": "a95752846ca3f090405f821001aa7bd26308afb7606123bb4e768d81792af7b2"
   },
   {
    "name": "anim.hunter_shoot_f07.png",
    "res": "UnknownsCollection.Resources.anim.hunter_shoot_f07.png",
-   "size": 4710,
-   "sha256": "a4ae8d7ae00456ed415d9ef89e56b48acff3439f4d9ec353863b8a5113cdb2ef"
+   "size": 8047,
+   "sha256": "ddf8c113a9151cca2b2d99fa82e48ae3ca526363542d432d2f098556f52d3bb1"
   },
   {
    "name": "anim.hunter_shoot_f08.png",
    "res": "UnknownsCollection.Resources.anim.hunter_shoot_f08.png",
-   "size": 4646,
-   "sha256": "6a1b4b636b2b0c489ca04f390d4f29b3065afd2887878743b70fd33a903e2dae"
+   "size": 8061,
+   "sha256": "95033f8b00b2c3e852143b454662c91b72c7b6d438fdde746b322f54c46d6cf7"
   },
   {
    "name": "anim.hunter_shoot_f09.png",
    "res": "UnknownsCollection.Resources.anim.hunter_shoot_f09.png",
-   "size": 4641,
-   "sha256": "090c82b474b27f92f985f1bcc26797c60cb87af1927c934df5707f0371e3e6ca"
+   "size": 8045,
+   "sha256": "805570b0d466c7f67b7d9a7cd6bc0c13290f082a5828e1024fe90500830a9d9a"
   },
   {
    "name": "anim.hunter_shoot_f10.png",
    "res": "UnknownsCollection.Resources.anim.hunter_shoot_f10.png",
-   "size": 4561,
-   "sha256": "d817e1576a33980dcb0da4e6dbf1c0e5b44cab310baf02e33bbc4d6f666e1229"
+   "size": 8107,
+   "sha256": "f23340db1135a69fcc37efa3b5e10dc8b40437ca5b4aedb59539ce19072347d0"
   },
   {
    "name": "anim.hunter_shoot_f11.png",
    "res": "UnknownsCollection.Resources.anim.hunter_shoot_f11.png",
-   "size": 4386,
-   "sha256": "485f456853f9ec91c04eddd139258f4c1fa86d1504e88e129753b923feb771ff"
+   "size": 8382,
+   "sha256": "03a2baf1b1d417d66b079d44b46e0b1a4e811fc5a0d24fb42cc0fa4fbd9eb403"
   },
   {
    "name": "anim.hunter_shoot_f12.png",
    "res": "UnknownsCollection.Resources.anim.hunter_shoot_f12.png",
-   "size": 4432,
-   "sha256": "df35350ad2f08d19cc7ed30d9aab5fd24a7225368a9bbc3970084c7fd1d7e03e"
+   "size": 8580,
+   "sha256": "d058e3d5eb72a94f43e2354dd63cd6486785f28adcdf150bef57b55809e70eab"
   },
   {
    "name": "anim.hunter_shoot_f13.png",
    "res": "UnknownsCollection.Resources.anim.hunter_shoot_f13.png",
-   "size": 4496,
-   "sha256": "85929e8af55700be172de8624f4884bc5a7b41d2b056a8ef5fd31e5d12e6544a"
+   "size": 8833,
+   "sha256": "3b5322906bb87a812dc95e15bb4f2d6f70794381ee21d195eeff0e271b5a2c6c"
   },
   {
    "name": "anim.hunter_shoot_f14.png",
    "res": "UnknownsCollection.Resources.anim.hunter_shoot_f14.png",
-   "size": 4587,
-   "sha256": "6bff0498bee7be69fa714f3859289a6f1d75318c7ffa9258f601bf844c556a88"
+   "size": 8906,
+   "sha256": "9803037db9c62c6cad12b36297a9b383fc44b05082e3eb2c36e10d532ae3ccd0"
   },
   {
    "name": "anim.hunter_shoot_f15.png",
    "res": "UnknownsCollection.Resources.anim.hunter_shoot_f15.png",
-   "size": 4598,
-   "sha256": "f392df7cc9578aea2c88d4b3f9f0c36901c4538fedd18c72df748f74a919862f"
+   "size": 8420,
+   "sha256": "a34d7e84ad41cebb428132dccc1c8010674f4aaad73d0a2ddf9131429887f471"
   },
   {
    "name": "anim.illusionist_playback_f00.png",
@@ -868,98 +868,98 @@
   {
    "name": "anim.pelican_swallow_f00.png",
    "res": "UnknownsCollection.Resources.anim.pelican_swallow_f00.png",
-   "size": 6593,
-   "sha256": "a6a002c2d223a6e45c212f8383cc5936b75d87c3686a81afb45a9ac8d0314666"
+   "size": 10956,
+   "sha256": "fedf31c0ac5a8dd4a1cd551b6700c2c4e9415d7858388fe95f0eb16f647f734d"
   },
   {
    "name": "anim.pelican_swallow_f01.png",
    "res": "UnknownsCollection.Resources.anim.pelican_swallow_f01.png",
-   "size": 6419,
-   "sha256": "076d5c1d4665b994794c83f0e6f10b1f52d81d29ebfcf0170b48a01cb4505672"
+   "size": 11009,
+   "sha256": "7321134b7ebe66d70dd308af4d2ccaed4c4768f6652addab04b65e423009e59e"
   },
   {
    "name": "anim.pelican_swallow_f02.png",
    "res": "UnknownsCollection.Resources.anim.pelican_swallow_f02.png",
-   "size": 6491,
-   "sha256": "f4e49d116af0c5113f7324e136c700d9e4bdaac46f302246e6bc1e9f57955e5d"
+   "size": 11036,
+   "sha256": "37ef1ad95eb0c6a42c0dcd910aab719c605d7c78e02db8fa32e382b451c2a8c9"
   },
   {
    "name": "anim.pelican_swallow_f03.png",
    "res": "UnknownsCollection.Resources.anim.pelican_swallow_f03.png",
-   "size": 6493,
-   "sha256": "0858e8508ed987ffe84515b086e5eece0e857257ad305656c47371353a3d0c89"
+   "size": 11305,
+   "sha256": "c51ec7a8e4ed1bf3b1dd21e63e06def16390a567858b0421009d6752e134c5a9"
   },
   {
    "name": "anim.pelican_swallow_f04.png",
    "res": "UnknownsCollection.Resources.anim.pelican_swallow_f04.png",
-   "size": 6327,
-   "sha256": "6ec0fe33be8c2d7fdc1ad49fdb80b4af60b02e2cc6e9f701786a5d8924f0f72b"
+   "size": 11459,
+   "sha256": "96756eb8a2045b169906f5a30e9fe0e0bd92e40b02a56921067589ce0fd834f2"
   },
   {
    "name": "anim.pelican_swallow_f05.png",
    "res": "UnknownsCollection.Resources.anim.pelican_swallow_f05.png",
-   "size": 6440,
-   "sha256": "056b7aea79a367b80b697a59fe9b59b09ccc96202a852cd7bcfd0afa6842c1c0"
+   "size": 11309,
+   "sha256": "7b9a3fa13404d28a26f8dddf52a8c4a1a14fe3f13f2de2f615297fb2bd850a88"
   },
   {
    "name": "anim.pelican_swallow_f06.png",
    "res": "UnknownsCollection.Resources.anim.pelican_swallow_f06.png",
-   "size": 6539,
-   "sha256": "3ac89c8054ee47b6eacd5f26730b09a25b363a8adf552d0850880a78adf91b44"
+   "size": 11547,
+   "sha256": "7885ba61353cb5c3caa14dccf11b248f93e49c4b15b71a6aa1191d7b7a20b40b"
   },
   {
    "name": "anim.pelican_swallow_f07.png",
    "res": "UnknownsCollection.Resources.anim.pelican_swallow_f07.png",
-   "size": 6554,
-   "sha256": "eb1bec9ea816f633734d0e430e79a8e389bb0dff5196ad95ed82a2cd9a9908e9"
+   "size": 10582,
+   "sha256": "556cdb88a4c0adadaa2de5e3e7ed9bac448d362dabd6ab7ecb7f8ce121afc9e5"
   },
   {
    "name": "anim.pelican_swallow_f08.png",
    "res": "UnknownsCollection.Resources.anim.pelican_swallow_f08.png",
-   "size": 6608,
-   "sha256": "e50fed9c349a5dac19289a3b403a893aacae6dd9b1e87844464bd859cada46a4"
+   "size": 10547,
+   "sha256": "a48fb36d8c0bd1baddb0e15636cbd6a7c1ad46a59f0d251b8e11eff61d95c959"
   },
   {
    "name": "anim.pelican_swallow_f09.png",
    "res": "UnknownsCollection.Resources.anim.pelican_swallow_f09.png",
-   "size": 6637,
-   "sha256": "e000d52d8c66f7cb92626d73a96a9d4914002f80a5a4cc7aabc1e250939a5180"
+   "size": 10360,
+   "sha256": "b511f1390212eaa89ad7a7c6c82ffb268d1c0c66b88f4c4006f80e2bc73ff28e"
   },
   {
    "name": "anim.pelican_swallow_f10.png",
    "res": "UnknownsCollection.Resources.anim.pelican_swallow_f10.png",
-   "size": 6605,
-   "sha256": "ccb28ed3aa2643cf49d113c07b3755155f51cd43bca5a7f2b2e36ad73d38050c"
+   "size": 11053,
+   "sha256": "f06309b687f7e58fc15c2f34f4cdd17314dbb5d107b6c0063576d85e5bb062b5"
   },
   {
    "name": "anim.pelican_swallow_f11.png",
    "res": "UnknownsCollection.Resources.anim.pelican_swallow_f11.png",
-   "size": 6397,
-   "sha256": "97083a2418e83eb13ec846dd81bfde9e7237bd6152a77f00309c7b8409806ef0"
+   "size": 11850,
+   "sha256": "2a521a31b72372d907c68752298527893e64c3bc18528122d3ced44de9c23d39"
   },
   {
    "name": "anim.pelican_swallow_f12.png",
    "res": "UnknownsCollection.Resources.anim.pelican_swallow_f12.png",
-   "size": 6251,
-   "sha256": "0c726fe6125d515b76430188e3d1e8ab154461ad0ddb1463f4bfa5191bb7589a"
+   "size": 11213,
+   "sha256": "30eeff638180f6a42253120f5ce641f2342f173226d15b0932961256fb9fd235"
   },
   {
    "name": "anim.pelican_swallow_f13.png",
    "res": "UnknownsCollection.Resources.anim.pelican_swallow_f13.png",
-   "size": 6152,
-   "sha256": "372308e032e68a781e011861e7c64f5624652414c5d2593658f9e6650137aa4d"
+   "size": 11132,
+   "sha256": "d00cc617dcf3a5675d22d1d6476245882bf42191e15e636570361611edbfff17"
   },
   {
    "name": "anim.pelican_swallow_f14.png",
    "res": "UnknownsCollection.Resources.anim.pelican_swallow_f14.png",
-   "size": 6179,
-   "sha256": "2639234fbad81c3809c2b1af15b90daedc5e351059301d33067606eb6f4ac423"
+   "size": 11521,
+   "sha256": "1e3662f8927f31fa79300361dc1beca579d209df8dc221aa9a59239a70c7f69a"
   },
   {
    "name": "anim.pelican_swallow_f15.png",
    "res": "UnknownsCollection.Resources.anim.pelican_swallow_f15.png",
-   "size": 6171,
-   "sha256": "04ce2a256eabbaf4374aba1d05e7464a6028d3e3fa021400a1100be07fe58954"
+   "size": 10871,
+   "sha256": "667931d554a78eecc6f0042bf8072b64c08c5c951184feb490d2b571da463802"
   },
   {
    "name": "anim.poltergeist_door_f00.png",
@@ -2020,482 +2020,482 @@
   {
    "name": "anim.werewolf_death_f00.png",
    "res": "UnknownsCollection.Resources.anim.werewolf_death_f00.png",
-   "size": 8190,
-   "sha256": "5e05ed39b0fed618bc793452d8aa835d88f46f69d0aecaffa2d0be76abdc32a3"
+   "size": 51266,
+   "sha256": "6d03b4b85cc541d707d926369a4ead1e147b127bcc90cf01e9625c75f4d519ee"
   },
   {
    "name": "anim.werewolf_death_f01.png",
    "res": "UnknownsCollection.Resources.anim.werewolf_death_f01.png",
-   "size": 8190,
-   "sha256": "5e05ed39b0fed618bc793452d8aa835d88f46f69d0aecaffa2d0be76abdc32a3"
+   "size": 51215,
+   "sha256": "a1b79e9f4aca0dcb3d53a386524579ed302a4375f9ca238fd777df8768581689"
   },
   {
    "name": "anim.werewolf_death_f02.png",
    "res": "UnknownsCollection.Resources.anim.werewolf_death_f02.png",
-   "size": 8190,
-   "sha256": "5e05ed39b0fed618bc793452d8aa835d88f46f69d0aecaffa2d0be76abdc32a3"
+   "size": 51033,
+   "sha256": "12b92062157a2ac74a7bbc94c763bf29ff420a2da930a30f2b3c5cb6bf5b2547"
   },
   {
    "name": "anim.werewolf_death_f03.png",
    "res": "UnknownsCollection.Resources.anim.werewolf_death_f03.png",
-   "size": 10085,
-   "sha256": "e28e62cc2918bf2933f3ec7e74afd93f531a6bb9aa9aca7beb4a0e5061885745"
+   "size": 47360,
+   "sha256": "c1def1bd57682e83985e3d8074641da8d68ce599fc472cff7aa00b4940916730"
   },
   {
    "name": "anim.werewolf_death_f04.png",
    "res": "UnknownsCollection.Resources.anim.werewolf_death_f04.png",
-   "size": 10015,
-   "sha256": "31a18cafb1355fd2e067290bb7ff3a67de6a39b8e76be668a28cb9645e9debf8"
+   "size": 49829,
+   "sha256": "90bcf220e4f62af4caf9ba2bce60b75b806c4726fd2686916d641b9edfb8767c"
   },
   {
    "name": "anim.werewolf_death_f05.png",
    "res": "UnknownsCollection.Resources.anim.werewolf_death_f05.png",
-   "size": 9971,
-   "sha256": "44d2fb6b48a5425b6675cd5510ee574ab7519c5fbe3fa188e0f5d50cb8f31aa1"
+   "size": 50942,
+   "sha256": "646328e34d90ec47a34f4043758888e9948e379595ff06011e212e8e0daec5e7"
   },
   {
    "name": "anim.werewolf_death_f06.png",
    "res": "UnknownsCollection.Resources.anim.werewolf_death_f06.png",
-   "size": 9599,
-   "sha256": "ccb9fce4b8f87f0907ac5683f8e2716ab4e42e0d2492342d0845424eeed11cba"
+   "size": 51486,
+   "sha256": "87c23351807a094e7c49a1d639df3b4995c2a81c635ced18e9182d5a6c2959f1"
   },
   {
    "name": "anim.werewolf_death_f07.png",
    "res": "UnknownsCollection.Resources.anim.werewolf_death_f07.png",
-   "size": 9159,
-   "sha256": "ce558a4747ec3e00055c12878185c208491287f6bea3a19e643c5361a753bdd1"
+   "size": 51085,
+   "sha256": "ca38a2ca5f030d850113d971ddd220a92c5b56dabbee298b92aac420c3fe29fa"
   },
   {
    "name": "anim.werewolf_death_f08.png",
    "res": "UnknownsCollection.Resources.anim.werewolf_death_f08.png",
-   "size": 8299,
-   "sha256": "28e7bdc3614622b1785db358b2e40512d21ee508ca51985064c100c310df92a8"
+   "size": 50772,
+   "sha256": "58d5983850b4fe4cf0a76bb815071c60f11825e555f9f036b8dbf06dabcb5ee3"
   },
   {
    "name": "anim.werewolf_death_f09.png",
    "res": "UnknownsCollection.Resources.anim.werewolf_death_f09.png",
-   "size": 8088,
-   "sha256": "a101cafb9703921eddc945098112c94d74c8380769dbff60444939644e3fe677"
+   "size": 49777,
+   "sha256": "b068e2c7c5387df5b07969d68d58256c3c3d8a65700e3fd975f8980b6000c51a"
   },
   {
    "name": "anim.werewolf_death_f10.png",
    "res": "UnknownsCollection.Resources.anim.werewolf_death_f10.png",
-   "size": 8354,
-   "sha256": "9519b7e8876ad6e3140454bb9b08016f4ad573982d26f69d291e60d323537d11"
+   "size": 48841,
+   "sha256": "fdda0fea29ce12ce6abc16df73d8a6aa49f34934ffc59025fc725c35794c4326"
   },
   {
    "name": "anim.werewolf_death_f11.png",
    "res": "UnknownsCollection.Resources.anim.werewolf_death_f11.png",
-   "size": 7803,
-   "sha256": "f5d496b65857b6e867630350f7d49b38473d7e0306b3c8e01a689652bc9db784"
+   "size": 49318,
+   "sha256": "a3702aa6e86227c80b8c1f0cb242a669ec6a87b256f7227f7097098f29988d30"
   },
   {
    "name": "anim.werewolf_death_f12.png",
    "res": "UnknownsCollection.Resources.anim.werewolf_death_f12.png",
-   "size": 7677,
-   "sha256": "df4a7dc2e19ebd26aebe9523fba5b9de48505421a9c6cb5d400dffbc9408af77"
+   "size": 47852,
+   "sha256": "6b8c5939ff0231898686bc9e6987cf387784d82adfff48584a934952b6a48a8a"
   },
   {
    "name": "anim.werewolf_death_f13.png",
    "res": "UnknownsCollection.Resources.anim.werewolf_death_f13.png",
-   "size": 7309,
-   "sha256": "cb913cbc4bc04e8ffea7ab6642181613418fac5ac291444d3c4c279c568b962e"
+   "size": 48054,
+   "sha256": "9c36c44118e391ef6b95ddceaf27aab6e9d46cd22c392ade970a6315b5d36b52"
   },
   {
    "name": "anim.werewolf_death_f14.png",
    "res": "UnknownsCollection.Resources.anim.werewolf_death_f14.png",
-   "size": 6101,
-   "sha256": "7d97f638b382623c4b7782d0261a894124e14057bd5dc80820c30a01ab0b8fab"
+   "size": 47812,
+   "sha256": "6f3beea74202e5d4aa7cc020d99f5400b18265da98ec047e4c6e9853a1ad5d87"
   },
   {
    "name": "anim.werewolf_death_f15.png",
    "res": "UnknownsCollection.Resources.anim.werewolf_death_f15.png",
-   "size": 6450,
-   "sha256": "83d1d06d9d1c6af18efe7fd95686a66e99430c36a8de28ed8cbb2f3abe4f9441"
+   "size": 36385,
+   "sha256": "ce47c14c758f6aa2ef1449d64d3e2a28da3232e6093bbb7cf6a68629afc02c70"
   },
   {
    "name": "anim.werewolf_death_f16.png",
    "res": "UnknownsCollection.Resources.anim.werewolf_death_f16.png",
-   "size": 6180,
-   "sha256": "99b3900949d53752e8b7b833b484c21d2a5eb535b0b66177956471c10b06b85d"
+   "size": 39950,
+   "sha256": "f552f1e44cfe20d4dfedd3482f38822c86d0c44c3f0e6985dba99e4b8bb2a24c"
   },
   {
    "name": "anim.werewolf_death_f17.png",
    "res": "UnknownsCollection.Resources.anim.werewolf_death_f17.png",
-   "size": 5761,
-   "sha256": "6975377f4a86ff1d5ecda8dbc91ebccde7d132a1251365a1ba9be4f52ab57fba"
+   "size": 40444,
+   "sha256": "7e7c74cae45c06c51f6a4f63a793797c3b204acdb6761c074b5fc2fea74fb813"
   },
   {
    "name": "anim.werewolf_death_f18.png",
    "res": "UnknownsCollection.Resources.anim.werewolf_death_f18.png",
-   "size": 5912,
-   "sha256": "e1ede31e96d2fbcdfa3892b7467055869542895d67fe902b86ec0989bbbc23ac"
+   "size": 39992,
+   "sha256": "6392af4270ad6bd4055e259aefd367c464f8b437fcdb2ce52e82ead934540e54"
   },
   {
    "name": "anim.werewolf_death_f19.png",
    "res": "UnknownsCollection.Resources.anim.werewolf_death_f19.png",
-   "size": 5938,
-   "sha256": "f0e41443fbe1b1b1058f6c03967d5bd27f261bbbcd9eaa541fc81eb2db832837"
+   "size": 36496,
+   "sha256": "23248520e07b8841775d7e24566edb492fa95fd041ec8c9125346bd411d6dc0d"
   },
   {
    "name": "anim.werewolf_death_f20.png",
    "res": "UnknownsCollection.Resources.anim.werewolf_death_f20.png",
-   "size": 5870,
-   "sha256": "83f61d7597e65db898fd0499b8f06382cdaa38c85afcdc228be2e74881efc188"
+   "size": 36350,
+   "sha256": "eef3b7d73b445702052248f33dbd451cb61397e68ccf64d9f29fe8faa8d81528"
   },
   {
    "name": "anim.werewolf_death_f21.png",
    "res": "UnknownsCollection.Resources.anim.werewolf_death_f21.png",
-   "size": 5796,
-   "sha256": "bd1f4655c92a04f6152021aceb5a04e855006eed5a9e43ec7a6a3b281a6468d2"
+   "size": 36027,
+   "sha256": "bf05b9ead995ba255558162e58035a656a7245f074e73e6f180e59355a884573"
   },
   {
    "name": "anim.werewolf_death_f22.png",
    "res": "UnknownsCollection.Resources.anim.werewolf_death_f22.png",
-   "size": 5741,
-   "sha256": "24ba5426d45d6edd7a27c1028bec2ba53c6ea53a5583d078889bb66b4cb06fd2"
+   "size": 36027,
+   "sha256": "28fed4a6783de98843a5c618177e3b997bff6cb78c7254fad07851383a0bc3f9"
   },
   {
    "name": "anim.werewolf_death_f23.png",
    "res": "UnknownsCollection.Resources.anim.werewolf_death_f23.png",
-   "size": 5607,
-   "sha256": "ec0184fae26b87961c686b7b0eb9391c3138526f0502f4299dab63e1a5c84f88"
+   "size": 104188,
+   "sha256": "de316ab6ce9ce72b24df74510b8381a4c3740861c7c1b78fe9d054f927c31343"
   },
   {
    "name": "anim.werewolf_revert_f00.png",
    "res": "UnknownsCollection.Resources.anim.werewolf_revert_f00.png",
-   "size": 5409,
-   "sha256": "7660e9d583d1b5fa69cb1dfedcad76058f34d5399f0e5fcb52560726b600f516"
+   "size": 5359,
+   "sha256": "7a2fe8c632a4b225d1efbf7dbb7c6dec89b08f33ab541237449ebbeb814036e7"
   },
   {
    "name": "anim.werewolf_revert_f01.png",
    "res": "UnknownsCollection.Resources.anim.werewolf_revert_f01.png",
-   "size": 5419,
-   "sha256": "cd66ce21fa2b19fc925561a0ddda90118c45e8489e45b7af9b85b33df31c4112"
+   "size": 5504,
+   "sha256": "d1846a6944328dbe6341e0cf42c3950a208b5edc3509751c24d402363946ed75"
   },
   {
    "name": "anim.werewolf_revert_f02.png",
    "res": "UnknownsCollection.Resources.anim.werewolf_revert_f02.png",
-   "size": 5421,
-   "sha256": "3e9f27c817cd375324323a2b27d08942f7c567282ff92be6bb74f9f188e4f362"
+   "size": 5575,
+   "sha256": "8c98891601194d07a2bea054076492be260c727aebfca3c11b72425609af370b"
   },
   {
    "name": "anim.werewolf_revert_f03.png",
    "res": "UnknownsCollection.Resources.anim.werewolf_revert_f03.png",
-   "size": 5374,
-   "sha256": "e469900d7ee4717c745a3d17ac20549aff89980a92f28846cd8fdc189d7150e5"
+   "size": 5443,
+   "sha256": "a3a40bc17b2c2ce01f66871eb51841b98c1eeb813117a0d33f5a725e064d1d5f"
   },
   {
    "name": "anim.werewolf_revert_f04.png",
    "res": "UnknownsCollection.Resources.anim.werewolf_revert_f04.png",
-   "size": 5354,
-   "sha256": "bc74c2a03b194f9c14aeb038b27da5b22252c2ad55090a55c0be7e3d3b09042b"
+   "size": 5507,
+   "sha256": "65b789cbb44dc26a9fcf1abbd41226798fa584f4782312decb77aff756450466"
   },
   {
    "name": "anim.werewolf_revert_f05.png",
    "res": "UnknownsCollection.Resources.anim.werewolf_revert_f05.png",
-   "size": 5387,
-   "sha256": "572df2394a892d65484c5a5b7875ce3f8a2d878a92d7403fa5dfcefd6c129778"
+   "size": 5500,
+   "sha256": "a32daa63e8b7faada30d1cf88885e702fb5aba178e40486be3b603e000c217ac"
   },
   {
    "name": "anim.werewolf_revert_f06.png",
    "res": "UnknownsCollection.Resources.anim.werewolf_revert_f06.png",
-   "size": 5422,
-   "sha256": "54f83fa973a1becc76a655b32fcaf8211dffdccc1df698fccdf521e4521795a0"
+   "size": 5432,
+   "sha256": "a60cb593db38bb6e4314c226b26451f399a5107303f41b1d1668019d2e64a3cf"
   },
   {
    "name": "anim.werewolf_revert_f07.png",
    "res": "UnknownsCollection.Resources.anim.werewolf_revert_f07.png",
-   "size": 5418,
-   "sha256": "d423da7c0055b5fc12fece0f116d720b2ca98db1e65ad989b110d6a9969a2d1a"
+   "size": 5389,
+   "sha256": "17571424e2f9b8ab1d7e4f05549a68ee7f5412a7b8d3fb2f6270af0e0e318d6c"
   },
   {
    "name": "anim.werewolf_revert_f08.png",
    "res": "UnknownsCollection.Resources.anim.werewolf_revert_f08.png",
-   "size": 5397,
-   "sha256": "ac09bd1fa171fb347c2c9c68230a2c76967e1c4fa3d008fd3e65e0cbcff320a1"
+   "size": 5355,
+   "sha256": "95dfd23d113f94d66e78a555185116ca3d75600b75edfb0b459f74a4c21aab87"
   },
   {
    "name": "anim.werewolf_revert_f09.png",
    "res": "UnknownsCollection.Resources.anim.werewolf_revert_f09.png",
-   "size": 5380,
-   "sha256": "8c6cd07de8c936dbf28f674eaf32846f6c81250ead265b2edf2277d5cb9103e0"
+   "size": 5425,
+   "sha256": "77f0e7f59cbd5d9775f7fc903b4a118e332cd9f840947b795f68fe10c98c1a05"
   },
   {
    "name": "anim.werewolf_revert_f10.png",
    "res": "UnknownsCollection.Resources.anim.werewolf_revert_f10.png",
-   "size": 5342,
-   "sha256": "199bd95c90e2a1876dd5b80c1fd7729c29efabe3454f518c5c06af36cd49b3e4"
+   "size": 5402,
+   "sha256": "14050caf50e8f6c7b17e2f97074b8630089b33cf4a3dd29b55fa446c254fa996"
   },
   {
    "name": "anim.werewolf_revert_f11.png",
    "res": "UnknownsCollection.Resources.anim.werewolf_revert_f11.png",
-   "size": 5327,
-   "sha256": "3970a9581db253ac2d6bedd7c6895e046415b8287bf7b13929ad996421204486"
+   "size": 5438,
+   "sha256": "8abb4536b4ffeb79d70eed4a6428a8abbabb7be29a383d648246cf06fa041d40"
   },
   {
    "name": "anim.werewolf_revert_f12.png",
    "res": "UnknownsCollection.Resources.anim.werewolf_revert_f12.png",
-   "size": 5316,
-   "sha256": "93b0ec58f2306e6a68655fe43f0578d49a8729e98e9d5df0e5b0d71511e42a02"
+   "size": 5371,
+   "sha256": "05e479606ffbd12c1371ecadde23dc713f5460c5e0361aa6b4804eb42d625d6f"
   },
   {
    "name": "anim.werewolf_revert_f13.png",
    "res": "UnknownsCollection.Resources.anim.werewolf_revert_f13.png",
-   "size": 5327,
-   "sha256": "ec2931242d356861db79f42c00178454f35088f70f8290af6fd099165d491e17"
+   "size": 5277,
+   "sha256": "73f4096d19d8c7145c4b8330743cd3b88b97f531780f89eccbf7a98509d5e1c4"
   },
   {
    "name": "anim.werewolf_revert_f14.png",
    "res": "UnknownsCollection.Resources.anim.werewolf_revert_f14.png",
-   "size": 5343,
-   "sha256": "875fa1ba46f9c73f19462b349fe58783146c8d38971cd49be53c6f96fc5f6ca0"
+   "size": 5378,
+   "sha256": "c5f10926011dcb5ba576f0b12cd0536881270d5ef8b778a6b8dbd7c7df5305f9"
   },
   {
    "name": "anim.werewolf_revert_f15.png",
    "res": "UnknownsCollection.Resources.anim.werewolf_revert_f15.png",
-   "size": 5381,
-   "sha256": "80b5305b6ecd129697833faf85bdc16de3e764b76eb06f5c4b47815c3dc78c98"
+   "size": 5366,
+   "sha256": "da19c8182e8b94d2e0e1e182669216295883a7143f9b188b767d7028abee5186"
   },
   {
    "name": "anim.werewolf_transform_f00.png",
    "res": "UnknownsCollection.Resources.anim.werewolf_transform_f00.png",
-   "size": 6907,
-   "sha256": "88da7a72b4c30a9cd2050c7eba49be909af9c7923c634c32d9f2b14768130287"
+   "size": 6069,
+   "sha256": "cc6ed81dd7ef514d4a1615fc35b37da818976a5d98169ec02b2570892c792af3"
   },
   {
    "name": "anim.werewolf_transform_f01.png",
    "res": "UnknownsCollection.Resources.anim.werewolf_transform_f01.png",
-   "size": 6881,
-   "sha256": "4610316b80a6367ec0f022f0d7b23ffce08a79d6f36e60ec4b0593a344c4693a"
+   "size": 6135,
+   "sha256": "3189cefa5b6df86f3a395f4d92b8ac0f45e0aaad7e446e2faa53a1c6b9d4e771"
   },
   {
    "name": "anim.werewolf_transform_f02.png",
    "res": "UnknownsCollection.Resources.anim.werewolf_transform_f02.png",
-   "size": 6847,
-   "sha256": "6ce099942ccdc9e5993294109cc22a9c076cf95b177601402a9b698f67f03b8c"
+   "size": 6124,
+   "sha256": "cc0dcae8e20f5e9a839b518f6ea91f6edaef650f8236162b628a0c7c38a7898e"
   },
   {
    "name": "anim.werewolf_transform_f03.png",
    "res": "UnknownsCollection.Resources.anim.werewolf_transform_f03.png",
-   "size": 6741,
-   "sha256": "a0203df9093ef574dbe38d712894ddc64964f866e201a551af7d0a6b3a554901"
+   "size": 6066,
+   "sha256": "c8cd5c3d5bd57e2c8c7252934e1e9b0608c8276446e807471ce4c39805cd71e4"
   },
   {
    "name": "anim.werewolf_transform_f04.png",
    "res": "UnknownsCollection.Resources.anim.werewolf_transform_f04.png",
-   "size": 6563,
-   "sha256": "e610f45c906d0eb8e7274c0545ac872c4b00c00443c69cee0f24eecc0f630ffe"
+   "size": 6002,
+   "sha256": "96bf1a6a0bb2077cf8a5ad56e94e3b9350ceae1e964b1b6ec86730812b083891"
   },
   {
    "name": "anim.werewolf_transform_f05.png",
    "res": "UnknownsCollection.Resources.anim.werewolf_transform_f05.png",
-   "size": 6373,
-   "sha256": "3c780c0d4e0b476544323d2d8447e85087b1a88483787688e4f72d4fb09c1a61"
+   "size": 6123,
+   "sha256": "ba65efa1d5207c364cf2bbbfef969714a28247fd5d8ae2e78d0114e4c5c0b0c9"
   },
   {
    "name": "anim.werewolf_transform_f06.png",
    "res": "UnknownsCollection.Resources.anim.werewolf_transform_f06.png",
-   "size": 6312,
-   "sha256": "2aa526d6292157fa1c2e0fb350850560d6e3bf0aea956c34d875e5f5f3302c7b"
+   "size": 6104,
+   "sha256": "4a2cc7ff098af7962f171e7e1fdd7b4a3ccf56495f7c4d761d8ddd4565aabed5"
   },
   {
    "name": "anim.werewolf_transform_f07.png",
    "res": "UnknownsCollection.Resources.anim.werewolf_transform_f07.png",
-   "size": 6251,
-   "sha256": "d5e45e6c9818b742e07b8866ea72b8287d7458c8e520055bdd310c191a890bab"
+   "size": 6055,
+   "sha256": "8558e605315c3777a17056699e93fb8220d1e8eb8f05629b7a016056e926c772"
   },
   {
    "name": "anim.werewolf_transform_f08.png",
    "res": "UnknownsCollection.Resources.anim.werewolf_transform_f08.png",
-   "size": 6181,
-   "sha256": "d08013fda92de724b37dbf445ac828c4a33d03034049f0b2cd90bd0d7f5e9af9"
+   "size": 5989,
+   "sha256": "4a0e3dd0f003198e9204feaed99a8a62d9ed3743d7ed3d8b047af5a3f7cc1cdc"
   },
   {
    "name": "anim.werewolf_transform_f09.png",
    "res": "UnknownsCollection.Resources.anim.werewolf_transform_f09.png",
-   "size": 6141,
-   "sha256": "96b52d811ed7a4487a95db590a96d31f970640a2139516bc4ebb270abc239587"
+   "size": 5966,
+   "sha256": "a78d8e2500dbf30f3776bc4ff7ed7cffaaa5e3a053d93f238d16f9ed418a0849"
   },
   {
    "name": "anim.werewolf_transform_f10.png",
    "res": "UnknownsCollection.Resources.anim.werewolf_transform_f10.png",
-   "size": 6162,
-   "sha256": "92f6efb1ccd8ba39b428fcabe5bcef2ca1fe3a0a5935009c107df59186f3bfc3"
+   "size": 5971,
+   "sha256": "61d954b5984311f4c83ee6a61f3bad0850145e2d6426bca9ca70efc9f8b09089"
   },
   {
    "name": "anim.werewolf_transform_f11.png",
    "res": "UnknownsCollection.Resources.anim.werewolf_transform_f11.png",
-   "size": 6065,
-   "sha256": "d5d0b1546a8a7b9576c2a4a6bf4b2ab3511765a7095a95863f7de0b68e7c6fe6"
+   "size": 5874,
+   "sha256": "a5d791118f72e615786e302e130ad5ebd73713a241a579b9c7d6775e85058ec3"
   },
   {
    "name": "anim.werewolf_transform_f12.png",
    "res": "UnknownsCollection.Resources.anim.werewolf_transform_f12.png",
-   "size": 6223,
-   "sha256": "cd8826eae4545e3245481b6eccd8b24c0582bc9f6a5a0215acb8f0033ee20a9c"
+   "size": 5805,
+   "sha256": "a148795b0fdcc6bad442621607bcb07592a1487f4b8916acdfc5d191f02dab23"
   },
   {
    "name": "anim.werewolf_transform_f13.png",
    "res": "UnknownsCollection.Resources.anim.werewolf_transform_f13.png",
-   "size": 6430,
-   "sha256": "ee23dc846457b11f8266e0a60bacdbe142933dc67e1ee73f27e06e5fda2df5b5"
+   "size": 5837,
+   "sha256": "c6729ea486a915eaf80144d960790e8c3922a367bbc72919d4175e386652bd75"
   },
   {
    "name": "anim.werewolf_transform_f14.png",
    "res": "UnknownsCollection.Resources.anim.werewolf_transform_f14.png",
-   "size": 6682,
-   "sha256": "41ca93d79cd086257a3ee95f6350bfb039150c58573e444f26ada42c78eec986"
+   "size": 5959,
+   "sha256": "e129937bd400408d35edd2caf94f20c6c699dc5068c912e890b7cd12c2f51b11"
   },
   {
    "name": "anim.werewolf_transform_f15.png",
    "res": "UnknownsCollection.Resources.anim.werewolf_transform_f15.png",
-   "size": 6781,
-   "sha256": "36c90890f6adde8154fa9e32b26e8d6b007fbf801d8f6198cef491963a63c460"
+   "size": 6016,
+   "sha256": "b67cd99b6cef68e8bd6842bfe35f923d358d7e53b2df8c0703a6643b7856d9ae"
   },
   {
    "name": "anim.werewolf_victory_f00.png",
    "res": "UnknownsCollection.Resources.anim.werewolf_victory_f00.png",
-   "size": 11199,
-   "sha256": "7031915a4948b51ac4b95f890020d241ba2768ba0d5b2e22ea31eece38db3bcd"
+   "size": 50168,
+   "sha256": "56e30e6a04f4fd420076665218c800065cc3955d1a0fc87e79808d708eb02c10"
   },
   {
    "name": "anim.werewolf_victory_f01.png",
    "res": "UnknownsCollection.Resources.anim.werewolf_victory_f01.png",
-   "size": 11229,
-   "sha256": "68106d736f5fd1384c1627aa8e9978c54fe3ffbfd4d1dc952d1294ae813dca9d"
+   "size": 50442,
+   "sha256": "49e4c3087ca3ae0c5e582faa890f1eb1dbee032ef1e97880139736e40204589b"
   },
   {
    "name": "anim.werewolf_victory_f02.png",
    "res": "UnknownsCollection.Resources.anim.werewolf_victory_f02.png",
-   "size": 11253,
-   "sha256": "cb38d5553b11db67ca68a0a3879e3abb9d4316b7451435d46b5ddaf459165bad"
+   "size": 50459,
+   "sha256": "8df68685354c46efc38304a614d6874eb81b7d3ab7c3b954a595475204735c70"
   },
   {
    "name": "anim.werewolf_victory_f03.png",
    "res": "UnknownsCollection.Resources.anim.werewolf_victory_f03.png",
-   "size": 11292,
-   "sha256": "2df401c1ddb85d6268b454c02a12f6b3defe68bd54df5c1c7ef1613a93db72c9"
+   "size": 49889,
+   "sha256": "aeda65f04dc9f2285dcac27dcbc14b2fe4b3e238784225c9b7cfbd8abde6bb21"
   },
   {
    "name": "anim.werewolf_victory_f04.png",
    "res": "UnknownsCollection.Resources.anim.werewolf_victory_f04.png",
-   "size": 11319,
-   "sha256": "e574931da6f38f25b021f3857c6d531438121ca2ccec66c156ee59b4c833dc25"
+   "size": 48607,
+   "sha256": "b995bd651954848c4720d5786dc1009a361a13a4004bbe61b3ff39e23f4f8b7e"
   },
   {
    "name": "anim.werewolf_victory_f05.png",
    "res": "UnknownsCollection.Resources.anim.werewolf_victory_f05.png",
-   "size": 11203,
-   "sha256": "8df04a0d21babb18db86a9a3dfe9b8035cf8f31b3d8766aa19e07e55b316aac7"
+   "size": 47598,
+   "sha256": "79a31305a3d87e27cbf18df0c6e45054cdf49a2fecff3b8812aa15472eb52539"
   },
   {
    "name": "anim.werewolf_victory_f06.png",
    "res": "UnknownsCollection.Resources.anim.werewolf_victory_f06.png",
-   "size": 11262,
-   "sha256": "1e37469030bbb42bd1be81bb2afe17ab276035dbb7de5395b759517aad1a35ed"
+   "size": 46766,
+   "sha256": "6af1c924848f950e92711507c0d356df998bb72ac9009c80e00ff85d33297652"
   },
   {
    "name": "anim.werewolf_victory_f07.png",
    "res": "UnknownsCollection.Resources.anim.werewolf_victory_f07.png",
-   "size": 11425,
-   "sha256": "9e451e586db0d05e2ad435717d6ec85eea32aec966b2805f2fc6b60587b01eaf"
+   "size": 46765,
+   "sha256": "813f3e7beb2cb56a52c43763e454e52f086243a5273c8016c575c9a975e6da55"
   },
   {
    "name": "anim.werewolf_victory_f08.png",
    "res": "UnknownsCollection.Resources.anim.werewolf_victory_f08.png",
-   "size": 11336,
-   "sha256": "d63eb781989781e60be59c841196da7fec4a5ff2917604c9122ac26a09a2cded"
+   "size": 47715,
+   "sha256": "d6bdd941f0a289406b44a1fe65c8f5b5fdc99800d1ee32b4b5f162f6e3008da3"
   },
   {
    "name": "anim.werewolf_victory_f09.png",
    "res": "UnknownsCollection.Resources.anim.werewolf_victory_f09.png",
-   "size": 11339,
-   "sha256": "fbfebc1563e19115397160c0954e8d81b84976c96e7102a5329366bcf038de25"
+   "size": 49181,
+   "sha256": "07a42137bfb6a9d17c707ba1a98242b272a2245bd832ad934c29b2aadef3a434"
   },
   {
    "name": "anim.werewolf_victory_f10.png",
    "res": "UnknownsCollection.Resources.anim.werewolf_victory_f10.png",
-   "size": 11587,
-   "sha256": "1a12bab51a3029ca52ff867925781f01e2e5cc5358f7200924f3881ccfa9df7f"
+   "size": 50165,
+   "sha256": "e947993cd28adc264fedf8458b7775b75a1c08ec165418e501760e9c79b3592a"
   },
   {
    "name": "anim.werewolf_victory_f11.png",
    "res": "UnknownsCollection.Resources.anim.werewolf_victory_f11.png",
-   "size": 11730,
-   "sha256": "1a5a690c0942efe91dbfe5646caf9ba92274dbe0afc01a7230ce51943b4b6594"
+   "size": 51154,
+   "sha256": "45de32d8c7147e6a265d54b0ee314947d16bd76e3ef1dd6a9b42fc9eb28361b8"
   },
   {
    "name": "anim.werewolf_victory_f12.png",
    "res": "UnknownsCollection.Resources.anim.werewolf_victory_f12.png",
-   "size": 11918,
-   "sha256": "2cc18b18bf91092c62c6275a5b1a5b217c030c52989f9979b339d3307659ec49"
+   "size": 51562,
+   "sha256": "f61ada8e7e387ec5fdc2410188d825b459389f4ae8a5978e36e75a0124bfdf3e"
   },
   {
    "name": "anim.werewolf_victory_f13.png",
    "res": "UnknownsCollection.Resources.anim.werewolf_victory_f13.png",
-   "size": 11809,
-   "sha256": "e05e56ac79690766ffdca6a0da759795c4d7d0ead81a7776cc804cee4c16ea92"
+   "size": 51759,
+   "sha256": "0b9d19e60419fa9ff399e055e2930ed159261c41312652a96c5cd287f68147af"
   },
   {
    "name": "anim.werewolf_victory_f14.png",
    "res": "UnknownsCollection.Resources.anim.werewolf_victory_f14.png",
-   "size": 11691,
-   "sha256": "ee12b7a08ba7446d9b1a289d07a0cc860f67d118b6b802ff65b1bdb27502c208"
+   "size": 51529,
+   "sha256": "13313f4dc6351ae130498613ba088859d8aaf133cab72e21c4bec87da5b174be"
   },
   {
    "name": "anim.werewolf_victory_f15.png",
    "res": "UnknownsCollection.Resources.anim.werewolf_victory_f15.png",
-   "size": 11647,
-   "sha256": "d951c4876967dab010a3bc6cdfcc327a0e60653ad2f544c2ef3bd820d64493ba"
+   "size": 51502,
+   "sha256": "bf8ea549e565f90ee229b35378ccf1f28c6b6e98bf911ce04ec084006c062eb4"
   },
   {
    "name": "anim.werewolf_victory_f16.png",
    "res": "UnknownsCollection.Resources.anim.werewolf_victory_f16.png",
-   "size": 11677,
-   "sha256": "5e40d8394baa506f51384123ef549d7f0f9908621524b2ded8f490438df72eea"
+   "size": 52068,
+   "sha256": "152a09d5e843c73fa1a21a171c2bd17ceb9b87245ddb821c7a58272163ae7ca2"
   },
   {
    "name": "anim.werewolf_victory_f17.png",
    "res": "UnknownsCollection.Resources.anim.werewolf_victory_f17.png",
-   "size": 11611,
-   "sha256": "13fd168a89992c557206429b195d6a17e31d53c2a9ad7907764d096a46bab096"
+   "size": 52302,
+   "sha256": "4006de735e13a4f7e5f4bc17a26e41f8f503e274940b8886ffafe60091164362"
   },
   {
    "name": "anim.werewolf_victory_f18.png",
    "res": "UnknownsCollection.Resources.anim.werewolf_victory_f18.png",
-   "size": 11737,
-   "sha256": "e9cbf818d57da99cda460a8a304840b6cb6c11961fbe0ca54783f72f5c8487f1"
+   "size": 52592,
+   "sha256": "fdf384bb63fc34215a8568984ca9a44f4d85f946bc3d007175dca42090b5252f"
   },
   {
    "name": "anim.werewolf_victory_f19.png",
    "res": "UnknownsCollection.Resources.anim.werewolf_victory_f19.png",
-   "size": 11727,
-   "sha256": "36076ae2dfa1af78ecdd851f635928498470f389d4aa491f9a8f0d0a1ac81347"
+   "size": 52449,
+   "sha256": "229d9dc4476709617b25806f021a248154241c485934e8997f04d4d84650a425"
   },
   {
    "name": "anim.werewolf_victory_f20.png",
    "res": "UnknownsCollection.Resources.anim.werewolf_victory_f20.png",
-   "size": 11683,
-   "sha256": "3c073ac809a7ca468eeb71852edc19ea0a2834d70a7d78f1ea51a5d9f17820c7"
+   "size": 52320,
+   "sha256": "aa9496272bf7a6909c3e6c860dcb1ae9fa8021eba63d6bc4f8fbf0741587fe9c"
   },
   {
    "name": "anim.werewolf_victory_f21.png",
    "res": "UnknownsCollection.Resources.anim.werewolf_victory_f21.png",
-   "size": 11702,
-   "sha256": "d6a513250d40d36476226906671732fcf45a33783592b528b2de63706389d7ea"
+   "size": 52163,
+   "sha256": "2ed14a4da282381c184f6c4bf4995337486462ae6749f401357c1fdb353410fe"
   },
   {
    "name": "anim.werewolf_victory_f22.png",
    "res": "UnknownsCollection.Resources.anim.werewolf_victory_f22.png",
-   "size": 11693,
-   "sha256": "1d44b48db692e1081f33699c3c7ee53194df0f0d77004b22f0fb3fe7b7670754"
+   "size": 51870,
+   "sha256": "19d329221691f1e8880a7ed1df60775c41538c1b8265b5ea86fd072ec9b91210"
   },
   {
    "name": "anim.werewolf_victory_f23.png",
    "res": "UnknownsCollection.Resources.anim.werewolf_victory_f23.png",
-   "size": 11690,
-   "sha256": "101c838f8e33d9bc81086131aa89f534898900075ab664b70d1132094ad9e332"
+   "size": 51690,
+   "sha256": "e443a16b043a5815452f38effd49388bd048f0c1a21fb7cc95df01a24b767f9f"
   },
   {
    "name": "bellringer_bell.ogg",
